@@ -272,14 +272,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.70,
     },
     {
+      url: `${SITE_URL}/about`,
+      lastModified: new Date('2026-12-12'),
+      changeFrequency: 'monthly',
+      priority: 0.60,
+    },
+    {
+      url: `${SITE_URL}/contact`,
+      lastModified: new Date('2026-12-12'),
+      changeFrequency: 'monthly',
+      priority: 0.50,
+    },
+    {
       url: `${SITE_URL}/editorial-policy`,
-      lastModified: now,
+      lastModified: new Date('2026-12-12'),
       changeFrequency: 'monthly',
       priority: 0.60,
     },
     {
       url: `${SITE_URL}/author/manish-kumar`,
-      lastModified: now,
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'monthly',
       priority: 0.60,
     },
@@ -296,7 +308,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/articles/category/${category}`,
       lastModified: latestArticle
         ? clampToNow(new Date(latestArticle.modifiedTime || latestArticle.publishedTime))
-        : now,
+        : undefined,
       changeFrequency: 'weekly',
       priority: 0.60,
     };
@@ -315,7 +327,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: `${SITE_URL}/articles/hi/category/${category}`,
         lastModified: latest
           ? clampToNow(new Date(latest.modifiedTime || latest.publishedTime))
-          : now,
+          : undefined,
         changeFrequency: 'weekly' as const,
         priority: 0.60,
       };

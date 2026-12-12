@@ -106,8 +106,8 @@ export async function generateMetadata({
 }
 
 function RelatedHindiGuides({ currentSlug }: { currentSlug: string }) {
-  const others = HINDI_ARTICLES.filter((a) => a.slug !== currentSlug);
-  const startIndex = HINDI_ARTICLES.findIndex((a) => a.slug === currentSlug);
+  const others = HINDI_ARTICLES.filter((a) => a.slug !== currentSlug && !a.noindex);
+  const startIndex = Math.max(0, others.findIndex((a) => a.slug === currentSlug));
   const related = [...others.slice(startIndex), ...others.slice(0, startIndex)].slice(0, 4);
 
   return (

@@ -41,7 +41,9 @@ function hindiFreshnessTime(a: HindiArticle): number {
 }
 
 export function getHindiArticlesByFreshness(): readonly HindiArticle[] {
-  return [...HINDI_ARTICLES].sort((a, b) => hindiFreshnessTime(b) - hindiFreshnessTime(a));
+  return HINDI_ARTICLES.filter((a) => !a.noindex).sort(
+    (a, b) => hindiFreshnessTime(b) - hindiFreshnessTime(a),
+  );
 }
 
 export function getHindiArticlesByCategory(category: HindiArticle['category']): readonly HindiArticle[] {
