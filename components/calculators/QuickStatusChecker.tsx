@@ -1,11 +1,10 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-03-30T12:24:48+05:30';
-const MODIFIED = '2026-05-10T18:26:39+05:30';
+const MODIFIED = '2026-12-12T21:20:00+05:30';
 
 function fmtDate(iso: string) {
   return new Date(iso).toLocaleDateString('en-IN', {
@@ -16,49 +15,7 @@ function fmtDate(iso: string) {
 }
 
 export default function QuickStatusChecker() {
-  const [aadhaar, setAadhaar] = useState('');
-  const [mobile, setMobile] = useState('');
-  const [regNumber, setRegNumber] = useState('');
-  const [error, setError] = useState('');
-  const [isProcessing, setIsProcessing] = useState(false);
-  const [redirectFailed, setRedirectFailed] = useState(false);
-
   const OFFICIAL_URL = 'https://pmkisan.gov.in/BeneficiaryStatus.aspx';
-  const FALLBACK_URL = 'https://pmkisan.gov.in';
-
-  const handleCheckNow = () => {
-    setError('');
-    setRedirectFailed(false);
-
-    if (!aadhaar && !mobile && !regNumber) {
-      setError('Bhai, kam se kam ek toh detail daalo. Aadhaar, mobile ya registration number.');
-      return;
-    }
-
-    if (aadhaar && (aadhaar.length !== 12 || !/^\d+$/.test(aadhaar))) {
-      setError('Aadhaar number 12 digit ka hona chahiye.');
-      return;
-    }
-
-    if (mobile && (mobile.length !== 10 || !/^[6-9]\d{9}$/.test(mobile))) {
-      setError('Mobile number 10 digit ka hona chahiye.');
-      return;
-    }
-
-    setIsProcessing(true);
-
-    setTimeout(() => {
-      try {
-        const newWindow = window.open(OFFICIAL_URL, '_blank');
-        if (!newWindow || newWindow.closed || typeof newWindow.closed === 'undefined') {
-          setRedirectFailed(true);
-        }
-      } catch {
-        setRedirectFailed(true);
-      }
-      setIsProcessing(false);
-    }, 1500);
-  };
 
   return (
     <>
@@ -78,9 +35,9 @@ export default function QuickStatusChecker() {
               PM Kisan Status Check Karo
             </h1>
             <p className="text-green-100/90 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
-              Apna Aadhaar number, mobile number ya registration number daalo.
+              Yahan Aadhaar ya OTP mat daalo — woh sirf sarkari portal par daalna hai.
               <br />
-              Seedha official portal par apna status check kar sakte ho.
+              Neeche ke button se seedha official portal khulega.
             </p>
           </div>
         </div>
@@ -96,110 +53,36 @@ export default function QuickStatusChecker() {
             PM Kisan Status Check Kaise Karein?
           </h2>
           <p className="text-sm text-gray-700 leading-relaxed mb-3">
-            Status check karna asal mein kaafi seedha kaam hai — <strong>Aadhaar number</strong>, <strong>mobile number</strong>, ya <strong>registration number</strong>, in mein se koi bhi ek daalo aur apni kist ka status dekh lo.
+            Status check karna asal mein kaafi seedha kaam hai, lekin woh <strong>pmkisan.gov.in</strong> par hota hai. Wahan registration number aur mobile par aaye OTP se aapki poori payment history khulti hai.
           </p>
           <p className="text-sm text-gray-700 leading-relaxed mb-3">
-            <strong>24vi kist October 2026</strong> mein aane wali hai, ₹2,000 seedha bank account mein aayega. Agar <strong>eKYC</strong> abhi tak complete nahi kiya hai toh pehle wahi kar lena, warna kist wahin atak jayegi.
+            <strong>24vi kist 30 October 2026</strong> ko jaari ho chuki hai. 25vi ki sarkari tareekh abhi ghoshit nahi hai. Agar <strong>eKYC</strong> abhi tak complete nahi kiya hai toh pehle wahi kar lena, warna agli kist wahin atak jayegi.
           </p>
           <div className="p-3 bg-green-50 border border-green-200 rounded-xl">
             <p className="text-xs text-green-800 font-bold mb-1">Quick Tip:</p>
-            <p className="text-xs text-green-700">Upar Aadhaar number daal ke "Status Check Karo" dabao — seedha pmkisan.gov.in par pahunch jaoge, wahan apna asli status dikhega.</p>
+            <p className="text-xs text-green-700">Neeche wala button dabao — seedha pmkisan.gov.in khulega. Registration number ya OTP jo bhi daalna hai, wahi daalo, yahan kabhi nahi.</p>
           </div>
         </div>
 
         <div className="bg-white/80 backdrop-blur-xl rounded-2xl shadow-xl shadow-gray-200/50 border border-white/60 p-6 md:p-8">
-
-          {redirectFailed && (
-            <div className="mb-6 p-4 bg-blue-50 border border-blue-200 rounded-xl">
-              <p className="text-sm text-blue-800 font-semibold mb-2">Portal directly open nahi hua?</p>
-              <p className="text-xs text-blue-700 mb-3">
-                Shayad popup blocker on hai. Neeche button se manually jaao:
-              </p>
-              <a
-                href={FALLBACK_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold px-4 py-2 rounded-lg transition-colors"
-              >
-                Official Portal Kholein →
-              </a>
-            </div>
-          )}
-
-          {isProcessing ? (
-            <div className="text-center py-16">
-              <div className="relative inline-block mb-6">
-                <div className="w-14 h-14 border-4 border-green-200 rounded-full" />
-                <div className="absolute top-0 left-0 w-14 h-14 border-4 border-green-500 border-t-transparent rounded-full animate-spin" />
-              </div>
-              <h3 className="text-xl font-black text-gray-900 mb-2">Ruko...</h3>
-              <p className="text-gray-500 text-sm">Official portal par redirect ho raha hai</p>
-            </div>
-          ) : (
-            <>
-              <h2 className="text-xl font-black text-gray-900 mb-6 flex items-center gap-2">
-                Apni Details Daalo
-              </h2>
-
-              <div className="space-y-4">
-                <div>
-                  <label className="block text-xs font-bold text-gray-600 mb-1.5 uppercase tracking-wide">
-                    Aadhaar Number <span className="text-gray-400 normal-case font-normal">(Optional)</span>
-                  </label>
-                  <input
-                    type="text"
-                    value={aadhaar}
-                    onChange={(e) => setAadhaar(e.target.value.replace(/\D/g, '').slice(0, 12))}
-                    placeholder="XXXX XXXX XXXX"
-                    className="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-green-500/20 focus:border-green-500 outline-none transition-all text-lg tracking-[0.15em] font-mono placeholder:tracking-normal placeholder:font-sans placeholder:text-gray-300"
-                  />
-                </div>
-
-                <div>
-                  <label className="block text-xs font-bold text-gray-600 mb-1.5 uppercase tracking-wide">
-                    Mobile Number <span className="text-gray-400 normal-case font-normal">(Optional)</span>
-                  </label>
-                  <input
-                    type="text"
-                    value={mobile}
-                    onChange={(e) => setMobile(e.target.value.replace(/\D/g, '').slice(0, 10))}
-                    placeholder="98765 43210"
-                    className="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-green-500/20 focus:border-green-500 outline-none transition-all text-lg tracking-[0.15em] font-mono placeholder:tracking-normal placeholder:font-sans placeholder:text-gray-300"
-                  />
-                </div>
-
-                <div>
-                  <label className="block text-xs font-bold text-gray-600 mb-1.5 uppercase tracking-wide">
-                    Registration Number <span className="text-gray-400 normal-case font-normal">(Optional)</span>
-                  </label>
-                  <input
-                    type="text"
-                    value={regNumber}
-                    onChange={(e) => setRegNumber(e.target.value)}
-                    placeholder="PM Kisan Registration ID"
-                    className="w-full p-4 bg-gray-50 border-2 border-gray-200 rounded-xl focus:bg-white focus:ring-2 focus:ring-green-500/20 focus:border-green-500 outline-none transition-all text-lg font-mono placeholder:font-sans placeholder:text-gray-300"
-                  />
-                </div>
-              </div>
-
-              {error && (
-                <div className="mt-4 p-3 bg-red-50 border border-red-200 rounded-xl text-sm text-red-700 text-center font-medium animate-pulse">
-                  {error}
-                </div>
-              )}
-
-              <button
-                onClick={handleCheckNow}
-                className="w-full mt-8 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-black py-4 rounded-xl text-lg transition-all hover:scale-[1.01] hover:shadow-lg hover:shadow-green-600/30 active:scale-[0.99] flex items-center justify-center gap-2"
-              >
-                 Status Check Karo
-              </button>
-
-              <p className="text-center text-[11px] text-gray-400 mt-4 flex items-center justify-center gap-1">
-                 100% Safe. Aapka data kahin save nahi hota
-              </p>
-            </>
-          )}
+          <h2 className="text-xl font-black text-gray-900 mb-3">Official Portal Par Status Dekhein</h2>
+          <p className="text-sm text-gray-700 leading-relaxed mb-3">
+            Is page par koi form nahi hai, jaan-bujh kar. Aadhaar number, registration number ya OTP kisi ghair-sarkari site par daalna khatarnak hai, chahe site kitni bhi achhi kyun na lage.
+          </p>
+          <p className="text-sm text-gray-700 leading-relaxed mb-5">
+            Button dabate hi sarkari portal khulega. Wahan pehle registration number, phir mobile par aaya OTP daalein — status wahi dikhega.
+          </p>
+          <a
+            href={OFFICIAL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-black py-4 rounded-xl text-lg transition-all hover:scale-[1.01] hover:shadow-lg hover:shadow-green-600/30 active:scale-[0.99] flex items-center justify-center gap-2"
+          >
+            pmkisan.gov.in Par Status Check Karo ↗
+          </a>
+          <p className="text-center text-[11px] text-gray-400 mt-4">
+            Yahan aapki koi jaankari nahi li jati. OTP kisi ko mat bataiye.
+          </p>
         </div>
 
         <div className="grid grid-cols-3 gap-3 mt-6">
@@ -223,9 +106,9 @@ export default function QuickStatusChecker() {
             {[
               {n:1, s:'pmkisan.gov.in kholo — upar button se seedha khul jayega'},
               {n:2, s:'"Farmers Corner" menu par click karo'},
-              {n:3, s:'"Beneficiary Status" chun lo'},
-              {n:4, s:'Aadhaar, mobile ya bank account number, koi bhi ek daal do'},
-              {n:5, s:'"Get Data" dabao'},
+              {n:3, s:'"Know Your Status" chun lo'},
+              {n:4, s:'Registration number daalo. Yaad na ho to wahi page par "Know your registration no." hai'},
+              {n:5, s:'Mobile par aaya OTP daal kar aage badho'},
               {n:6, s:'Saari kiston ka status saamne aa jayega, kab aayi, kitni aayi'},
             ].map(({n, s}) => (
               <div key={n} className="flex gap-3 items-start">
@@ -297,11 +180,11 @@ export default function QuickStatusChecker() {
           <div className="space-y-3 text-xs">
             <details className="bg-gray-50 border border-gray-200 rounded-lg p-3">
               <summary className="font-bold text-gray-900 cursor-pointer">PM Kisan status kaise check karein?</summary>
-              <p className="mt-2 text-gray-700">pmkisan.gov.in par jaake "Farmers Corner" se "Beneficiary Status" chuno, Aadhaar ya mobile number daal ke "Get Data" dabao, saari kiston ka status saamne aa jayega.</p>
+              <p className="mt-2 text-gray-700">pmkisan.gov.in par "Farmers Corner" se "Know Your Status" kholo, registration number aur mobile par aaya OTP daalo — saari kiston ka status saamne aa jayega. Ye sab sirf official portal par karein, kisi aur site par nahi.</p>
             </details>
             <details className="bg-gray-50 border border-gray-200 rounded-lg p-3">
-              <summary className="font-bold text-gray-900 cursor-pointer">24vi kist kab aayegi?</summary>
-              <p className="mt-2 text-gray-700">24vi kist October 2026 mein aane ki ummeed hai — ₹2,000 seedha bank account mein. Uske pehle eKYC complete kar lena zaroori hai, warna kist atak jayegi.</p>
+              <summary className="font-bold text-gray-900 cursor-pointer">25vi kist kab aayegi?</summary>
+              <p className="mt-2 text-gray-700">24vi kist 30 October 2026 ko jaari ho chuki hai. 25vi ki sarkari tareekh abhi ghoshit nahi hai — jo tareekh bata raha hai woh andaza hai. Usse pehle eKYC complete kar lena zaroori hai.</p>
             </details>
             <details className="bg-gray-50 border border-gray-200 rounded-lg p-3">
               <summary className="font-bold text-gray-900 cursor-pointer">Status mein "FTO Generated" ka matlab kya hai?</summary>

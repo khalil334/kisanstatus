@@ -15,6 +15,7 @@ const navLinks = [
   { href: '/articles/PmKisan24viKist2026', label: '24vi Kist Status' },
   { href: '/articles/PmKisanMasterGuide2026', label: 'Complete Guide' },
   { href: '/calculator', label: 'Calculator' },
+  { href: '/tools', label: 'Kisan Tools' },
 ];
 
 const quickLinks = [

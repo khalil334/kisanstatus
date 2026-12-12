@@ -230,6 +230,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.90,
     },
     {
+      url: `${SITE_URL}/tools`,
+      lastModified: new Date('2026-12-12'),
+      changeFrequency: 'monthly',
+      priority: 0.80,
+    },
+    {
       url: `${SITE_URL}/calculator/quick-status-check`,
       lastModified: CALC_DATES.quickStatus,
       changeFrequency: 'weekly',

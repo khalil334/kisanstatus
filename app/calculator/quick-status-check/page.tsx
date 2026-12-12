@@ -6,14 +6,14 @@ const DOMAIN = 'https://kisanstatus.com';
 const PAGE_URL = `${DOMAIN}/calculator/quick-status-check`;
 
 export const metadata: Metadata = {
-  title: 'PM Kisan Status Check Karo — Aadhaar/Mobile',
-  description: 'PM Kisan status check karein Aadhaar, mobile ya registration number se. Seedha official portal par redirect. Bilkul free, bina login ke.',
+  title: 'PM Kisan Status Check — Official Portal Par',
+  description: 'PM Kisan status sirf official pmkisan.gov.in par check karein. Yahan Aadhaar ya OTP nahi maanga jata — seedha sarkari portal ka button hai.',
   authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
   creator: AUTHOR_NAME,
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: 'PM Kisan Status Check Karo — Aadhaar/Mobile',
-    description: 'PM Kisan status check karein Aadhaar, mobile ya registration number se. Seedha official portal par redirect. Bilkul free tool.',
+    title: 'PM Kisan Status Check — Official Portal Par',
+    description: 'Bina yahan Aadhaar daale seedha official portal par status check karein.',
     type: 'website',
     url: PAGE_URL,
     siteName: 'KisanStatus.com',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'PM Kisan Status Check 2026',
-    description: 'PM Kisan status check karein Aadhaar, mobile ya registration number se. Bilkul free tool.',
+    description: 'Bina yahan Aadhaar daale seedha official portal par status check karein.',
     site: '@kisanstatus',
     images: [`${DOMAIN}/og-image.webp`],
   },
@@ -35,7 +35,7 @@ export default function Page() {
     '@type': 'WebApplication',
     name: 'PM Kisan Status Check Tool',
     url: PAGE_URL,
-    description: 'PM Kisan ka apna status check karein — Aadhaar, mobile ya registration number se. Free online tool, bina login ke.',
+    description: 'PM Kisan status check ke liye official portal ka seedha rasta. Yahan koi Aadhaar ya OTP nahi maanga jata.',
     applicationCategory: 'UtilityApplication',
     operatingSystem: 'Any',
     offers: {

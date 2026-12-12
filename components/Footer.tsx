@@ -58,6 +58,7 @@ export default function Footer() {
                   { href: '/maandhan', label: 'PM Kisan Maandhan' },
                   { href: '/calculator', label: 'Calculators' },
                   { href: '/calculator/quick-status-check', label: 'Quick Status Check' },
+                  { href: '/tools', label: 'Kisan Tools' },
                 ].map((link) => (
                   <li key={link.href}>
                     <Link
