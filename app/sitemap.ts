@@ -272,6 +272,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.70,
     },
     {
+      url: `${SITE_URL}/editorial-policy`,
+      lastModified: now,
+      changeFrequency: 'monthly',
+      priority: 0.60,
+    },
+    {
       url: `${SITE_URL}/author/manish-kumar`,
       lastModified: now,
       changeFrequency: 'monthly',
