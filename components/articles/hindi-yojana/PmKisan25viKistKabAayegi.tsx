@@ -151,13 +151,13 @@ export default function PmKisan25viKistKabAayegi({ article }: { article: HindiAr
         बनता है। लेकिन 12 दिसंबर 2026 तक सरकार ने इसकी कोई तारीख घोषित नहीं की है। सरकार घोषणा आमतौर पर
         release से कुछ ही दिन पहले करती है, और कई बार प्रधानमंत्री किसी कार्यक्रम से release करते हैं, उसी
         दिन पैसा खातों में जाना शुरू होता है। एक आंकड़ा और: 24 किस्तों में मिलाकर अब तक ₹4.64 लाख करोड़ से
-        अधिक किसानों के खातों में जा चुका है।
+        अधिक किसानों के खातों में जा चुका है। एक बात और पक्की है: जुलाई 2026 में केंद्रीय मंत्रिमंडल ने योजना को 2026-27 से 2030-31 तक जारी रखने की मंजूरी दी है, ₹3.15 लाख करोड़ के प्रावधान के साथ — यह जानकारी भी PIB की उसी 30 अक्टूबर वाली विज्ञप्ति में दर्ज है। यानी 25वीं के बाद भी किस्तें आती रहेंगी, बशर्ते आपका record ठीक हो।
       </p>
       <p>
         लिहाज़ा भरोसे लायक जगहें सिर्फ तीन हैं:{' '}
         <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer">pmkisan.gov.in</a> का
         होमपेज,{' '}
-        <a href="https://pib.gov.in" target="_blank" rel="noopener noreferrer">PIB</a> की प्रेस विज्ञप्तियां,
+        <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2330414&reg=3&lang=1" target="_blank" rel="noopener noreferrer">PIB की 24वीं किस्त वाली प्रेस विज्ञप्ति (30 अक्टूबर 2026)</a>,
         और कृषि मंत्रालय (
         <a href="https://agriwelfare.gov.in" target="_blank" rel="noopener noreferrer">agriwelfare.gov.in</a>
         ) की सूचनाएं। बाकी सब सुनी-सुनाई।
