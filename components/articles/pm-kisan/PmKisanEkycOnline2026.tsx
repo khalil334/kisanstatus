@@ -5,7 +5,7 @@ import { EXTERNAL_LINK_PROPS, AUTHOR_NAME } from '@/lib/site-config';
 import type { ArticleMeta } from '@/lib/articles-data';
 
 const PUBLISHED = '2026-06-20T08:43:48+05:30';
-const MODIFIED = '2026-08-12T10:54:53+05:30';
+const MODIFIED = '2026-12-12T11:07:01+05:30';
 
 const RELATED_CARDS = [
   {
@@ -36,7 +36,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Aadhaar mein "Sunita Devi" aur PM Kisan mein "Sunita", kya eKYC hogi?',
-    a: 'Nahi. System exact string match karta hai. "Devi" likha hai ya nahi, ek space ka farak bhi "Demographic Mismatch" error de dega. Pehle PM Kisan portal par ya Aadhaar mein naam correction karwayein, phir eKYC karein.',
+    a: 'Naam mein farak ho toh "Demographic Mismatch" jaisa error aa sakta hai. "Devi" jaisa farak bhi rukawat ban sakta hai, isliye pehle dono jagah naam mila kar correction karwayein, phir eKYC karein.',
   },
   {
     q: 'eKYC aur NPCI (Aadhaar seeding) mein kya farak hai?',
@@ -70,7 +70,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             <span><Link href="/about" className="underline hover:text-white focus:outline-none focus:ring-2 focus:ring-white rounded">{AUTHOR_NAME}</Link></span>
             <span>{fmtDate(PUBLISHED)}</span>
             <span>Updated: {fmtDate(MODIFIED)}</span>
-            <span>14 min read</span>
+            <span>8 min read</span>
           </div>
         </div>
       </div>
@@ -134,7 +134,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             </div>
             <div className="p-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-xl">
               <p className="font-black text-blue-800 dark:text-blue-300 text-sm mb-1">2. Naam ka Match</p>
-              <p className="text-xs text-[var(--color-text-muted)]">Bank passbook, Aadhaar card aur PM Kisan portal par naam ki spelling bilkul exact same honi chahiye.</p>
+              <p className="text-xs text-[var(--color-text-muted)]">Bank passbook, Aadhaar card aur PM Kisan portal par naam ki spelling mili honi chahiye; farak ho toh pehle sudharwayein.</p>
             </div>
             <div className="p-4 bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl">
               <p className="font-black text-amber-800 dark:text-amber-300 text-sm mb-1">3. NPCI Seeding</p>
@@ -156,7 +156,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             <SI n={5}>"Submit" dabao. Screen par hara rang ka "eKYC Successful" message dikhega!</SI>
           </StepList>
           <WB>
-            <strong>Ek Secret Tip:</strong> OTP sirf 5 minute ke liye valid hota hai. Jaldi dalo. Agar network ki wajah se na aaye, toh "Resend OTP" par click karo, lekin 2-3 baar se zyada try mat karna warna number temporary block ho sakta hai.
+            <strong>Dhyaan dein:</strong> OTP aate hi daal dein, der karne se woh expire ho sakta hai. Na aaye toh thoda ruk kar "Resend OTP" karein; baar-baar try karne ke bajaye pehle network aur number check kar lein.
           </WB>
         </section>
 
@@ -286,7 +286,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
               <h4 className="font-bold text-[var(--color-text)] text-sm mb-2">Kisan Bedridden (Bimaar) Hai, Ghar Par Kaise Hoga?</h4>
               <p className="text-xs text-[var(--color-text-muted)] leading-relaxed">
-                Aise cases mein, family member ke phone se online eKYC nahi ho sakti (kyunki face/fingerprint match nahi hoga). Aapko apne nazdeeki bank branch ya CSC ko call karke "Doorstep Banking" ya "Home Visit" ki special request karni hogi. Bahut se nationalised banks ab yeh suvidha dete hain.
+                Family member ke phone se face ya fingerprint match nahi hoga, isliye woh rasta nahi chalega. Apne nazdeeki bank branch ya CSC se poochhein ke ghar par verification ka koi intezam ho sakta hai ya nahi — har jagah ye suvidha mile, ye pakka nahi hai, isliye pehle confirm kar lein.
               </p>
             </div>
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
@@ -298,7 +298,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
               <h4 className="font-bold text-[var(--color-text)] text-sm mb-2">Beneficiary Ki Mrityu Ho Chuki Hai</h4>
               <p className="text-xs text-[var(--color-text-muted)] leading-relaxed">
-                Bina der apne nazdeeki Jan Seva Kendra ya Tehsil office jaakar "Beneficiary Death Status" update karein. Iske baad, legal heir (uttaradhikari) ko naye sire se application karni hogi. Purane account par eKYC karne ki koshish na karein, yeh fraud ki shreni mein aa sakta hai.
+                Bina der apne nazdeeki Jan Seva Kendra ya Tehsil office jaakar "Beneficiary Death Status" update karein. Iske baad, legal heir (uttaradhikari) ko naye sire se application karni hogi. Purane account par eKYC karne ki koshish na karein.
               </p>
             </div>
           </div>
@@ -312,8 +312,8 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
           <div className="space-y-3">
             {[
               { err: 'Error 108: Mobile Not Linked', fix: 'Iska seedha sa matlab hai: Aadhaar mein mobile number register nahi hai. Online kuch nahi hoga. Seedha CSC jao aur biometric se karwao.' },
-              { err: 'Demographic Mismatch (Naam ka farak)', fix: 'Aadhaar aur PM Kisan portal par naam EXACT same hona chahiye. "Kumar" likha hai ya nahi, ek space ka farak bhi reject karta hai. Pehle naam sudharo.' },
-              { err: 'Server Down / Page Nahi Khulta', fix: 'Yeh aapki galti nahi hai. Din ke 11 baje se 4 baje tak server par load sabse zyada hota hai. Subah 6:00 AM se 8:00 AM best time hai try karne ka.' },
+              { err: 'Demographic Mismatch (Naam ka farak)', fix: 'Aadhaar aur PM Kisan portal par naam mein farak ho toh ye error aa sakta hai. "Kumar" jaisa farak bhi rukawat ban sakta hai, isliye pehle naam sudharwayein.' },
+              { err: 'Server Down / Page Nahi Khulta', fix: 'Yeh aapki galti nahi hai. Portal par load zyada ho toh page slow ho sakta hai ya error de sakta hai. Kuch der baad dobara try karein, baar-baar refresh karne se bachein.' },
               { err: 'Invalid Aadhaar Number', fix: 'Dobara check karein ki aapne 12 digit sahi dale hain. Kabhi-kabhi space ya typing mistake ho jati hai.' },
               { err: 'eKYC Done, Par Status "NO" Dikha Raha Hai', fix: 'Server sync mein time lagta hai, kuch din wait karein. Phir bhi "NO" ho toh CSC receipt ke saath dobara verify karwayein. Aur yaad rakhein: eKYC YES hone par bhi paisa NPCI seeding ke bina nahi aata. Wo bank ka alag kaam hai (upar wala section padhein).' },
             ].map(({ err, fix }) => (
@@ -338,9 +338,9 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             eKYC ho gayi ya nahi. Andaze mein na rahein, khud check karein. Yeh bahut easy hai.
           </p>
           <StepList>
-            <SI n={1}>pmkisan.gov.in par jao aur "Beneficiary Status" option par click karo.</SI>
-            <SI n={2}>Apna Aadhaar number dalo aur "Get Data" button dabao.</SI>
-            <SI n={3}>Neeche ek table khulega. Usme "eKYC Status" ka column dhundo.</SI>
+            <SI n={1}>pmkisan.gov.in par Farmers Corner mein "Know Your Status" kholo.</SI>
+            <SI n={2}>Apna registration number dalo. Number yaad na ho toh wahi page par "Know your registration no." se Aadhaar ya mobile number ke zariye nikaal lo.</SI>
+            <SI n={3}>Mobile par aaya OTP daal kar status kholo, phir table mein "eKYC Status" wala hissa dekho.</SI>
           </StepList>
           <div className="mt-4 grid grid-cols-2 gap-3">
             <div className="p-4 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-xl text-center">
@@ -376,7 +376,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
         <div className="my-8 p-6 bg-green-50 dark:bg-green-900/20 border-2 border-green-400 dark:border-green-700 rounded-2xl">
           <h3 className="font-black text-green-800 dark:text-green-300 text-lg mb-3">eKYC Ke Baad Ek Kaam Aur Bacha Hai</h3>
           <p className="text-sm text-green-800 dark:text-green-300 leading-relaxed mb-3">
-            OTP wala tarika 2 minute ka hai, lekin woh sirf tab chalega jab Aadhaar mein mobile number linked ho, warna seedha CSC jaayein, wahan biometric se ho jayega. Aur eKYC “YES” ho jaane par bhi paisa tabhi aata hai jab bank mein NPCI seeding bhi ho. Yeh dono alag kaam hain, dono check karein. Error aaye toh upar wali table mein 108, demographic mismatch aur server-timing wale fixes diye hain.
+            OTP wala tarika 2 minute ka hai, lekin woh sirf tab chalega jab Aadhaar mein mobile number linked ho, warna seedha CSC jaayein, wahan biometric se ho jayega. Aur eKYC “YES” ho jaane par bhi paisa tabhi aata hai jab bank mein NPCI seeding bhi ho. Yeh dono alag kaam hain, dono check karein. Error aaye toh upar wali table mein 108, demographic mismatch aur server error wale fixes diye hain.
           </p>
         </div>
 
@@ -422,7 +422,7 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
         <BottomNav extraLinks={[
           { href: '/articles/PmKisanMasterGuide2026', l: 'Master Guide' },
           { href: '/articles/PmKisan24viKist2026', l: '24vi Kist' },
-          { href: '/articles/PmKisan25viKist2027', l: '25vi Kist 2027' },
+          { href: '/articles/hi/pm-kisan-25vi-kist', l: '25vi Kist Guide' },
           { href: '/articles/PmKisanBeneficiaryList2026', l: 'Beneficiary List' },
         ]} />
         <Disclaimer k="PmKisanEkycOnline2026" />

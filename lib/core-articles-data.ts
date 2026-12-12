@@ -92,7 +92,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanEkycOnline2026',
     category: 'status-check',
     publishedTime: '2026-06-20T08:43:48+05:30',
-    modifiedTime: '2026-08-12T10:54:53+05:30',
+    modifiedTime: '2026-12-12T11:07:01+05:30',
     readingTime: 8,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanEkycOnline2026'),
