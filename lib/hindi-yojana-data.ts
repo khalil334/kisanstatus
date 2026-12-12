@@ -5,8 +5,8 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/pm-kisan-25vi-kist',
     titleHi: 'पीएम किसान 25वीं किस्त कब आएगी? Date और Latest Update',
-    seoTitleHi: 'पीएम किसान 25वीं किस्त कब आएगी? 3 Checks',
-    desc: '25वीं किस्त की कोई official तारीख अभी नहीं आई — latest स्थिति और eKYC, bank seeding, land seeding: एक भी अटकी तो पैसा रुकेगा।',
+    seoTitleHi: 'पीएम किसान 25वीं किस्त कब आएगी? Feb–Mar 2027?',
+    desc: '25वीं किस्त की official तारीख अभी घोषित नहीं हुई। दिसंबर–मार्च अवधि की यह किस्त पिछले पैटर्न से Feb–Mar 2027 में आ सकती है — घोषणा से पहले eKYC, bank seeding और land seeding जांच लें।',
     keywords: [
       'पीएम किसान 25वीं किस्त',
       'pm kisan 25th installment date',
@@ -20,7 +20,7 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
     ],
     category: 'status-check',
     publishedTime: '2026-07-27T20:05:06+05:30',
-    modifiedTime: '2026-11-13T00:28:00+05:30',
+    modifiedTime: '2026-12-12T12:00:00+05:30',
     author: AUTHOR_NAME,
     component: 'PmKisan25viKistKabAayegi',
     ogImage: '/images/articles/hindi-yojna/pm-kisan-25vi-kist/kisan-mobile-check.webp',

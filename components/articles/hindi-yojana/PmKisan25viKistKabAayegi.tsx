@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import type { HindiArticle } from '@/lib/hindi-articles-data';
 import { buildFaqSchema } from '@/lib/faq-schema';
+import BrandedPhoto from '@/components/BrandedPhoto';
 
 const FAQS = [
   {
@@ -126,11 +127,13 @@ export default function PmKisan25viKistKabAayegi({ article }: { article: HindiAr
         कुछ CSC की लाइन में लगे होते हैं।
       </p>
 
-      <Figure
+      <BrandedPhoto
         priority
-        src="/images/articles/hindi-yojna/pm-kisan-25vi-kist/kisan-mobile-check.webp"
-        alt="मोबाइल पर PM Kisan किस्त की जानकारी देखता किसान"
-        caption="तारीख का इंतज़ार सबको है. पर असली काम record पूरा रखना है"
+        src="https://images.pexels.com/photos/33950397/pexels-photo-33950397.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        alt="Hare-bhare khet mein kaam karta kisan"
+        caption="तारीख का इंतज़ार सबको है, पर असली काम record पूरा रखना है"
+        credit="Anil Sharma, Pexels (Free licence)"
+        logoSide="left"
       />
 
       <p>
@@ -142,10 +145,10 @@ export default function PmKisan25viKistKabAayegi({ article }: { article: HindiAr
       <p>
         सबसे ताजा पक्की घटना यह है. <strong>24वीं किस्त 30 अक्टूबर 2026 को</strong> प्रधानमंत्री ने गुजरात
         के बनासकांठा से release की। 9.34 करोड़ से अधिक किसान परिवारों को ₹18,690 करोड़ से अधिक की रकम गई
-        (PIB, PRID 2330171)। उससे पहले 23वीं किस्त 20 जून 2026 को पश्चिम बंगाल के तारकेश्वर से आई थी। अब
+        (PIB, 30 अक्टूबर 2026 की प्रेस विज्ञप्ति)। उससे पहले 23वीं किस्त 20 जून 2026 को पश्चिम बंगाल के तारकेश्वर से आई थी। अब
         बारी 25वीं की है। योजना का चक्र साल में तीन अवधियों का है — अप्रैल–जुलाई, अगस्त–नवंबर और
         दिसंबर–मार्च; 25वीं इसी आखिरी अवधि की किस्त है, इसलिए पिछले पैटर्न से फरवरी–मार्च 2027 का अनुमान
-        बनता है। लेकिन 6 नवंबर 2026 तक सरकार ने इसकी कोई तारीख घोषित नहीं की है। सरकार घोषणा आमतौर पर
+        बनता है। लेकिन 12 दिसंबर 2026 तक सरकार ने इसकी कोई तारीख घोषित नहीं की है। सरकार घोषणा आमतौर पर
         release से कुछ ही दिन पहले करती है, और कई बार प्रधानमंत्री किसी कार्यक्रम से release करते हैं, उसी
         दिन पैसा खातों में जाना शुरू होता है। एक आंकड़ा और: 24 किस्तों में मिलाकर अब तक ₹4.64 लाख करोड़ से
         अधिक किसानों के खातों में जा चुका है।

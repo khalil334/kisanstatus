@@ -104,7 +104,7 @@ export const LOAN_MANDI_PASHUPALAN_ARTICLES: readonly ArticleMeta[] = [
     slug: 'msp-list-2026-27',
     title: 'MSP List 2026-27: Rabi Aur Kharif Ke Sab Rate',
     seoTitle: 'MSP 2026-27 List: Kharif & Rabi Ke Rate',
-    desc: 'MSP list: Kharif + Rabi 2026-27 ke saath Rabi 2027-28 ke naye rate bhi — gehu ₹2,610, sarson ₹6,613, masur ₹7,390. Har fasal ka rate aur badhotri table mein.',
+    desc: 'Dhan ₹2,441, gehu ₹2,585, sarson ₹6,200 per quintal — Kharif aur Rabi 2026-27 ki poori MSP list, saath mein Rabi 2027-28 ke naye rate bhi table mein.',
     ogTitle: 'MSP 2026-27 List: Rabi & Kharif Puri List',
     ogImage: '/images/articles/loan-mandi-pashupalan/msp-list-2026-27/kharid-kendra.webp',
     keywords: [
@@ -120,7 +120,7 @@ export const LOAN_MANDI_PASHUPALAN_ARTICLES: readonly ArticleMeta[] = [
     component: 'MspList202627',
     category: 'mandi',
     publishedTime: '2026-08-05T02:51:38+00:00',
-    modifiedTime: '2026-11-14T15:20:00+05:30',
+    modifiedTime: '2026-12-12T12:00:00+05:30',
     readingTime: 11,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('msp-list-2026-27'),

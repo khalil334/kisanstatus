@@ -3,6 +3,7 @@ import Image from 'next/image';
 import { SI, StepList, IB, WB, DB, SH, GovLink, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
+import BrandedPhoto from '@/components/BrandedPhoto';
 
 const RELATED = [
   { slug: 'gehu-ka-bhav-msp-vs-mandi', title: 'Gehu Bhav: MSP vs Mandi' },
@@ -128,17 +129,14 @@ export default function MspList202627({ article }: { article: ArticleMeta }) {
       </div>
 
       <div className="container-site max-w-3xl py-8">
-        <div className="my-2 mb-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
-          <Image
-            src="/images/articles/loan-mandi-pashupalan/msp-list-2026-27/kharid-kendra.webp"
-            alt="Sarkari kharid kendra par gehu ki dheri ke paas khada kisan"
-            width={1200}
-            height={670}
-            className="w-full h-auto object-cover"
-            sizes="(max-width: 768px) 100vw, 768px"
-            priority
-          />
-        </div>
+        <BrandedPhoto
+          priority
+          src="https://images.pexels.com/photos/39279364/pexels-photo-39279364.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          alt="Kati hui fasal ka anaaj dhoop mein sukhaati kisan mahilayein"
+          caption="Anaaj sukha kar bechne se nami ki katauti bhi kam hoti hai, rate bhi poora milta hai"
+          credit="Dibakar Roy, Pexels (Free licence)"
+          objectPosition="center 40%"
+        />
 
         <DB>
           <strong>TL;DR, seedha kaam ki baat:</strong>
