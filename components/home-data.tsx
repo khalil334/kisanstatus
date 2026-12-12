@@ -129,7 +129,7 @@ export const FAQS = [
   },
   {
     question: 'PM Kisan status check kaise karein online?',
-    answer: 'PM Kisan status check karne ke liye: 1) pmkisan.gov.in par jayein, 2) "Beneficiary Status" par click karein, 3) Apna Aadhaar number ya registered mobile number enter karein, 4) OTP verify karein, 5) Apna latest payment status dekhein.',
+    answer: 'Sarkari portal pmkisan.gov.in khol kar "Know Your Status" par jayein. Wahan registration number daalein — yaad na ho to usi page par "Know your registration no." se nikaal lein — phir mobile par aaya OTP bharte hi payment history saamne aa jayegi. Ek zaroori baat: Aadhaar ya OTP sirf usi sarkari portal par daalein, KisanStatus par kabhi nahi; hum aapse ye maangte hi nahi.',
   },
   {
     question: 'Kisan Credit Card (KCC) ke liye kaise apply karein?',
@@ -137,7 +137,7 @@ export const FAQS = [
   },
   {
     question: 'PM Kisan eKYC kaise complete karein?',
-    answer: 'eKYC complete karne ke liye pmkisan.gov.in par jakar "Farmers Corner" mein "eKYC" option select karein. Apna Aadhaar number enter karke OTP ya biometric authentication ke through verify karein. Confirmation SMS aane par eKYC complete ho jati hai.',
+    answer: 'Teen raaste hain, jo aapko suit kare woh chun lein. Mobile Aadhaar se juda hai to pmkisan.gov.in par OTP wala tareeqa sabse tez padta hai. Smartphone hai aur OTP atakta hai to PM Kisan app mein face authentication bhi chalta hai. Dono na banein to nazdeeki CSC par fingerprint se ho jayega, wahan sarkari charge ₹15 hai, usse zyada koi maange to samajh jayein kuch gadbad hai. Aadhaar aur OTP jahan bhi daalein, sirf sarkari portal ya app mein — KisanStatus par kabhi nahi.',
   },
   {
     question: 'Tractor subsidy kaise milegi SMAM yojana mein?',

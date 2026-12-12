@@ -203,6 +203,22 @@ export default function HomeContent() {
             </p>
           </div>
 
+          <Link
+            href="/tools"
+            className="group flex flex-col sm:flex-row sm:items-center gap-4 max-w-5xl mx-auto mb-6 rounded-3xl bg-green-700 dark:bg-green-800 text-white p-6 sm:p-8 hover:bg-green-800 dark:hover:bg-green-700 transition-colors shadow-lg"
+          >
+            <div className="flex-1">
+              <p className="text-xs font-bold uppercase tracking-widest text-green-200 mb-2">Naya — bina Aadhaar maange</p>
+              <h3 className="text-xl sm:text-2xl font-black mb-2">Pehle ye teen kaam nipta lein, phir kist ka intezaar aasan</h3>
+              <p className="text-sm sm:text-base text-green-50 leading-relaxed max-w-2xl">
+                Layak hain ya nahi, paanch sawalon mein andaza lag jayega. Ab tak kitna paisa aaya, uska hisaab bhi wahi hai, aur kist se pehle wali checklist tick karte jayein — eKYC, bank seeding, zameen ka record. Koi number, koi OTP yahan nahi maanga jata.
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-2 shrink-0 bg-white text-green-800 font-bold text-sm px-5 py-3 rounded-full group-hover:gap-3 transition-all">
+              Tools kholein <IconArrowRight className="w-4 h-4" />
+            </span>
+          </Link>
+
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
             {TOOLS.map((tool, i) => {
               const Icon = tool.icon;

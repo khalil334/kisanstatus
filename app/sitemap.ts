@@ -185,7 +185,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: SITE_URL,
-      lastModified: clampToNow(LATEST_PUBLISHED),
+      lastModified: new Date('2026-12-12'),
       changeFrequency: 'weekly',
       priority: 1.0,
     },
