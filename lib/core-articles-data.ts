@@ -217,7 +217,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'NanoDap500mlPriceInIndia2026',
     title: 'Nano DAP 500ml Ka Sahi Rate (IFFCO) Kya Hai',
     seoTitle: 'Nano DAP 500ml Price 2026: ₹600 IFFCO Rate',
-    desc: 'Dukaan par ₹600 se zyada maange to woh overcharging hai — dealer ko ek bottle ₹547.50 mein padti hai. Ek acre mein kitni matra lagegi aur spray ka sahi tarika bhi andar diya hai.',
+    desc: 'IFFCO Nano DAP 500 ml bottle ka rate ₹600 hai; dukaan par is se zyada maange to woh overcharging hai, kyunki dealer ko ek bottle ₹547.50 mein padti hai. Ek acre ki matra aur spray ka sahi tarika bhi diya hai.',
     ogTitle: 'Nano DAP 500ml Price 2026 India',
     keywords: [
       'Nano DAP 500ml price India 2026',

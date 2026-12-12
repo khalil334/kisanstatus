@@ -27,6 +27,8 @@ export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
   '/articles/hi/state-kisan-yojana-list',
   '/articles/hi/parihara-payment-status',
   '/articles/hi/namo-drone-didi-yojana',
+  // Roman-Hindi twin of the top Hindi page is noindex; do not pair them.
+  '/articles/PmKisan25viKist2027',
 ]);
 
 export const HINDI_TO_HINGLISH: Readonly<Record<string, string>> = {

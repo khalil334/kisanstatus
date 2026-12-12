@@ -64,6 +64,9 @@ const nextConfig = {
       { source: '/articles/pm-kisan-rejected-list-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/pm-kisan-payment-failed-status-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/nano-dap-500ml-price-in-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      // Old Hindi URLs still collecting GSC impressions (2026-12-12 audit).
+      { source: '/articles/hi/iffco-nano-dap-kharid', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      { source: '/articles/hi/msp-list', destination: '/articles/msp-list-2026-27', permanent: true },
       { source: '/articles/kisan-tractor-loan-2026', destination: '/articles/KisanTractorLoan2026', permanent: true },
       { source: '/articles/pm-kisan-mobile-number-change', destination: '/articles/PmKisanMobileNumberChangeUpdate', permanent: true },
       { source: '/articles/pm-kisan-mobile-number-change-2026', destination: '/articles/PmKisanMobileNumberChangeUpdate', permanent: true },

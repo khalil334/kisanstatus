@@ -10,11 +10,13 @@ import {
   LOGO_URL,
 } from '@/lib/site-config';
 
-const HOME_TITLE = `PM Kisan Status Check 2026 | ${SITE_NAME}`;
+const HOME_TITLE = `PM Kisan Status Check Aur Kisan Yojana Guides | ${SITE_NAME}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: HOME_TITLE,
+  // absolute: HOME_TITLE already carries the brand; the layout template
+  // would otherwise append "- KisanStatus" a second time.
+  title: { absolute: HOME_TITLE },
   description: SITE_DESCRIPTION,
   authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
   creator: AUTHOR_NAME,
