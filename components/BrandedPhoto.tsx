@@ -34,7 +34,8 @@ export default function BrandedPhoto({
           height={675}
           className="w-full object-cover"
           style={{ maxHeight: '420px', objectPosition }}
-          sizes="(max-width: 768px) 100vw, 768px"
+          sizes="(max-width: 768px) 92vw, 768px"
+          quality={72}
           priority={priority}
           loading={priority ? undefined : 'lazy'}
           fetchPriority={priority ? 'high' : undefined}

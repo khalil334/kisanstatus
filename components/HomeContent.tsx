@@ -18,8 +18,8 @@ function ArticleImage({ image, emoji, title }: { image: string; emoji?: string; 
           src={image}
           alt={title}
           fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          quality={80}
+          sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px"
+          quality={72}
           loading="lazy"
           decoding="async"
           className="object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
