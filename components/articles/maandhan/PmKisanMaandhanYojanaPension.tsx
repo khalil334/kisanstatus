@@ -5,7 +5,7 @@ import CountdownRedirectButton from '@/components/CountdownRedirectButton';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-09T06:45:51+05:30';
-const MODIFIED = '2026-07-26T16:22:34+05:30';
+const MODIFIED = '2026-12-13T12:40:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanMasterGuide2026', title: 'PM Kisan Master Guide' },
@@ -20,7 +20,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Kaun iske liye eligible hai?',
-    a: 'Wo kisan jinke paas 2 hectare (5 acre) se kam zameen hai aur unki umar 18 se 40 saal ke beech hai.',
+    a: 'Wo chhote/seemant kisan jinki cultivable zameen 2 hectare tak hai, jinka naam 1 August 2019 ko rajya ke land record mein tha, aur jinki umar join karte waqt 18 se 40 saal ke beech hai. Exclusion list (income tax, NPS/EPS/ESIC, sarkari naukri waghera) bhi lagti hai.',
   },
   {
     q: 'Har mahine kitna paisa dena padta hai?',
@@ -150,9 +150,9 @@ export default function PmKisanMaandhanYojanaPension() {
           />
 
           <DB>
-            <strong>Field Observation:</strong>
+            <strong>Ek seedhi baat pehle:</strong>
             <p className="text-xs text-gray-700 dark:text-gray-300 mt-2">
-              CSC operators aksar batate hain ki kai aise kisan hain jo 35-40 saal ki umar mein join karte hain, aur 60 ke baad unhe ye pension family par depend na karne ka confidence deti hai. Ek common feedback hai ki ₹3000 gaon ke basic expenses, bijli, paani, dawai, ke liye kaafi helpful hota hai.
+              Pension ₹3,000 fixed hai. Ye mehngai ke saath apne aap nahi badhti, isliye aaj ke ₹3,000 aur 25 saal baad ke ₹3,000 ki kharidne ki taakat ek jaisi nahi hogi. Scheme ko buzurgi ka ek sahara samajh kar join karein, poori aamdani ka badal samajh kar nahi.
             </p>
           </DB>
 
@@ -192,7 +192,7 @@ export default function PmKisanMaandhanYojanaPension() {
             </p>
             <ul className="list-disc list-inside text-xs text-green-800 dark:text-green-300 space-y-2">
               <li>Umra <strong>18 se 40 saal</strong> ke beech honi chahiye</li>
-              <li>Zameen <strong>2 hectare (5 acre) se kam</strong> honi chahiye</li>
+              <li>Cultivable zameen <strong>2 hectare tak</strong> ho, aur naam <strong>1 August 2019</strong> ko rajya ke land record mein ho</li>
               <li>Aap <strong>chhote ya seemant kisan</strong> hone chahiye</li>
               <li>Aadhaar card aur bank account hona zaroori hai</li>
               <li>Mobile number Aadhaar se link hona chahiye</li>
@@ -222,14 +222,14 @@ export default function PmKisanMaandhanYojanaPension() {
           />
 
           <IB>
-            <strong>Pehle Ye Samajh Lo:</strong> Agar aap <Link href="/articles/PmKisanBeneficiaryList2026" className="underline text-green-700 dark:text-green-400">PM Kisan Samman Nidhi</Link> ke beneficiary hain, toh aap automatically Maandhan Yojana ke liye bhi eligible hain. Dono schemes ek saath chal sakti hain.
+            <strong>Galatfehmi door kar lein:</strong> <Link href="/articles/PmKisanBeneficiaryList2026" className="underline text-green-700 dark:text-green-400">PM Kisan Samman Nidhi</Link> ke beneficiary hone se Maandhan eligibility automatic nahi ho jaati. Umar, 2 hectare tak ki zameen, 1 August 2019 wala land record aur exclusion list alag se check hoti hai. Haan, dono schemes ek saath chal sakti hain.
           </IB>
         </section>
 
         <section className="mb-8">
           <SH>Har Mahine Kitna Paisa Dena Padta Hai? (Mandhan Chart)</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Ye sabse important sawal hai. Contribution aapki umra par depend karta hai. Jitni jaldi join karoge, utna kam paisa lagega aur utni zyada pension milegi.
+            Ye sabse important sawal hai. Contribution aapki umra par depend karta hai. Jitni jaldi join karoge, mahine ka contribution utna kam hoga. Pension sabke liye wahi ₹3,000 hai, jaldi join karne par pension zyada nahi ho jaati.
           </p>
           <div className="overflow-x-auto my-4 rounded-xl border border-[var(--color-border)] shadow-sm">
             <table className="w-full text-sm border-collapse">
@@ -263,7 +263,7 @@ export default function PmKisanMaandhanYojanaPension() {
           <WB>
             <strong>Example Se Samjho:</strong>
             <p className="text-xs text-[var(--color-text-muted)] mt-2">
-              Agar aapne 25 saal ki umar mein join kiya, toh aapko har mahine ₹80 dena hai. Sarkar bhi ₹80 dalegi. 35 saal tak (60 saal ki umar tak) aap total ₹33,600 jama karoge. Lekin 60 ke baad aapko har mahine ₹3000 milenge. Lagbhag 12 mahine mein hi aapka jama kiya hua paisa wapas aa jayega. Uske baad jo bhi milega wo pure profit hai.
+              Agar aapne 25 saal ki umar mein join kiya, toh aapko har mahine ₹80 dena hai. Sarkar bhi ₹80 dalegi. 35 saal tak (60 saal ki umar tak) aap total ₹33,600 jama karoge. Lekin 60 ke baad aapko har mahine ₹3000 milenge. Sirf apne jama hisse se hisaab lagayein to lagbhag 12 mahine ki pension mein wo raqam barabar ho jaati hai. Lekin ise munafa mat samjhein — beech ke saalon mein mehngai aur paisa kahin aur lagane ka mauka bhi hisaab mein aata hai.
             </p>
           </WB>
 
@@ -292,9 +292,9 @@ export default function PmKisanMaandhanYojanaPension() {
             <SI n={6}>Ek acknowledgement slip milegi. Sambhal kar rakho.</SI>
           </StepList>
 
-          <h3 className="font-black text-[var(--color-text)] text-base mb-3 mt-6">Method 2: Bank Branch Se</h3>
+          <h3 className="font-black text-[var(--color-text)] text-base mb-3 mt-6">Method 2: Rajya Ke PM-Kisan Nodal Officer Se</h3>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Agar CSC door hai, toh apne bank branch chale jao. Wahan bhi ye facility available hai. Form milega, bharo, submit karo.
+            PIB ke hisaab se enrollment CSC ke alawa rajya/UT sarkar ke appointed PM-Kisan Nodal Officer ke through bhi hota hai. Bank branch jaakar form bharne wala rasta official bayan mein nahi hai, isliye kisi ke kehne par bank mein paisa ya kagaz mat chhod aana.
           </p>
 
           <h3 className="font-black text-[var(--color-text)] text-base mb-3 mt-6">Method 3: Online (Self Service)</h3>
@@ -369,7 +369,7 @@ export default function PmKisanMaandhanYojanaPension() {
             </table>
           </div>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mt-4">
-            Jitna paisa tumne daala, wo 1-1.5 saal mein wapas aa jata hai. Uske baad jo bhi milega wo pure bonus hai. Aur pension maut tak milti rehti hai.
+            Upar wala break-even sirf apne jama hisse ka seedha hisaab hai, sarkar ke barabar hisse aur mehngai ko chhod kar. Asli baat ye hai ki pension 60 ke baad umar bhar milti hai, aur raqam fixed ₹3,000 rehti hai.
           </p>
         </section>
 
@@ -381,12 +381,12 @@ export default function PmKisanMaandhanYojanaPension() {
           <div className="space-y-3">
             <div className="bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-500 p-4 rounded-r-xl">
               <p className="text-sm text-blue-800 dark:text-blue-300">
-                <strong>Kisan Ki Maut:</strong> Agar kisan ki maut 60 saal se pehle ho jaye, toh uski <strong>patni ko 50% pension</strong> (₹1500 har mahine) milti hai. Ye pension bhi umar bhar milti rehti hai.
+                <strong>60 Se Pehle Maut:</strong> Yahan 50% wali family pension nahi lagti, yehi sabse badi galatfehmi hai. Jeevansathi ke paas do raste hain — bacha hua contribution bhar kar account chalu rakhe aur 60 par poori ₹3,000 pension le, ya exit karke kisan ka jama hissa byaj ke saath wapas le le.
               </p>
             </div>
             <div className="bg-purple-50 dark:bg-purple-900/20 border-l-4 border-purple-500 p-4 rounded-r-xl">
               <p className="text-sm text-purple-800 dark:text-purple-300">
-                <strong> Dono Ki Maut:</strong> Agar kisan aur patni dono ki maut ho jaye, toh <strong>nominee ko pura paisa wapas</strong> milta hai jo jama hua tha. With interest.
+                <strong> Dono Ki Maut:</strong> Subscriber aur jeevansathi dono na rahein to bacha hua corpus nominee ko nahi milta; PIB ke exit rules ke hisaab se wo pension fund mein wapas chala jaata hai. Ye baat join karne se pehle parivar ko saaf bata deni chahiye.
               </p>
             </div>
             <div className="bg-green-50 dark:bg-green-900/20 border-l-4 border-green-500 p-4 rounded-r-xl">
@@ -422,7 +422,7 @@ export default function PmKisanMaandhanYojanaPension() {
               },
               {
                 problem: 'State change ho gaya (ek state se dusre)',
-                solution: 'Naye state ke CSC center par jakar transfer karwa lo. Process free hai.'
+                solution: 'Is par humne koi official transfer process verify nahi kiya. CSC ya helpline 1800-3000-3468 se pehle confirm karein, kisi ko transfer ke naam par paisa mat dein.'
               },
             ].map(({ problem, solution }, i) => (
               <div key={i} className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl p-4">
@@ -494,7 +494,7 @@ export default function PmKisanMaandhanYojanaPension() {
           </div>
           <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-4 rounded-r-xl mb-3">
             <p className="text-sm text-amber-800 dark:text-amber-300">
-              <strong>Processing Time:</strong> 60 saal hone ke baad pension start hone mein 2-3 mahine lag sakte hain. Documentation complete hona zaroori hai.
+              <strong>60 Ke Baad Ka Kagaz:</strong> Pension shuru hone ka exact samay official bayan mein tay karke nahi diya gaya. Isliye 60 ke kareeb pahunchne par CSC se apna record, bank details aur nomination pehle hi mila lena behtar hai, taaki kagaz ki galti pension na rok de.
             </p>
           </div>
           <div className="bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-500 p-4 rounded-r-xl mb-3">
@@ -538,14 +538,14 @@ export default function PmKisanMaandhanYojanaPension() {
         <section className="mb-8">
           <SH>Nominee Ka Naam, 15 Minute Ka Kaam, Saalon Ki Bachat</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Upar family pension ke rules padhe. Par wo sab kaagaz par tabhi smooth chalta hai jab nomination
-            updated ho. Jinke nominee ka naam register tha, unke parivar ka settlement 1–2 mahine mein ho jaata
-            hai; jinke record mein nominee tha hi nahi ya galat tha, wahi case 6–12 mahine tak ghisatta hai —
-            court se legal heir certificate tak baat pahunch jaati hai.
+            Upar ke rules kagaz par tabhi kaam karte hain jab record saaf ho. Nominee ka naam, jeevansathi ki
+            details aur bank account — inmein se kuch bhi purana ya galat ho to parivar ko CSC aur bank ke
+            chakkar lagane pad sakte hain. Settlement kitne mahine lagega, iska koi official waada humne
+            verify nahi kiya, isliye koi fixed samay maan kar mat chalein.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
             Isliye aaj hi check karo: CSC par jaakar apni PMKMY nomination dekho. Shaadi hui, nominee guzar
-            gaye, ya naam ki spelling galat hai. To update karwao, ye free hai aur 15 minute ka kaam hai.
+            gaye, ya naam ki spelling galat hai. To update karwao. Kitna samay lagega ye center par nirbhar hai, lekin kaam taalna mehnga pad sakta hai.
             Surviving spouse ke ₹1,500 monthly family pension ka process bhi automatic nahi hota. Claim karna
             padta hai. Poore rules{' '}
             <Link href="/maandhan/family-pension-rules" className="underline text-green-700 dark:text-green-400">family pension guide</Link>{' '}
@@ -561,13 +561,16 @@ export default function PmKisanMaandhanYojanaPension() {
         <section className="mb-8">
           <SH>Kuch Galat Fahmiyan Jo Door Karni Zaroori Hain</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Kuch log sochte hain ki ye scheme fraud hai ya pension kabhi nahi milegi. Jabki is scheme ko LIC aur government jointly manage karti hain, aur ab tak lakhon kisanon ko regular pension mil rahi hai.
+            Kuch log sochte hain ki ye scheme fraud hai ya pension kabhi nahi milegi. Scheme kendra sarkar ki hai, pension fund LIC sambhalti hai, aur PIB ke hisaab se August 2024 tak 23.38 lakh kisan ismein jud chuke the. Enrollment ka aankda pension paane walon ka aankda nahi hai, dono ko alag samjhein.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
             Ek aur common confusion hai ki ₹3000 bahut kam hai. Lekin gaon ke expenses ke hisaab se ye amount bijli, paani, aur dawai ke liye kaafi helpful hota hai. Aur ye har mahine guaranteed milega.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
-            Kuch log sochte hain ki sarkar baad mein rules badal degi. Lekin ye ek contractual scheme hai. Ek baar join kiya toh terms lock ho jaate hain.
+            Rules aage badlenge ya nahi, is par koi guarantee hum nahi de sakte. Jo aaj official hai wahi upar likha hai; join karne se pehle pmkmy.gov.in par taaza shartein ek baar khud padh lena sabse surakshit rahega.{' '}
+            <span className="text-xs">
+              (Source: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2309204&lang=1&reg=3" target="_blank" rel="noopener noreferrer nofollow" className="text-green-700 dark:text-green-400 underline underline-offset-2 decoration-dotted">PIB, 11/09/2026 — 7 Years of PM-KMY</a>; <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/sep/doc202499390501.pdf" target="_blank" rel="noopener noreferrer nofollow" className="text-green-700 dark:text-green-400 underline underline-offset-2 decoration-dotted">PIB, 09/09/2024 — exit aur family pension rules</a>)
+            </span>
           </p>
         </section>
 

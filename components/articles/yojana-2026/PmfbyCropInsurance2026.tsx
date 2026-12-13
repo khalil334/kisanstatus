@@ -7,7 +7,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T21:34:06+05:30';
-const MODIFIED = '2026-11-16T07:30:00+05:30';
+const MODIFIED = '2026-12-13T12:40:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -271,6 +271,13 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
             Rabi 2026-27 ki do misalein samajh lein. <strong>Odisha</strong> mein enrollment ki aakhri tareekh <strong>15 December 2026</strong> hai — 5 acre tak bima muft hai (sirf ₹1 per plot bank verification ke liye), nau notified fasal hain (dhaan, aalu, pyaaz, moong, urad, sarso, moongphali, ganna, surajmukhi), aur Aadhaar ke saath AgriStack Farmer ID zaroori hai; loanee kisan PACS, LAMPCS ya bank branch se enroll honge, sharecropper aur bataidar bhi eligible hain. <strong>Andhra Pradesh</strong> mein window 1 October se 15 December 2026 tak hai, sirf chawal (rice) ke liye 31 December — aur wahan 2026-27 ke liye valid Farmer ID enrollment ki shart hai. Isiliye kisi ek tareekh ko poore desh ki last date samajhna galat hoga — apne rajya ki notification hi final hai.{' '}
             <span className="text-xs">
               (Source: <Src href="https://agri.odisha.gov.in/sites/default/files/2026-11/12167_1.pdf">Odisha Cooperation Department letter, November 2026</Src>; <Src href="https://pragativadi.com/pmfby-rabi-2026-27-odisha-free-crop-insurance-registration-till-dec-15/">Pragativadi, 12/11/2026</Src>; Andhra Pradesh G.O.MS. 06/07/2026, goir.ap.gov.in)
+            </span>
+          </p>
+
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mt-3">
+            December ke beech wali bheed bhi samajh lein, kyunki <strong>15 December 2026</strong> kai jagah ek saath aa raha hai. <strong>Maharashtra</strong> mein 3 July 2026 ke Agriculture Department GR ke hisaab se irrigated gehun, chana, Rabi pyaaz aur Rabi makka ki aakhri tareekh 15 December hai; Rabi jowar ki date 30 November ko hi nikal chuki, jabki summer dhaan aur summer moongphali 31 March 2027 tak khule hain. <strong>West Bengal</strong> mein sarso, masur aur Rabi makka ke liye pehle 30 November thi, phir 2 December ki revised notification se 15 December tak badha di gayi — ye extension har fasal par nahi, sirf inhi teen par hai. <strong>Himachal Pradesh</strong> mein Rabi gehun ka bima bhi 15 December tak hai, premium ₹900 per hectare aur sum insured ₹60,000 per hectare bataya gaya hai. Apni fasal in liston mein hai ya nahi, ye pmfby.gov.in ya zile ke krishi daftar se confirm karke hi aage badhein; premium ka andaza pehle <Link href="/calculator/pmfby-premium" className="underline text-green-700 dark:text-green-400">Fasal Bima Premium Calculator</Link> par laga lena kaam aasan kar deta hai.{' '}
+            <span className="text-xs">
+              (Source: Maharashtra Agriculture Department GR, 03/07/2026, krishi.maharashtra.gov.in; <Src href="https://www.millenniumpost.in/bengal/bengal-extends-crop-insurance-deadline-by-15-days-685454">Millennium Post, 02/12/2026</Src>, West Bengal revised notification; <Src href="https://eng.ruralvoice.in/state/himachal-farmers-can-insure-rabi-wheat-crop-by-december-15.html">Rural Voice / PTI, 02/12/2026</Src>, Himachal Agriculture Department notification hpagriculture.com par)
             </span>
           </p>
 

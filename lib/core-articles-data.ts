@@ -103,7 +103,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'PmfbyCropInsurance2026',
     title: 'PMFBY Status Aur Last Date: 2% Premium Ka Hisaab',
-    desc: 'PMFBY status 2 minute mein check karein. Crop insurance last date 2026 state-wise alag hoti hai: extension ki sachai, claim process aur premium ka hisaab.',
+    desc: 'Rabi 2026-27 mein Maharashtra, Odisha, West Bengal aur Himachal ki 15 December wali date, Bihar ki 15 January tak ki window, premium hisaab aur claim ka rasta.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -119,7 +119,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2026-11-16T07:30:00+05:30',
+    modifiedTime: '2026-12-13T12:40:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),
@@ -674,7 +674,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanMaandhanYojanaPension',
     category: 'farming',
     publishedTime: '2026-07-09T06:45:51+05:30',
-    modifiedTime: '2026-07-26T16:22:34+05:30',
+    modifiedTime: '2026-12-13T12:40:00+05:30',
     readingTime: 16,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanMaandhanYojanaPension'),
