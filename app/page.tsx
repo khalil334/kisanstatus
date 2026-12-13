@@ -10,14 +10,16 @@ import {
   LOGO_URL,
 } from '@/lib/site-config';
 
-const HOME_TITLE = `PM Kisan Status Check Aur Kisan Yojana Guides | ${SITE_NAME}`;
+const HOME_TITLE = `PM Kisan 25vi Kist, Status Check, eKYC Guide | ${SITE_NAME}`;
+const HOME_DESCRIPTION =
+  'PM Kisan 25vi kist ki taaza jaankari, status check ka sahi tareeqa, eKYC aur beneficiary list guide — aasan Hindi mein, sarkari portal ke seedhe link ke saath.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // absolute: HOME_TITLE already carries the brand; the layout template
   // would otherwise append "- KisanStatus" a second time.
   title: { absolute: HOME_TITLE },
-  description: SITE_DESCRIPTION,
+  description: HOME_DESCRIPTION,
   authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
   creator: AUTHOR_NAME,
   publisher: SITE_NAME,
@@ -35,7 +37,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE_NAME,
     title: HOME_TITLE,
-    description: SITE_DESCRIPTION,
+    description: HOME_DESCRIPTION,
     images: [
       {
         url: DEFAULT_OG_IMAGE,
@@ -51,7 +53,7 @@ export const metadata: Metadata = {
     site: '@kisanstatus',
     creator: '@kisanstatus',
     title: HOME_TITLE,
-    description: SITE_DESCRIPTION,
+    description: HOME_DESCRIPTION,
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {
@@ -86,7 +88,7 @@ export default function HomePage() {
             '@id': `${SITE_URL}#website`,
             url: SITE_URL,
             name: SITE_NAME,
-            description: SITE_DESCRIPTION,
+            description: HOME_DESCRIPTION,
             inLanguage: 'hi-IN',
             publisher: {
               '@id': `${SITE_URL}#organization`,
@@ -111,7 +113,7 @@ export default function HomePage() {
             '@id': `${SITE_URL}#webpage`,
             url: SITE_URL,
             name: `PM Kisan Status & Farming Guides 2026 | ${SITE_NAME}`,
-            description: SITE_DESCRIPTION,
+            description: HOME_DESCRIPTION,
             inLanguage: 'hi-IN',
             isPartOf: {
               '@id': `${SITE_URL}#website`,
@@ -131,8 +133,8 @@ export default function HomePage() {
                 {
                   '@type': 'ListItem',
                   position: 1,
-                  name: 'PM Kisan 24vi Kist Status',
-                  url: `${SITE_URL}/articles/PmKisan24viKist2026`,
+                  name: 'PM Kisan 25vi Kist Kab Aayegi',
+                  url: `${SITE_URL}/articles/hi/pm-kisan-25vi-kist`,
                 },
                 {
                   '@type': 'ListItem',

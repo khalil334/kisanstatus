@@ -131,12 +131,12 @@ export default function HomeContent() {
             </div>
 
             <h1 id="hero-heading" className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-black text-white leading-[1.1] mb-6 tracking-tight">
-              <span itemProp="headline">PM Kisan Status Check 2026</span>{' '}
-              <span className="block text-green-200 text-2xl md:text-4xl lg:text-5xl mt-2">Samman Nidhi Yojana Online</span>
+              <span itemProp="headline">PM Kisan 25vi Kist, Status Check</span>{' '}
+              <span className="block text-amber-200 text-2xl md:text-4xl lg:text-5xl mt-2">eKYC aur Beneficiary List — seedha jawab</span>
             </h1>
 
-            <p className="text-lg md:text-xl text-green-100 leading-relaxed mb-8 max-w-2xl mx-auto" itemProp="description">
-              PM Kisan ki <strong className="text-white">24vi kist 30 October 2026</strong> ko aa chuki hai. 25vi kist Dec 2026–Mar 2027 ke period mein hai, official date abhi ghoshit nahi hui (12 Dec 2026 ko check kiya). Yahan se apna beneficiary status
+            <p className="text-lg md:text-xl text-white/95 leading-relaxed mb-8 max-w-2xl mx-auto" itemProp="description">
+              PM Kisan ki <strong className="text-white">24vi kist 30 October 2026</strong> ko aa chuki hai. 25vi kist Dec 2026–Mar 2027 ke period mein hai, official date abhi ghoshit nahi hui (13 Dec 2026 ko dobara check kiya). Yahan se apna beneficiary status
               check karein, eKYC poori karein, aur agar status mein{' '}
               <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">
                 FTO generated
@@ -154,22 +154,52 @@ export default function HomeContent() {
                 <span>25vi Kist Kab Aayegi?</span>
                 <IconArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
-              <Link href="/articles" className="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 border-2 border-white/30 w-full sm:w-auto">
+              <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-300 text-green-950 font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-xl w-full sm:w-auto">
+                <span>Sarkari Portal Par Status Dekhein ↗</span>
+              </a>
+              <Link href="/articles/PmKisanEkycOnline2026" className="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 border-2 border-white/40 w-full sm:w-auto">
+                <span>eKYC Kaise Karein</span>
+              </Link>
+              <Link href="/articles/PmKisanBeneficiaryList2026" className="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 border-2 border-white/40 w-full sm:w-auto">
                 <IconBookOpen className="w-6 h-6" />
-                <span>All PM Kisan Guides</span>
+                <span>Gaon Ki Beneficiary List</span>
               </Link>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-3 text-xs text-green-200">
-              <span className="px-3 py-1.5 bg-white/10 rounded-full flex items-center gap-1">
+            <div className="flex flex-wrap justify-center gap-3 text-sm font-medium text-white">
+              <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
                 <IconCheck className="w-3 h-3" />
                 24vi kist: 9.34 Cr+ kisan parivaar
               </span>
-              <span className="px-3 py-1.5 bg-white/10 rounded-full flex items-center gap-1">
+              <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
                 <IconCheck className="w-3 h-3" />
                 100% Free Tools
               </span>
+              <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
+                <IconCheck className="w-3 h-3" />
+                Aadhaar/OTP yahan kabhi nahi maanga jata
+              </span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-amber-50 dark:bg-amber-950/40 border-b border-amber-200 dark:border-amber-900" aria-labelledby="abhi-ki-khabar">
+        <div className="container-site mx-auto px-4 py-6">
+          <h2 id="abhi-ki-khabar" className="text-sm font-black uppercase tracking-widest text-amber-800 dark:text-amber-300 mb-3">Abhi kaam ki khabar</h2>
+          <div className="grid gap-3 md:grid-cols-3">
+            <Link href="/articles/PmfbyCropInsurance2026" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
+              <p className="font-bold text-gray-900 dark:text-white">Fasal Bima ki aakhri tareekh qareeb hai</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Kuch rajyon mein 15 December, zyada tar mein 31 December. Apne rajya ki tareekh pehle mila lein, premium ka hisaab baad mein aaram se ho jayega.</p>
+            </Link>
+            <Link href="/articles/hi/pm-kisan-25vi-kist" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
+              <p className="font-bold text-gray-900 dark:text-white">25vi kist ki tareekh abhi ghoshit nahi</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Jo tareekh social media par ghoom rahi hai woh andaza hai. Ghoshna se pehle eKYC, bank seeding aur zameen record — ye teen cheezein theek kar lena hi asal kaam hai.</p>
+            </Link>
+            <Link href="/tools" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
+              <p className="font-bold text-gray-900 dark:text-white">Layak hain ya nahi, khud jaanch lein</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Paanch sawal, kist ka hisaab aur checklist — bina koi number daale.</p>
+            </Link>
           </div>
         </div>
       </section>
@@ -181,7 +211,7 @@ export default function HomeContent() {
             {[
               { value: '9.34 Cr+', label: '24vi Kist Paane Wale Parivaar' },
               { value: '₹6,000', label: 'Annual Benefit' },
-              { value: '100%', label: 'Free Tools' },
+              { value: '155261', label: 'Sarkari Helpline (PM Kisan)' },
             ].map((stat, i) => (
               <div key={i} className="text-center">
                 <div className="text-2xl md:text-3xl font-black text-green-600 dark:text-green-400">{stat.value}</div>
@@ -189,10 +219,14 @@ export default function HomeContent() {
               </div>
             ))}
           </div>
+          <p className="max-w-3xl mx-auto text-center text-sm leading-relaxed text-gray-600 dark:text-gray-300 mt-8">
+            Ye guides {AUTHOR_NAME} likhta hai aur jaankari pmkisan.gov.in, PIB aur rajya ki sarkari soochnaon se mila kar di jati hai.
+            KisanStatus sarkari website nahi hai — status, eKYC ya registration ka asal kaam hamesha sarkari portal par hi karein.
+          </p>
         </div>
       </section>
 
-      <section className="py-20 bg-white dark:bg-gray-900" aria-labelledby="tools-heading">
+      <section className="py-16 md:py-20 bg-white dark:bg-gray-900" aria-labelledby="tools-heading">
         <div className="container-site mx-auto px-4">
           <div className="text-center mb-14">
             <h2 id="tools-heading" className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white mb-4 tracking-tight">
@@ -237,7 +271,7 @@ export default function HomeContent() {
                   <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
                     {tool.desc}
                   </p>
-                  <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-green-600 dark:text-green-400 opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-green-600 dark:text-green-400 opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity">
                     Explore <IconArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </div>
                 </Link>
