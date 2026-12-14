@@ -56,7 +56,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'PmKisanBeneficiaryList2026',
     title: 'PM Kisan Beneficiary List: Gaon Ki List Mein Naam Dekho',
-    seoTitle: 'PM Kisan Beneficiary List 2026: Naam Check Karo',
+    seoTitle: 'PM Kisan Beneficiary List: Naam Check Karo',
     desc: 'Gaon ki beneficiary list mein naam kaise dekhen aur Know Your Status se apni kist history kaise nikalein — dono ka farak aur naam na mile to asal wajah.',
     ogTitle: 'PM Kisan Beneficiary List 2026 Guide',
     keywords: [
