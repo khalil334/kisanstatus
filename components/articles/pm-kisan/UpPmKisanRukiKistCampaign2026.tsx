@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { IB, WB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
-import OfficialLinkButton from '@/components/OfficialLinkButton';
 import type { ArticleMeta } from '@/lib/articles-data';
-import { AUTHOR_NAME } from '@/lib/site-config';
+import { AUTHOR_NAME, OFFICIAL_PORTALS } from '@/lib/site-config';
 
 const PUBLISHED = '2026-12-14T13:45:00+05:30';
 const MODIFIED = '2026-12-14T13:45:00+05:30';
@@ -51,7 +51,6 @@ const FAQS_DATA = [
 ];
 
 export default function UpPmKisanRukiKistCampaign2026({ article }: { article: ArticleMeta }) {
-  void article;
   return (
     <>
       <div className="bg-[var(--color-primary)] py-8">
@@ -73,6 +72,24 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
             <span>6 min read</span>
           </div>
         </div>
+      </div>
+
+      <div className="container-site max-w-3xl pt-6">
+        <figure className="overflow-hidden rounded-xl border border-[var(--color-border)] shadow-sm">
+          <Image
+            src={article.ogImage || '/images/pm-kisan-beneficiary-status-kisanstatus.webp'}
+            alt="UP kisan mobile par PM-Kisan ruki kist ka status check karta hua"
+            width={1200}
+            height={630}
+            className="w-full object-cover"
+            style={{ maxHeight: '400px', objectPosition: 'center' }}
+            priority
+            sizes="(max-width: 768px) 100vw, 768px"
+          />
+          <figcaption className="px-4 py-2 text-xs text-[var(--color-text-muted)] bg-[var(--color-card)]">
+            Camp jaane se pehle apna status official portal par dekh lena sabse pehla kaam hai.
+          </figcaption>
+        </figure>
       </div>
 
       <div className="container-site max-w-3xl py-8">
@@ -156,17 +173,20 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
             ya kisi vyakti ko kabhi mat dena. Is website par hum tumse ye cheezein maangte hi nahi.
           </p>
           <div className="mt-5 p-4 bg-green-50 dark:bg-green-900/20 border-2 border-green-500 dark:border-green-700 rounded-xl">
-            <p className="text-sm font-bold text-green-800 dark:text-green-300 mb-2">Apna Status Official Portal Par Dekho</p>
-            <p className="text-xs text-green-700 dark:text-green-400 mb-3">Button dabane par official PM-Kisan portal khulega. Registration number aur OTP wahi dalna hai.</p>
-            <OfficialLinkButton
-              title="PM-Kisan Official Portal"
-              message="PM-Kisan portal khulne wala hai. Thoda wait karo..."
-              url="https://pmkisan.gov.in"
-              infoNote="Thoda wait karo. Official PM-Kisan portal khulne wala hai."
-              className="w-full px-4 py-3 bg-green-600 hover:bg-green-700 text-white text-sm font-bold rounded-lg transition-all shadow-md hover:shadow-lg transform hover:scale-105"
-            >
-              Yahan Click Karo → pmkisan.gov.in Khulega
-            </OfficialLinkButton>
+            <p className="text-sm font-bold text-green-800 dark:text-green-300 mb-1">Yahan Click Karke Official Portal Par Kaam Karo</p>
+            <p className="text-xs text-green-700 dark:text-green-400 mb-3">Teeno button seedha sarkari website pmkisan.gov.in kholenge. Aadhaar, registration number ya OTP sirf wahi dalna hai — is website par kabhi nahi.</p>
+            <div className="grid gap-2 sm:grid-cols-3">
+              <a href={OFFICIAL_PORTALS.pmkisanStatus} target="_blank" rel="noopener noreferrer" className="px-4 py-3 bg-green-600 hover:bg-green-700 text-white text-sm font-bold rounded-lg text-center shadow-md transition-colors">
+                Status Check Karo →
+              </a>
+              <a href={OFFICIAL_PORTALS.pmkisanEkyc} target="_blank" rel="noopener noreferrer" className="px-4 py-3 bg-white dark:bg-green-900 hover:bg-green-100 text-green-800 dark:text-green-200 text-sm font-bold rounded-lg text-center border border-green-600 transition-colors">
+                eKYC Karo →
+              </a>
+              <a href="https://pmkisan.gov.in/FarmersCorner.aspx" target="_blank" rel="noopener noreferrer" className="px-4 py-3 bg-white dark:bg-green-900 hover:bg-green-100 text-green-800 dark:text-green-200 text-sm font-bold rounded-lg text-center border border-green-600 transition-colors">
+                Beneficiary List →
+              </a>
+            </div>
+            <p className="text-[11px] text-green-700 dark:text-green-400 mt-3">Naya registration karna hai to <a href={OFFICIAL_PORTALS.pmkisanRegistration} target="_blank" rel="noopener noreferrer" className="underline font-bold">official New Farmer Registration page</a> kholo.</p>
           </div>
         </section>
 
