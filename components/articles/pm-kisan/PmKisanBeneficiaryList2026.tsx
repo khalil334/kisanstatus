@@ -14,7 +14,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { SITE_URL, SITE_NAME, AUTHOR_NAME, AUTHOR_URL } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T10:08:48+05:30';
-const MODIFIED = '2026-07-14T15:47:23+05:30';
+const MODIFIED = '2026-12-14T11:12:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanVillageWiseListPdfDownload', title: 'Village Wise List PDF' },
@@ -25,15 +25,15 @@ const RELATED = [
 const FAQS_DATA = [
   {
     q: 'Mobile number se PM Kisan beneficiary list mein naam kaise check karein?',
-    a: 'Seedha pmkisan.gov.in par jao. Farmers Corner mein "Beneficiary Status" hoga. Wahan Aadhaar ki jagah apna registered mobile number daal do. OTP aayega, verify karo, aur status dikh jayega.',
+    a: 'Mobile number se seedha status nahi khulta. Pehle pmkisan.gov.in par Know Your Registration Number se apna registration number nikalo, phir Know Your Status mein woh number aur registered mobile par aaya OTP daalo. Gaon ki list dekhni ho to woh bina OTP ke State-District-Block-Village chun kar khul jaati hai.',
   },
   {
     q: 'Registration ke baad list mein naam kitne din mein aata hai?',
-    a: 'Registration aur verification complete hone ke baad aamtaur par 15 se 30 din lagte hain.',
+    a: 'Koi fixed din sarkar ne nahi diye hain. State verification aur land record milaan jitna jaldi hoga, naam utna jaldi list mein aayega. Der ho rahi ho to block krishi office mein apna registration number dekar wajah poochho — wahi asal jawab milega.',
   },
   {
     q: 'Beneficiary list mein caste ka mention hota hai kya?',
-    a: 'Nahi, list mein sirf naam, father name, mobile number, aur bank details hote hain. Caste ka column nahi hota.',
+    a: 'Gaon wali list mein naam aur status jaisi buniyadi jaankari dikhti hai, bank ki private details nahi. Apni eKYC, seeding aur kist history dekhni ho to woh Know Your Status mein milegi, list mein nahi.',
   },
   {
     q: 'Beneficiary list mein naam nahi mila, pehle eKYC dekhun ya land seeding?',
@@ -41,7 +41,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Pichli kiston ki list bhi dikhegi?',
-    a: 'Haan, portal par aap previous years ki beneficiary lists bhi access kar sakte hain. Dashboard mein year ka option hota hai.',
+    a: 'Portal ke dashboard par jo list us samay dikh rahi hai, wahi bharosemand hai. Purane saal ki list ka option har samay mile, iski guarantee nahi — apni purani kiston ka record Know Your Status ki history mein dekho.',
   },
 ];
 
@@ -95,7 +95,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
   const handleDownloadPDF = () => {
     setModal({
       title: 'Please Wait',
-      message: 'PM Kisan Beneficiary List PDF download karne ke liye thoda intezaar karein...',
+      message: 'Official portal par gaon ki list khulegi. PDF chahiye to wahan browser ke Print se Save as PDF karna hoga.',
       url: 'https://pmkisan.gov.in/BeneficiaryList.aspx',
     });
   };
@@ -103,7 +103,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
   const handleStateClick = (stateName: string) => {
     setModal({
       title: 'Please Wait',
-      message: `${stateName} ki beneficiary list PDF download karne ke liye official portal par redirect ho raha hai...`,
+      message: `${stateName} ki list ke liye official portal khul raha hai, wahan district, block aur gaon chunna hoga.`,
       url: 'https://pmkisan.gov.in/BeneficiaryList.aspx',
     });
   };
@@ -131,7 +131,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
                   rel="noopener noreferrer"
                   className="inline-block w-full px-6 py-3 bg-green-600 hover:bg-green-700 text-white text-base font-bold rounded-lg transition-colors animate-pulse"
                 >
-                   Official Portal Par Jaakar PDF Download Karein
+                   Official Portal Par List Kholein
                 </a>
               </div>
               <p className="text-xs text-gray-500 dark:text-gray-400">
@@ -201,8 +201,8 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
             className="flex items-center justify-center gap-2 p-4 bg-blue-600 hover:bg-blue-700 text-white font-black rounded-xl transition-all shadow-md hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
           >
             <div className="text-left">
-              <p className="text-sm">Official List PDF Download</p>
-              <p className="text-xs opacity-90">pmkisan.gov.in se download karo</p>
+              <p className="text-sm">Official Portal Par Gaon Ki List</p>
+              <p className="text-xs opacity-90">pmkisan.gov.in par khulegi</p>
             </div>
           </button>
         </div>
@@ -212,12 +212,12 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
           <StepList>
             <SI n={1}>Mobile ya computer par <strong>pmkisan.gov.in</strong> kholo</SI>
             <SI n={2}><strong>Farmers Corner</strong> menu tap karo</SI>
-            <SI n={3}><strong>Beneficiary Status</strong> select karo</SI>
-            <SI n={4}>Aadhaar Number ya Mobile Number enter karo</SI>
-            <SI n={5}><strong>Get Data</strong> dabao, naam aur status dikh jaayega</SI>
+            <SI n={3}><strong>Know Your Status</strong> kholo</SI>
+            <SI n={4}>Apna <strong>registration number</strong> daalo — yaad na ho to wahi page par Know Your Registration Number se nikalo</SI>
+            <SI n={5}>Registered mobile par aaya <strong>OTP</strong> bharo, apna status aur kist history dikh jaayegi</SI>
           </StepList>
           <IB>
-            <strong>"Active"</strong> = list mein ho, kist aayegi. <strong>"Rejected"</strong> = problem hai, neeche wali guide padho.
+            Naam list mein hona ek baat hai, paisa aana doosri. eKYC, land seeding ya bank seeding mein se kuch bhi &quot;No&quot; dikhe to kist rukegi — pehle wahi theek karo.
           </IB>
         </div>
 
@@ -227,7 +227,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
             Sirf wahi kisan is list mein aate hain jinka verification pura ho gaya hai. Government har kist release karne se pehle isko update karti hai.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Naam hona matlab paisa aayega. Nahi hona matlab koi na koi adchkan hai. Registration ke baad <strong>state verification + land seeding + eKYC</strong>. Ye teeno kaam hone ke baad hi naam aata hai. Isme 15-30 din lagte hain.
+            Registration ke baad state verification, land record ka milaan aur eKYC — ye sab saaf hone par hi naam pakka hota hai. Isme kitne din lagenge, ye state aur record par nirbhar hai; koi ek number sab par lagu nahi hota.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <div className="p-4 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-xl text-center">
@@ -263,7 +263,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
             <ul className="list-disc list-inside mt-2 space-y-1 text-xs">
               <li><strong>PC/Laptop:</strong> List kholne ke baad <strong>Ctrl+P</strong> dabao → "Save as PDF" select karo → Save button</li>
               <li><strong>Mobile:</strong> Share button → Print → "Save as PDF" → Download</li>
-              <li>Ya upar wala <strong>green button</strong> dabao, official portal par PDF wahin ban jayegi!</li>
+              <li>Portal khud PDF file nahi deta — list screen par khulti hai, PDF aapko browser ke Print se banana hota hai.</li>
             </ul>
           </WB>
           <IB>
@@ -274,17 +274,17 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
         <section className="mb-8">
           <SH>Naam Nahi Hai. 7 Common Reasons + Fix</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Rejected dikh raha hai? Ek ek reason check karo, 90% cases mein yehi problems hoti hain:
+            Rejected dikh raha hai to andaza mat lagao. Status mein jo wajah likhi hai, usi se shuru karo — aam wajahen ye hain:
           </p>
           <div className="space-y-3">
             {[
-              { n: 1, reason: 'eKYC Complete Nahi Hui', desc: '60% cases mein yahi hota hai. Aadhaar OTP verification nahi hui.', fix: 'pmkisan.gov.in → eKYC → Aadhaar → OTP verify. Free hai, 5 minute ka kaam.' },
+              { n: 1, reason: 'eKYC Complete Nahi Hui', desc: 'Sabse aam wajah. eKYC pending ho to naam hote hue bhi kist ruk jaati hai.', fix: 'pmkisan.gov.in → eKYC → Aadhaar → OTP verify. Free hai, 5 minute ka kaam.' },
               { n: 2, reason: 'Land Seeding Nahi Hui', desc: '"Land Seeding No" dikhta hai. Zameen portal se link nahi hui.', fix: 'Patwari se Khasra-Khatauni update karwao → BAO ko application do.' },
               { n: 3, reason: 'Naam Mismatch', desc: 'Aadhaar mein naam alag, bank mein alag. System reject kar deta hai.', fix: 'Farmers Corner → Name Correction → Aadhaar jaisa naam daalo.' },
               { n: 4, reason: 'NPCI Seeding Missing', desc: 'Bank account mein Aadhaar link nahi hai. NPCI seeding missing.', fix: 'Bank branch jao → Aadhaar seeding form bharo → 3-7 din mein fix ho jayega.' },
               { n: 5, reason: 'Duplicate Registration', desc: 'Same Aadhaar se do baar registration ho gaya.', fix: 'Helpline 155261 par call karo → duplicate entry remove karwao.' },
               { n: 6, reason: 'Eligible Nahi Ho', desc: 'Government employee, income tax filer, MP/MLA, eligible nahi hote.', fix: 'Eligibility dobara check karo. Galat reject hua hai toh Agriculture office mein appeal karo.' },
-              { n: 7, reason: 'State Verification Pending', desc: 'Registration hua lekin state ne abhi verify nahi kiya.', fix: '2-4 hafte wait karo. Phir bhi nahi hua toh Block Agriculture Officer se contact karo.' },
+              { n: 7, reason: 'State Verification Pending', desc: 'Registration hua lekin state ne abhi verify nahi kiya.', fix: 'Fixed samay koi nahi hai. Block Agriculture Officer ke paas registration number lekar jao aur wajah likhit mein poochho.' },
             ].map(({ n, reason, desc, fix }) => (
               <div key={n} className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl p-4 shadow-sm">
                 <div className="flex items-start gap-3 mb-2">
@@ -316,7 +316,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
                 {[
                   ['Active', 'List mein hai — kist aayegi', 'Wait karo'],
                   ['Rejected', 'Application fail, reason check karo', 'Fix karo'],
-                  ['Under Verification', 'State review chal rahi hai', '2-4 hafte wait karo'],
+                  ['Under Verification', 'State review chal rahi hai', 'Block office se follow-up karo'],
                   ['Payment Failed', 'Approved hai, payment nahi pahunchi', 'Bank/NPCI fix karo'],
                   ['Pending', 'Registration hua, verification baaki', 'Wait karo'],
                   ['Deactivated', 'Pehle active tha, issue aaya', 'Block office contact karo'],
@@ -434,7 +434,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
         <section className="mb-8">
           <SH>State Wise List. Apna State Chunein (37 States & UTs)</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Apna state select karo, 10 second countdown ke baad aapko official PM Kisan portal par PDF download ka option milega. Wahan se aap apne state/district/village ki poori list download kar sakte ho:
+            Apna state chuno, official portal khulega. Wahan district, block aur gaon chunne par us gaon ki list screen par aa jayegi:
           </p>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             {STATES_LIST.map(([icon, name, slug]) => (
@@ -449,7 +449,7 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
           </div>
           <div className="mt-4 p-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-300 dark:border-blue-700 rounded-lg">
             <p className="text-xs text-blue-800 dark:text-blue-300">
-              <strong>Halki Si Baat:</strong> Har state button par click karne ke baad 10 second ka countdown hoga, phir aapko official government portal (`pmkisan.gov.in`) par PDF download ka button milega. Wahan se aap apne district/block/village ki list select karke download kar sakte hain.
+              <strong>Dhyaan do:</strong> ye list sirf official portal pmkisan.gov.in par khulti hai, is site par koi list nahi banti aur yahan koi Aadhaar ya OTP nahi manga jaata. PDF chahiye to list khulne ke baad browser se Print → Save as PDF karo.
             </p>
           </div>
         </section>

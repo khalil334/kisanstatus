@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-05T02:01:06+05:30';
-const MODIFIED = '2026-08-11T13:56:37+05:30';
+const MODIFIED = '2026-12-14T11:12:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisan24viKist2026', title: '24vi Kist Status' },
@@ -25,7 +25,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Bina OTP ke payment status kaise check karu?',
-    a: 'OTP nahi hai? Koi baat nahi. Beneficiary List wale option mein jao. Apna State select karo, phir District, Block, aur finally Village. Ab list mein apna naam dhundo. Ye tarika OTP ke bina kaam karta hai. Ya phir status check mein seedha Aadhaar number daal do - OTP nahi maangega.'
+    a: 'Gaon ki Beneficiary List bina OTP khul jaati hai — State, District, Block, Village chun kar naam dekh sakte ho. Lekin apna personal payment status (eKYC, seeding, kist history) dekhne ke liye Know Your Status mein registration number aur registered mobile par aaya OTP chahiye. Aadhaar ya mobile number seedha daal kar status khulne wala purana tarika ab mat dhoondo, portal badal chuka hai.'
   },
   {
     q: 'Naam correction karne ke baad payment kab aayegi?',
@@ -89,12 +89,16 @@ export default function PmKisanMasterGuide2026({ article }: { article: ArticleMe
         <div className="my-6 p-5 bg-amber-50 dark:bg-amber-900/20 border-2 border-amber-400 dark:border-amber-700 border-l-[6px] rounded-xl">
           <h2 className="text-base font-black text-amber-800 dark:text-amber-300 mb-2">Sach Baat</h2>
           <p className="text-sm text-amber-900 dark:text-amber-200 leading-relaxed mb-2">
-            Har saal ₹6,000 milna chahiye - ye toh aapko pata hai. Lekin pata hai kya? Kareeb 40% kisanon ko payment ruk jaati hai. Kabhi eKYC nahi hui hoti, kabhi naam galat likha hota hai, kabhi bank account mein koi dikkat.
+            ₹6,000 saal ke hain, teen kiston mein. Rukawat aksar rakam par nahi, record par aati hai — eKYC adhoori, naam ki spelling alag, ya bank seeding band.
           </p>
           <p className="text-sm text-amber-900 dark:text-amber-200 leading-relaxed">
-            Yeh guide unhi 40% kisanon ke liye likhi gayi hai. Registration, eKYC, payment check, naam correction, rejected list - sab kuch ek hi jagah milega. Koi ghuma-phira ke baat nahi, seedha solution.
+            Isiliye ye page registration se shuru nahi hota. Pehle ye dekho ki aapka record kahan atka hai, phir wahi wala hissa padho. Baaki sab baad mein.
           </p>
         </div>
+
+        <p className="text-sm text-[var(--color-text-muted)] leading-relaxed mb-8">
+          Aaj ki sthiti, 14 December 2026 ko check ki hui: 24vi kist 30 October 2026 ko ja chuki hai, 25vi kist ki official tareekh abhi announce nahi hui. Scheme 2030-31 tak chalegi, ye faisla ho chuka hai — to intezar date ka hai, scheme band hone ka nahi. Tareekh aate hi <Link href="/articles/hi/pm-kisan-25vi-kist" className="text-[var(--color-primary)] underline font-medium">25vi kist wale page</Link> par sabse pehle update milega, aur pushti hamesha <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline font-medium">pmkisan.gov.in</a> se hi karna.
+        </p>
 
         <section className="mb-8">
           <SH>PM Kisan Kya Hai? (PM Kisan Samman Nidhi Scheme)</SH>
@@ -102,7 +106,7 @@ export default function PmKisanMasterGuide2026({ article }: { article: ArticleMe
             Central government ki ek scheme hai ye. <strong>PM Kisan Samman Nidhi</strong> ke naam se bhi jaani jaati hai. Har saal ₹6,000 milte hain - teen installments mein (har 4 mahine mein ₹2,000). Seedha aapke bank account mein aata hai paisa.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Kaun le sakta hai? Jo kheti karta hai. Chahe zameen 0.1 acre ho ya 50 acre - farak nahi padta. Tenant farmer bhi le sakta hai, bas zameen wale ka NOC chahiye.
+            Fayda us kisan parivar ko milta hai jiske naam zameen ka record hai; zameen chhoti ho ya badi, rakam wahi ₹6,000 rehti hai. Sirf batai par kheti karne se apne aap eligibility nahi ban jaati — state ke land record mein naam hona asal shart hai, isliye registration se pehle khatauni wala naam zaroor mila lo.
           </p>
           <IB>
             <strong>Gaur Karein:</strong> Ye loan nahi hai bhai. Wapas nahi karna padega. Pure tarah free hai. Government ka gift hai kisanon ke liye.
@@ -250,9 +254,9 @@ export default function PmKisanMasterGuide2026({ article }: { article: ArticleMe
           <SH>PM Kisan Payment Status Check Kaise Kare?</SH>
           <StepList>
             <SI n={1}>pmkisan.gov.in kholo - Farmers Corner mein jao</SI>
-            <SI n={2}>Beneficiary Status par click karo</SI>
-            <SI n={3}>Aadhaar number daalo - Get Data dabao</SI>
-            <SI n={4}>Complete history dikh jayegi - kitni aayi, kitni pending</SI>
+            <SI n={2}>Know Your Status kholo</SI>
+            <SI n={3}>Registration number daalo, registered mobile par aaya OTP bharo</SI>
+            <SI n={4}>eKYC, land seeding, bank seeding aur kist history — sab ek screen par milega</SI>
           </StepList>
 
           <div className="mt-4 p-4 bg-blue-50 dark:bg-blue-900/20 border-2 border-blue-500 dark:border-blue-700 rounded-xl">
@@ -398,8 +402,8 @@ export default function PmKisanMasterGuide2026({ article }: { article: ArticleMe
           </p>
           <StepList>
             <SI n={1}>pmkisan.gov.in kholo - Farmers Corner mein jao</SI>
-            <SI n={2}>Beneficiary Status par click karo</SI>
-            <SI n={3}>Aadhaar number daalo</SI>
+            <SI n={2}>Know Your Status kholo, registration number aur OTP se login karo</SI>
+            <SI n={3}>Neeche installment history wala hissa dekho</SI>
             <SI n={4}>Complete table dikh jayegi:</SI>
           </StepList>
           <div className="overflow-x-auto my-4 rounded-xl border border-[var(--color-border)] shadow-sm">
