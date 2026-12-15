@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-23T02:40:59+05:30';
-const MODIFIED = '2026-08-30T09:15:00+05:30';
+const MODIFIED = '2026-12-15T12:00:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisan24viKist2026', title: '24vi Kist Status' },
@@ -26,7 +26,7 @@ const FAQS_DATA = [
   { q: 'Status me "Rejected" ya "Returned by Bank" dikhe toh?', a: 'Iska matlab bank ne paisa wapas bhej diya, aksar galat IFSC, naam mismatch, ya band account ki wajah se. Ye apne aap theek nahi hota; portal ke correction option se galti sudhaar kar dobara process karwana padta hai.' },
   { q: 'OTP nahi aa raha, kya karoon?', a: 'Registered mobile number purana ya band ho gaya hoga. Nazdeeki CSC par jaakar number update karwa lo. Uske baad OTP naye number par aayega.' },
   { q: '24vi kist kab tak expect karein?', a: 'Expect karne ki baat khatam — 24vi kist 30 October 2026 ko release ho chuki hai. Banaskantha, Gujarat se shuruaat hui aur ₹2,000 seedha DBT se khaaton me bheje gaye. Agar aapke status me FTO generated dikh raha hai phir bhi paisa nahi aaya, to masla date ka nahi hai; Aadhaar seeding aur account ki jaanch karwao. 25vi kist ki official date abhi announce nahi hui hai — pakki tareekh sirf pmkisan.gov.in ya PIB ke elaan se hi milegi.' },
-  { q: 'Helpline par kya-kya ready rakhna chahiye?', a: 'Official helpline 155261 ya 011-24300606 par call karne se pehle Aadhaar number, registration number aur bank account details saamne rakh lo. Operator shuru mein yahi poochta hai.' },
+  { q: 'Helpline par kya ready rakhna chahiye?', a: 'Official helpline 155261 ya 011-24300606 par call karne se pehle apna PM-Kisan registration number aur status mein dikh raha exact message saamne rakho. OTP kisi ko kabhi mat batao — helpline wala bhi nahi maangta, jo maange wo fraud hai.' },
 ];
 
 export default function PmKisanFtoGeneratedKaMatlabKyaHai({ article }: { article: ArticleMeta }) {
@@ -219,6 +219,9 @@ export default function PmKisanFtoGeneratedKaMatlabKyaHai({ article }: { article
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
             <strong>24vi kist kab?</strong> Wo to 30 October 2026 ko release ho chuki hai. Agar aapke status mein FTO generated dikh raha hai lekin khaate mein paisa abhi tak nahi aaya, toh dikkat date ki nahi, account ya Aadhaar seeding ki ho sakti hai — pehle wahi check karo. Aur 25vi kist ki pakki date abhi announce nahi hui; woh sirf pmkisan.gov.in ya PIB ke elaan se aati hai, kisi YouTube video ya WhatsApp forward se nahi. Detail ke liye padhein:{' '}
             <Link href="/articles/PmKisan24viKist2026" className="underline font-semibold text-[var(--color-primary)] hover:opacity-80">24vi Kist. Latest Update</Link>.
+          </p>
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
+            <strong>15 December 2026 ki sthiti:</strong> 25vi kist (December 2026–March 2027 wali) ki official date abhi announce nahi hui, isliye uske liye FTO abhi banna shuru nahi hoga. Agar aaj status mein purani kist ka FTO generated dikh raha hai aur paisa nahi aaya, to wohi upar wali jaanch — Aadhaar seeding, account band to nahi, naam match — pehle karwao. Date ka elaan aate hi ye page update hoga.
           </p>
           <DB>
             eKYC abhi tak pending hai? Aaj hi karwa lo, bina iske kist rok di jati hai. OTP wali to ghar baithe ho jati hai. Poora process:{' '}
@@ -431,7 +434,7 @@ export default function PmKisanFtoGeneratedKaMatlabKyaHai({ article }: { article
             </div>
             <div className="border-l-4 border-blue-500 dark:border-blue-700 pl-4 py-1">
               <h3 className="font-black text-[var(--color-text)] text-sm mb-1">Helpline Try Karein</h3>
-              <p className="text-xs text-[var(--color-text-muted)]">Official helpline: <strong>155261</strong> ya <strong>011-24300606</strong>. Call karte waqt Aadhaar number, registration number aur bank account details saath rakhein, sawal karte hi maangenge.</p>
+              <p className="text-xs text-[var(--color-text-muted)]">Official helpline: <strong>155261</strong> ya <strong>011-24300606</strong>. Call karte waqt registration number aur status ka exact message saath rakhein. OTP kabhi kisi ko na dein.</p>
             </div>
             <div className="border-l-4 border-green-500 dark:border-green-700 pl-4 py-1">
               <h3 className="font-black text-[var(--color-text)] text-sm mb-1">Kuch Na Ho Toh CSC Jaayein</h3>

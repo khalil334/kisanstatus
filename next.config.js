@@ -65,6 +65,9 @@ const nextConfig = {
       { source: '/articles/pm-kisan-rejected-list-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/pm-kisan-payment-failed-status-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/nano-dap-500ml-price-in-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      // GSC 2026-12-15: ye slug 929 impressions/0 clicks par 404 tha, asal page upar wala hai.
+      { source: '/articles/nano-dap-fertilizer-price-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      { source: '/articles/pm-kisan-21vi-kist-status-check-hindi', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
       // Old Hindi URLs still collecting GSC impressions (2026-12-12 audit).
       { source: '/articles/hi/iffco-nano-dap-kharid', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
       { source: '/articles/hi/msp-list', destination: '/articles/msp-list-2026-27', permanent: true },

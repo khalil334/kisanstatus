@@ -7,7 +7,7 @@ import SourcesSection from '@/components/ui/SourcesSection';
 import BrandedPhoto from '@/components/BrandedPhoto';
 
 const PUBLISHED = '2026-06-24T04:22:58+05:30';
-const MODIFIED = '2026-12-12T12:00:00+05:30';
+const MODIFIED = '2026-12-15T12:00:00+05:30';
 
 const RELATED = [
   { slug: 'soil-health-card-complete-guide-2026', title: 'Soil Health Card Guide' },
@@ -17,6 +17,7 @@ const RELATED = [
 
 const FAQS_DATA = [
   { q: 'Nano DAP 500ml price India mein 2026 kya hai?', a: 'IFFCO ka official rate ₹600 per 500ml bottle hai. Yahi MRP IFFCO ne khud release ki hai aur cooperative societies se bhi bottle isi rate par milti hai. Isse sasta bechne wale online seller aksar unauthorized hote hain, IFFCO unke khilaf legal action bhi le chuka hai. Authorized dealer se hi lein.' },
+  { q: '250ml wali chhoti bottle kitne ki hai?', a: 'IFFCO ki usi price list mein 250ml bottle ka MRP ₹350 hai, GST samet. Per ml hisab se badi 500ml bottle sasti padti hai (₹1.20/ml ke aas-paas, chhoti ₹1.40/ml), isliye poora acre spray karna ho to badi bottle hi samajhdari hai. Chhoti bottle sirf chhote plot ya pehli baar try karne ke liye theek hai.' },
   { q: 'Normal DAP (50kg bori) ka rate kitna hai?', a: 'Subsidized rate lagbhag ₹1,350 per bori chal raha hai. Yahi rate POS machine se kharidne par milta hai. Dealer isse zyada maange to wo overcharging hai; receipt maango aur zila krishi adhikari se shikayat kar sakte ho. Bina subsidy DAP ki asli laagat ₹3,000+ hai, farak sarkar deti hai.' },
   { q: 'Dealer ko ek bottle kitne mein padti hai?', a: 'IFFCO ki price list (1 January 2025 se lagu) mein Nano DAP 500ml ka issue price ₹521.42 hai; 5% GST jodne par dealer ki laagat takreeban ₹547.50 baithti hai, aur kisan ke liye MRP ₹600 hai. Yani dealer ka margin bottle par ₹52 ke aas-paas hai. ₹600 se zyada maange to receipt maango, wo overcharging hai.' },
   { q: '1 acre ke liye foliar spray ka dosage kitna hota hai?', a: 'Label ke mutabik 500ml per acre, 100-150 litre paani mein ghol kar 2-3 baar spray. Crop ke hisaab se KVK dosage thoda change bhi karwa sakta hai.' },
@@ -83,7 +84,7 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
         <div className="my-6 p-5 bg-green-50 dark:bg-green-900/20 border-2 border-green-400 dark:border-green-700 rounded-xl">
           <h2 className="text-base font-black text-green-800 dark:text-green-300 mb-2">Quick Answer</h2>
           <p className="text-sm text-green-800 dark:text-green-300 leading-relaxed">
-            <strong>Nano DAP 500 ml price: ₹600.</strong> Ye IFFCO ki apni price list ka MRP hai (1 January 2025 se lagu list, humne 12 December 2026 ko dobara check ki). Dealer ko bottle GST samet takreeban ₹547.50 mein padti hai, isliye dukaan par ₹600 se ek rupaya zyada dena overcharging hai, aur kaafi sasta offer unauthorized seller ki nishani. <strong>Dosage:</strong> 500ml per acre, 100-150L paani mein, 2-3 sprays. Dosage apne crop ke hisaab se KVK se confirm karein.
+            <strong>Nano DAP 500 ml price: ₹600.</strong> Ye IFFCO ki apni price list ka MRP hai (1 January 2025 se lagu list, humne 15 December 2026 ko dobara check ki). Dealer ko bottle GST samet takreeban ₹547.50 mein padti hai, isliye dukaan par ₹600 se ek rupaya zyada dena overcharging hai, aur kaafi sasta offer unauthorized seller ki nishani. <strong>Dosage:</strong> 500ml per acre, 100-150L paani mein, 2-3 sprays. Dosage apne crop ke hisaab se KVK se confirm karein.
           </p>
         </div>
 
@@ -101,7 +102,7 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
         </section>
 
         <section className="mb-8">
-          <SH>Nano DAP Price 500 ml, 2026 Ka Estimated Range</SH>
+          <SH>Bottle Ke Hisab Se Rate — 500ml Aur 250ml</SH>
           <div className="overflow-x-auto my-4 rounded-xl border border-[var(--color-border)] shadow-sm">
             <table className="w-full text-sm border-collapse">
               <thead>
@@ -114,6 +115,7 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
               <tbody>
                 {[
                   ['IFFCO Nano DAP (MRP)', '₹600', '500ml'],
+                  ['IFFCO Nano DAP chhoti bottle (MRP)', '₹350', '250ml'],
                   ['Dealer ki laagat (issue price ₹521.42 + 5% GST)', '≈ ₹547.50', '500ml'],
                   ['IFFCO Nano Urea (comparison)', '₹225 MRP', '500ml'],
                   ['Traditional DAP (Granular, subsidized)', '₹1,350', '50kg bag'],
@@ -128,7 +130,7 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
             </table>
           </div>
           <WB>
-            <strong>Rate kahan se liya:</strong> IFFCO ki &lsquo;Issue price and MRP of IFFCO fertiliser&rsquo; price list, jo 1 January 2025 se lagu hai — usi mein Nano DAP 500ml ka issue price ₹521.42 aur MRP ₹600 saaf likha hai. 12 December 2026 ko humne ye list dobara khol kar rate mila liya; tab tak koi nayi list nahi aayi thi. State badalne se ye rate nahi badalta.
+            <strong>Rate kahan se liya:</strong> IFFCO ki &lsquo;Issue price and MRP of IFFCO fertiliser&rsquo; price list, jo 1 January 2025 se lagu hai — usi mein Nano DAP 500ml ka issue price ₹521.42 aur MRP ₹600 saaf likha hai. 15 December 2026 ko humne ye list dobara khol kar rate mila liya — 500ml ₹600 aur chhoti 250ml bottle ₹350, dono GST samet. Nayi list aaye to MRP badal sakta hai, isliye kharidte waqt bottle par chhapa MRP zaroor mila lo. State badalne se ye rate nahi badalta.
           </WB>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mt-4">
             Bahut kisan yahan sirf <strong>normal DAP bori ka rate</strong> dekhne aate hain, isliye wo baat alag se saaf kar dein. IFFCO ki 50kg granular DAP bori ka subsidized rate lagbhag <strong>₹1,350</strong> chal raha hai (bina subsidy iski asli laagat ₹3,000+ baithti hai, farak sarkar bharti hai). Dukaan par isse zyada maange to receipt zaroor lein, subsidized khaad ka rate poore desh me lagbhag ek jaisa hota hai. POS machine se hi kharidein, tabhi subsidy wala rate milta hai.
@@ -475,7 +477,7 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
         <SourcesSection
           checkedOn={MODIFIED}
           sources={[
-            { label: 'IFFCO price list (1 Jan 2025 se lagu)', href: 'https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2025-02/Issue-price-and-MRP-of-IFFCO-fertiliser.pdf', note: 'Nano DAP 500ml: issue price ₹521.42, MRP ₹600 — 12 Dec 2026 ko check kiya' },
+            { label: 'IFFCO price list (1 Jan 2025 se lagu)', href: 'https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2025-02/Issue-price-and-MRP-of-IFFCO-fertiliser.pdf', note: 'Nano DAP 500ml MRP ₹600, 250ml MRP ₹350 — 15 Dec 2026 ko check kiya' },
             { label: 'IFFCO (iffco.in)', href: 'https://www.iffco.in', note: 'product specification aur dealer network' },
             { label: 'IFFCO Bazar / apna nazdeeki sahakari samiti kendra', note: 'asli bottle wahi milti hai. Price table isi ke rates par aadharit hai' },
           ]}

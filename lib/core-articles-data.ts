@@ -187,9 +187,9 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'pm-kisan-fto-generated-ka-matlab-kya-hai',
     title: 'FTO Ka Full Form & FTO Generated Meaning',
-    desc: 'FTO ka full form Fund Transfer Order. Generated dikhe to order ban gaya, paisa bank se aata hai. Der ho to 15/30 din par kya karein.',
+    desc: 'FTO generated matlab Fund Transfer Order ban gaya, paisa bank ke paas hai. 25vi kist ki date abhi announce nahi — der ho to kya check karein, andar.',
     ogTitle: 'FTO Ka Full Form: FTO Generated/Processed Meaning',
-    seoTitle: 'FTO Ka Full Form Aur Paisa Kab Aayega',
+    seoTitle: 'FTO Generated Matlab: Paisa Kab Aayega',
     keywords: [
       'FTO ka full form',
       'FTO full form in hindi',
@@ -206,7 +206,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'pm-kisan-fto-generated-ka-matlab-kya-hai',
     category: 'status-check',
     publishedTime: '2026-06-23T02:40:59+05:30',
-    modifiedTime: '2026-11-10T10:00:00+05:30',
+    modifiedTime: '2026-12-15T12:00:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('pm-kisan-fto-generated-ka-matlab-kya-hai'),
@@ -218,7 +218,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'NanoDap500mlPriceInIndia2026',
     title: 'Nano DAP 500ml Ka Sahi Rate (IFFCO) Kya Hai',
     seoTitle: 'Nano DAP 500ml Price 2026: ₹600 IFFCO Rate',
-    desc: 'Nano DAP 500 ml ka rate ₹600 hai — IFFCO ki price list se 12 Dec 2026 ko verify kiya. Dealer ki laagat, ek acre ki matra aur spray ka tarika bhi andar hai.',
+    desc: 'Nano DAP 500ml ₹600, 250ml ₹350 — IFFCO price list se 15 Dec 2026 ko verify. Dealer laagat, acre ki matra aur spray tarika bhi andar hai.',
     ogTitle: 'Nano DAP 500ml Price 2026 India',
     keywords: [
       'Nano DAP 500ml price India 2026',
@@ -233,7 +233,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'NanoDap500mlPriceInIndia2026',
     category: 'farming',
     publishedTime: '2026-06-24T04:22:58+05:30',
-    modifiedTime: '2026-12-12T12:00:00+05:30',
+    modifiedTime: '2026-12-15T12:00:00+05:30',
     readingTime: 7,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('NanoDap500mlPriceInIndia2026'),
