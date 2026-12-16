@@ -4,13 +4,13 @@ import type { HindiArticle } from '@/lib/hindi-articles-data';
 export const HINDI_KISANGUIDES_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/tractor-subsidy',
-    titleHi: 'ट्रैक्टर सब्सिडी 2027: किस राज्य में कितनी छूट? पूरी लिस्ट',
-    seoTitleHi: 'ट्रैक्टर सब्सिडी 2027: राज्यवार लिस्ट',
-    desc: 'ट्रैक्टर सब्सिडी 2027 में 50% तक छूट: UP, बिहार, MP, राजस्थान और हरियाणा की राज्यवार subsidy list, पात्रता शर्तें और online आवेदन का पूरा तरीका जानिए।',
+    titleHi: 'ट्रैक्टर सब्सिडी: SMAM में 40-50% कैसे मिलती है, राज्यवार रास्ता',
+    seoTitleHi: 'ट्रैक्टर सब्सिडी 2026-27: राज्यवार आवेदन',
+    desc: 'कोई अलग PM Tractor Yojana नहीं है: SMAM/PM-RKVY और राज्य योजनाओं से 40-50% तक subsidy, cap, lottery/token और UP-बिहार-MP समेत राज्यवार portal का सच।',
     keywords: ['ट्रैक्टर सब्सिडी 2027', 'tractor subsidy state wise'],
     category: 'agri-business',
     publishedTime: '2026-08-09T00:42:08+03:00',
-    modifiedTime: '2026-08-09T00:42:08+03:00',
+    modifiedTime: '2026-12-16T12:00:00+05:30',
     author: AUTHOR_NAME,
     component: 'TractorSubsidy2027StateWiseList',
     ogImage: '/images/articles/hindi-yojna/tractor-subsidy/tractor-kisan-khet.webp',

@@ -112,6 +112,18 @@ export default function TractorSubsidy2027StateWiseList({ article }: { article: 
         जो है, वह इससे थोड़ा जटिल. पर काम का, system है। चलिए बिना घुमाए समझते हैं।
       </p>
 
+      <Callout tone="amber">
+        <strong>16 दिसंबर 2026 की स्थिति:</strong> SMAM अब PM-RKVY के तहत कृषि यंत्रीकरण घटक के रूप में
+        चलती है और आवेदन केंद्र के{' '}
+        <a href="https://agrimachinery.nic.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">
+          agrimachinery.nic.in
+        </a>{' '}
+        या अपने राज्य के पोर्टल पर होता है। सामान्य दर आमतौर पर 40% और SC/ST, लघु-सीमांत व महिला
+        किसानों के लिए 50% तक रहती है, पर हर मशीन की अधिकतम सीमा अलग है। पूरे भारत की कोई एक
+        &ldquo;2027 last date&rdquo; नहीं होती — window राज्य खोलता है, इसलिए इस page को date का
+        वादा न समझें; आवेदन से पहले अपने राज्य की ताज़ा सूचना ज़रूर देखें।
+      </Callout>
+
       <Figure
         src="/images/articles/hindi-yojna/tractor-subsidy/tractor-kisan-khet.webp"
         alt="खेत में अपने ट्रैक्टर के पास खड़ा किसान"

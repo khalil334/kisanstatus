@@ -5,7 +5,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-06T00:28:21+05:30';
-const MODIFIED = '2026-11-06T13:13:00+05:30';
+const MODIFIED = '2026-12-16T12:00:00+05:30';
 
 const RELATED_CARDS = [
   {
@@ -48,7 +48,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Joint account mein payment fail ho rahi hai. Kyun?',
-    a: 'Scheme ka rule saaf hai. Sirf "Individual Savings Account" accept hota hai. Joint, Current, ya Business account mein paisa nahi jaata. Naya individual account khulwa kar portal update karein.',
+    a: 'Paisa Aadhaar se seeded account mein jata hai, is liye apne naam ka savings account sabse saaf rasta hai. Joint ya current account par seeding atke to branch se poochho ki DBT mapping kis account par active hai; zaroorat pade to apne naam ka savings account khulwa kar usi par seeding karwao.',
   },
 ];
 
@@ -83,7 +83,7 @@ export default function PmKisanPaymentFailedFix2026({ article }: { article: Arti
 
         <div className="my-6 p-5 bg-blue-50 dark:bg-blue-900/20 border-l-4 border-blue-500 rounded-r-xl">
           <p className="text-sm md:text-base text-blue-900 dark:text-blue-100 leading-relaxed font-medium">
-            <strong>Bina Ghuma Phira Ke:</strong> PM Kisan payment failed hone ka sabse bada karan <strong>Aadhaar NPCI seeding</strong> ka na hona, galat IFSC code, ya dormant bank account hai. Paisa gaya nahi hai, bas bank tak pahunchne se pehle atak gaya hai. Apni branch jaakar "DBT Seeding" karwayein ya portal par bank details correct karein. Pending kistein problem fix hone ke baad mil jaayengi.
+            <strong>Bina Ghuma Phira Ke:</strong> PM Kisan payment failed hone ka sabse bada karan <strong>Aadhaar NPCI seeding</strong> ka na hona, galat IFSC code, ya dormant bank account hai. Paisa gaya nahi hai, bas bank tak pahunchne se pehle atak gaya hai. Apni branch jaakar "DBT Seeding" karwayein ya portal par bank details correct karein. Eligible period ki pending rakam correction ke baad agli payment cycle mein aa sakti hai — lekin pehle wajah theek karna zaroori hai.
           </p>
         </div>
 
@@ -111,6 +111,18 @@ export default function PmKisanPaymentFailedFix2026({ article }: { article: Arti
           <p className="text-sm text-red-900 dark:text-red-200 leading-relaxed">
             Jis din bhi problem fix hogi, pending kistein (arrears) ek saath ya alag-alag transactions mein aapke account mein aa jaayengi. Neeche har wajah alag se samjhayi hai, apni waali dhundh lo aur usi wajah par kaam shuru karo.
           </p>
+        </div>
+
+        <div className="my-6 p-5 bg-amber-50 dark:bg-amber-900/20 border border-amber-300 dark:border-amber-700 rounded-xl">
+          <h2 className="text-base font-black text-amber-900 dark:text-amber-200 mb-2">December 2026 mein pehle ye teen cheezein dekho</h2>
+          <p className="text-sm text-amber-900 dark:text-amber-100 leading-relaxed mb-3">
+            24vi kist 30 October 2026 ko ja chuki hai aur 25vi kist ki official date 16 December 2026 tak announce nahi hui. Is liye abhi bank ke chakkar se pehle pmkisan.gov.in par Know Your Status khol kar teen linein padh lo — eKYC, Land Seeding aur Aadhaar Bank Account Seeding. Teeno par Yes hai to purani failed payment ki wajah neeche wale bank reasons mein hogi. Ek par bhi No hai, to pehle wahi theek hoga; bina uske agli kist bhi atak sakti hai. Registration number aur OTP sirf official site par dalna hai, yahan ya kisi WhatsApp number par kabhi nahi.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://pmkisan.gov.in/BeneficiaryStatus_New.aspx" target="_blank" rel="noopener noreferrer" className="text-xs px-4 py-2 bg-[var(--color-primary)] text-white rounded-lg font-bold">Know Your Status ↗</a>
+            <a href="https://pmkisan.gov.in/KnowAboutEKYC.aspx" target="_blank" rel="noopener noreferrer" className="text-xs px-4 py-2 border border-[var(--color-primary)] text-[var(--color-primary)] rounded-lg font-bold">eKYC ka official tarika ↗</a>
+            <a href="https://pmkisan.gov.in/BeneficiaryList.aspx" target="_blank" rel="noopener noreferrer" className="text-xs px-4 py-2 border border-[var(--color-border)] rounded-lg font-bold">Beneficiary List ↗</a>
+          </div>
         </div>
 
         <section className="mb-8">
@@ -342,7 +354,7 @@ export default function PmKisanPaymentFailedFix2026({ article }: { article: Arti
         <section className="mb-8">
           <SH>Ruki Hui Kistein. Milengi Ya Nahi?</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Milengi. Is scheme mein installment kabhi expire nahi hoti, ye baat pakki samajh lo. Jis din problem theek hogi, system apne aap pending kistein process kar dega.
+            Aksar mil jaati hain, par ye har case mein pakka waada nahi hai. Agar aap us period mein eligible the aur rukawat sirf eKYC, seeding ya bank detail ki thi, to correction ke baad pending rakam agli cycle mein bheji ja sakti hai. Agar naam exclusion ya physical verification mein atka hai, to pehle woh case clear hoga.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
             Maan lo teen kistein fail hui thi. Toh fix hone ke baad teeno ka paisa ek saath aa sakta hai, ya kabhi kabhi alag-alag transaction mein bhi aata hai. Agar ek kist aayi aur baaki nahi aayi, ghabrao mat, kuch din aur ruk jaao.
@@ -386,12 +398,12 @@ export default function PmKisanPaymentFailedFix2026({ article }: { article: Arti
           <div className="bg-gray-50 dark:bg-gray-800 p-4 rounded-xl border border-[var(--color-border)] mb-4">
             <p className="text-xs font-mono text-[var(--color-text-muted)] mb-2">
               <strong>Email Format:</strong><br/>
-              To: pmkisan-ict@gov.in<br/>
+              Shikayat portal ke Help Desk ya helpline 155261 par darj karo. Format kuch aisa rakho:<br/>
               Subject: Payment Failed Complaint - Registration No: [Aapka Number]<br/><br/>
               Respected Sir/Madam,<br/>
               Mera naam [Aapka Naam] hai. Mera PM Kisan Registration Number [Number] hai. Meri pichli kist "Rejected by Bank" dikh rahi hai. Maine apni branch mein jaakar Aadhaar seeding aur account activation karwa liya hai. Kripya meri pending kist release karne ki kripa karein.<br/>
-              Mobile: [Aapka Number]<br/>
-              Aadhaar: [Aapka Aadhaar]
+              Mobile: [Aapka Number]<br/><br/>
+              Dhyan do: email ya WhatsApp par Aadhaar number aur OTP kabhi mat bhejo. Registration number hi kaafi hai.
             </p>
           </div>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">

@@ -385,7 +385,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'PmKisanPaymentFailedFix2026',
     title: 'PM Kisan Payment Failed? 7 Wajah Aur Unke Fix',
-    desc: 'Payment failed dikh raha hai? Aadhaar seeding, IFSC, dormant account: 7 wajah aur turant fix ka tarika. Arrears bhi milenge.',
+    seoTitle: 'PM Kisan Payment Failed: Wajah Aur Fix',
+    desc: 'Payment failed hai to pehle eKYC, land seeding aur Aadhaar bank seeding check karo. Phir IFSC, dormant account jaise bank reasons ka fix, Dec 2026 status ke sath.',
     ogTitle: 'PM Kisan Payment Failed Fix 2026',
     keywords: [
       'pm kisan payment failed',
@@ -398,7 +399,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanPaymentFailedFix2026',
     category: 'status-check',
     publishedTime: '2026-07-06T00:28:21+05:30',
-    modifiedTime: '2026-11-06T13:13:00+05:30',
+    modifiedTime: '2026-12-16T12:00:00+05:30',
     readingTime: 9,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanPaymentFailedFix2026'),
