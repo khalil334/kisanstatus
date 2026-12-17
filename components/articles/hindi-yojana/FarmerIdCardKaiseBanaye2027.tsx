@@ -10,7 +10,7 @@ const FAQS = [
   },
   {
     q: 'क्या फार्मर आईडी PM Kisan के लिए जरूरी है?',
-    a: 'UP समेत कई राज्यों में PM Kisan के लिए Farmer ID अब जरूरी कर दी गई है. बिना इसके किस्त अटक सकती है। 2026 से फसल बीमा (PMFBY) के आवेदन में भी कई राज्यों ने इसे अनिवार्य किया है। अपने राज्य का ताजा rule कृषि विभाग से confirm करें. लेकिन बनवा लेना हर हाल में समझदारी है।',
+    a: 'यहां अफवाह और सरकारी बात अलग-अलग रखिए। December 2026 तक कोई official घोषणा नहीं मिली कि Farmer ID न होने पर PM Kisan की आने वाली किस्त रोक दी जाएगी, और अगली किस्त की तारीख भी घोषित नहीं है। हां, नई registration, फसल बीमा और KCC जैसे कामों में कई जगह Farmer ID मांगी जाने लगी है, इसलिए बनवा लेना समझदारी है — पर डर के मारे किसी बिचौलिये को पैसे मत दीजिए। अपने राज्य का ताजा नियम कृषि विभाग से confirm करें, और किस्त की स्थिति pmkisan.gov.in पर ही देखें।',
   },
   {
     q: 'जमीन पिता के नाम है, मेरी आईडी बनेगी?',
@@ -159,7 +159,7 @@ export default function FarmerIdCardKaiseBanaye2027({ article }: { article: Hind
         जरूरत नहीं।
       </p>
 
-      <p className="text-xs text-[var(--color-text-muted)]">✓ तथ्य जांचे गए: 10/11/2026 · स्रोत: PIB, agristack.gov.in</p>
+      <p className="text-xs text-[var(--color-text-muted)]">✓ तथ्य जांचे गए: 17/12/2026 · स्रोत: PIB backgrounder 5 दिसंबर 2026, agristack.gov.in, upfr.agristack.gov.in</p>
 
       <Figure
         priority
@@ -167,6 +167,14 @@ export default function FarmerIdCardKaiseBanaye2027({ article }: { article: Hind
         alt="AgriStack के तहत बनने वाला Farmer ID card का नमूना"
         caption="Farmer ID. खेती की दुनिया का आधार, एक unique number में पहचान, जमीन और बैंक"
       />
+
+      <Note tone="ok">
+        <strong>दिसंबर 2026 का हाल:</strong> PIB के 5 दिसंबर 2026 backgrounder के मुताबिक 30 नवंबर 2026 तक
+        देश में <strong>11.64 करोड़ Farmer ID</strong> बन चुकी थीं। उत्तर प्रदेश के किसान अपना registration
+        राज्य के आधिकारिक portal <strong>upfr.agristack.gov.in</strong> (UP Farmer Registry) पर करते हैं —
+        नीचे UP वालों के लिए अलग से रास्ता और एक जरूरी चेतावनी दी है, क्योंकि camp की तारीखों को लेकर
+        बाजार में आधी-अधूरी खबरें घूम रही हैं।
+      </Note>
 
       <Sec>किसान आईडी (Farmer ID) है क्या चीज?</Sec>
       <p>
@@ -219,13 +227,6 @@ export default function FarmerIdCardKaiseBanaye2027({ article }: { article: Hind
         जो अड़चन बाकी सब से ज्यादा बार आती है, वह पहले ही बता दें, <strong>land record में नाम की spelling
         आधार से अलग होना</strong>। &quot;राम कुमार&quot; आधार में और &quot;रामकुमार&quot; खतौनी में. बस, verification
         अटक गया। Registration से पहले दोनों record मिला लें; फर्क हो तो पहले तहसील से ठीक कराएं।
-      </p>
-      <p>
-        Maharashtra के किसानों के लिए एक राहत की खबर भी है। 7 नवंबर 2026 को राज्य के राजस्व मंत्री चंद्रशेखर
-        बावनकुले ने कहा कि जिन किसानों के land record या cultivation details अधूरे हैं, वे भी verify हो सकते
-        हैं — crop inspection अब Talathi स्तर पर e-Ferfar से होगी, और इससे करीब 70 लाख किसानों को फायदा होगा।
-        यह बात सिर्फ Maharashtra के लिए है; इसका कोई official नोटिस अभी maharashtra.gov.in पर नहीं मिला है,
-        इसलिए इसे बाकी राज्यों का नियम न समझें।
       </p>
 
       <Sec>मोबाइल से Online registration. घर बैठे, step-by-step</Sec>
@@ -473,8 +474,9 @@ export default function FarmerIdCardKaiseBanaye2027({ article }: { article: Hind
           PIB release, 24 अक्टूबर 2026
         </a>
         )। इसी registry के जरिए अब तक <strong>6 करोड़ से ज्यादा किसानों</strong> को अलग-अलग योजनाओं का
-        सीधा फायदा मिल चुका है। यानी ID बनवाना अब किसी आने वाले नियम की तैयारी नहीं, चल रही व्यवस्था
-        का हिस्सा है।
+        सीधा फायदा मिल चुका है। गिनती आगे भी बढ़ी — PIB backgrounder (5 दिसंबर 2026) के मुताबिक
+        30 नवंबर 2026 तक <strong>11.64 करोड़ Farmer ID</strong> बन चुकी थीं। यानी ID बनवाना अब किसी
+        आने वाले नियम की तैयारी नहीं, चल रही व्यवस्था का हिस्सा है।
       </p>
       <p>
         इस registry का फायदा कागज पर नहीं, जमीन पर भी दिख चुका है। महाराष्ट्र ने Kharif 2025 के
@@ -514,9 +516,49 @@ export default function FarmerIdCardKaiseBanaye2027({ article }: { article: Hind
         आगे यह पूरे DBT system की रीढ़ बनने वाली है। तात्पर्य. जो किसान PM Kisan की{' '}
         <Link href="/articles/PmKisanMasterGuide2026">किस्त लेते हैं</Link> या{' '}
         <Link href="/articles/KisanCreditCardOnlineApply2026">KCC</Link> बनवाना चाहते हैं, उनके लिए यह आईडी
-        आज नहीं तो कल जरूरी होगी ही। जितनी जल्दी बनवा लें, उतना आराम. आखिरी वक्त पर सबको एक साथ याद
-        आती है और काम हफ्तों खिंचता है।
+        काम आएगी। एक बात फिर साफ कर दें — Farmer ID न होने पर अगली किस्त रोकने की कोई official
+        घोषणा December 2026 तक नहीं मिली है, ऐसी खबरों पर घबराकर पैसे न दें। फिर भी जितनी जल्दी बनवा
+        लें, उतना आराम; आखिरी वक्त पर सबको एक साथ याद आती है और काम हफ्तों खिंचता है।
       </p>
+
+      <Sec>उत्तर प्रदेश वालों के लिए: UP Farmer Registry (UPFR) का रास्ता</Sec>
+      <p>
+        UP में यही काम <strong>UP Farmer Registry</strong> कहलाता है और इसका आधिकारिक portal है{' '}
+        <a href="https://upfr.agristack.gov.in" target="_blank" rel="noopener noreferrer">
+          upfr.agristack.gov.in
+        </a>
+        । तरीका वही है जो ऊपर लिखा है, बस जमीन वाला हिस्सा UP की खतौनी से मिलता है — जिला, तहसील,
+        गांव चुनकर खाता/गाटा नंबर डालिए, portal आपके नाम और हिस्से (अंश) को record से मिलाएगा।
+        यहीं सबसे ज्यादा अटकाव होता है: खतौनी में नाम की spelling आधार से अलग, या विरासत के बाद
+        नामांतरण अधूरा। ऐसा हो तो पहले लेखपाल/तहसील से record ठीक कराइए, portal पर बार-बार
+        apply करने से कुछ नहीं होगा।
+      </p>
+      <p>
+        December में गांव-गांव registration camp की खबरें खूब चली हैं, कुछ खबरों में 31 दिसंबर 2026
+        तक camp चलने की बात है। सच यह है कि हमें इस तारीख का कोई official UP सरकारी notification
+        नहीं मिला, इसलिए इसे पक्की आखिरी तारीख मानकर भाग-दौड़ मत कीजिए। अपने ग्राम सचिवालय या
+        लेखपाल से पूछ लीजिए कि आपके गांव में camp कब है — और camp न भी लगे तो portal और जन सेवा
+        केंद्र (CSC) का रास्ता खुला रहता है। एक नियम हर जगह लागू है: आधार नंबर और OTP सिर्फ
+        आधिकारिक portal पर या CSC पर सामने बैठकर डालें, किसी website या फोन करने वाले को कभी नहीं।
+      </p>
+      <div className="my-5 flex flex-col sm:flex-row gap-3">
+        <a
+          href="https://upfr.agristack.gov.in"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-center text-sm px-4 py-2.5 bg-[var(--color-primary)] text-white rounded-lg font-bold hover:bg-[var(--color-primary-dark)] transition-colors"
+        >
+          UP Farmer Registry खोलें ↗
+        </a>
+        <a
+          href="https://pmkisan.gov.in"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-center text-sm px-4 py-2.5 border border-[var(--color-border)] rounded-lg font-bold text-[var(--color-text)]"
+        >
+          PM Kisan status — pmkisan.gov.in ↗
+        </a>
+      </div>
 
       <Sec>राज्य-दर-राज्य हाल. कहां क्या चल रहा है</Sec>
       <p>
