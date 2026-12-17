@@ -133,7 +133,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     title: 'Kisan Credit Card Apply: ₹3 ya ₹5 Lakh, 4% Byaj Kis Par?',
     desc: 'KCC limit ₹3 lakh hai ya ₹5 lakh? Dec 2026 mein PIB aur RBI kagaz alag baat kyun kehte hain, 4% byaj kis hisse par milega, JanSamarth apply aur documents — seedha jawab.',
     ogTitle: 'KCC Online Apply: ₹3 Lakh 4% Loan 2026',
-    seoTitle: 'Kisan Credit Card Apply 2026: Limit Aur 4% Byaj',
+    seoTitle: 'Kisan Credit Card 2026: Limit, 4% Byaj',
     keywords: [
       'kisan credit card online apply 2026',
       'KCC apply online',
