@@ -88,6 +88,10 @@ const nextConfig = {
       { source: '/beneficiary-list', destination: '/articles/PmKisanBeneficiaryList2026', permanent: true },
       // GSC redirect error 2026-12-14: /scheme/kcc was a live 404.
       { source: '/scheme/kcc', destination: '/articles/KisanCreditCardOnlineApply2026', permanent: true },
+      // GSC 404 samples checked live 2026-12-17: clear destinations only.
+      { source: '/articles/kisan-credit-card-status', destination: '/articles/KisanCreditCardOnlineApply2026', permanent: true },
+      { source: '/articles/pm-kisan-21st-kist-status', destination: '/articles/PmKisan24viKist2026', permanent: true },
+      { source: '/hi/pm-kisan', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
       { source: '/articles/loan/KisanCreditCardOnlineApply2026', destination: '/articles/KisanCreditCardOnlineApply2026', permanent: true },
       { source: '/articles/farming/pm-fme-yojana-food-processing', destination: '/articles/pm-fme-yojana-food-processing', permanent: true },
       { source: '/articles/farming/pm-matsya-sampada-yojana-fish-farming', destination: '/articles/pm-matsya-sampada-yojana-fish-farming', permanent: true },

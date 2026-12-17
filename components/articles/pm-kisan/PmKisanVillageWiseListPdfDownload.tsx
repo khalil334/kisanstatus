@@ -6,7 +6,7 @@ import { SI, StepList, IB, WB, SH, RelatedArticles, AuthorBox, BottomNav, Discla
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-09T06:54:59+05:30';
-const MODIFIED = '2026-08-12T17:59:16+05:30';
+const MODIFIED = '2026-12-17T10:30:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanBeneficiaryList2026', title: 'Beneficiary List' },
@@ -78,6 +78,20 @@ export default function PmKisanVillageWiseListPdfDownload() {
           <p className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
             Gram Roster PDF. Gaon Ka Pura Data Ek Click Mein
           </p>
+        </div>
+
+        <div className="my-6 p-5 bg-amber-50 dark:bg-amber-900/20 border border-amber-300 dark:border-amber-800 rounded-xl">
+          <h2 className="text-base font-black text-amber-900 dark:text-amber-200 mb-2">17 December 2026 ki sthiti: list mein naam hona aur kist aana, do alag baatein hain</h2>
+          <p className="text-sm text-amber-900 dark:text-amber-100 leading-relaxed mb-3">
+            24vi kist 30 October 2026 ko ja chuki hai. 25vi kist December 2026–March 2027 wale period ki hai, lekin uski official date abhi announce nahi hui — jo date koi video ya message pakki bata raha hai, woh andaza hai, sarkari ailaan nahi.
+          </p>
+          <p className="text-sm text-amber-900 dark:text-amber-100 leading-relaxed mb-4">
+            Isliye gaon ki list mein naam dikh jaye to bhi apna alag status zaroor dekho. eKYC, land seeding aur Aadhaar-bank seeding — teeno mein se ek bhi adhura ho to naam list mein hote hue bhi paisa ruk sakta hai. Aur naam hi na mile, to pehle sahi State–District–Block–Village chuna hai ya nahi, ye dobara milao; aksar galti yahi hoti hai, record mein nahi.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <a href="https://pmkisan.gov.in/BeneficiaryList.aspx" target="_blank" rel="noopener noreferrer" className="inline-block bg-amber-700 text-white text-sm font-bold px-4 py-2 rounded-lg">Official Beneficiary List Kholo</a>
+            <a href="https://pmkisan.gov.in/BeneficiaryStatus_New.aspx" target="_blank" rel="noopener noreferrer" className="inline-block bg-white dark:bg-transparent border border-amber-700 text-amber-900 dark:text-amber-200 text-sm font-bold px-4 py-2 rounded-lg">Apna Status Dekho (Know Your Status)</a>
+          </div>
         </div>
 
         <section className="mb-8">
@@ -240,7 +254,7 @@ export default function PmKisanVillageWiseListPdfDownload() {
           <WB>
             <strong>Online Tools:</strong>
             <p className="text-xs text-[var(--color-text-muted)] mt-2">
-              Agar manual copy-paste mein dikkat aa rahi hai, toh ilovepdf.com par "PDF to Excel" tool use karein. Ek baat dhyan rahe: agar PDF scan ki hui image hai (text select nahi ho raha), to pehle OCR karna padega, tabhi Excel banega. Aur file kisi ko bhejne se pehle dekh lo ki usme personal data (jaise poora Aadhaar number) na ho.
+              Gaon ki list kisi third-party PDF-to-Excel website par upload mat karo — usmein kisano ke naam aur gaon ka record hota hai, aur woh file aapke haath se bahar chali jati hai. Copy-paste wala tareeqa apne hi phone/computer par rakho. File aage bhejne se pehle bhi dekh lo ki usmein kisi ka personal data na ho.
             </p>
           </WB>
         </section>

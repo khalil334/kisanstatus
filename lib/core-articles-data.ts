@@ -130,10 +130,10 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'KisanCreditCardOnlineApply2026',
-    title: 'Kisan Credit Card Se ₹3 Lakh Tak 4% Byaj Kaise Le',
-    desc: 'KCC par ₹3 lakh tak 4% effective byaj — 7.28 crore khaaton ka scale, har saal renewal (revival letter, YONO route, chukane ki tareekhein), RBI ke naye niyam (1 Jan 2027), online apply aur documents ki puri jankari.',
+    title: 'Kisan Credit Card Apply: ₹3 ya ₹5 Lakh, 4% Byaj Kis Par?',
+    desc: 'KCC limit ₹3 lakh hai ya ₹5 lakh? Dec 2026 mein PIB aur RBI kagaz alag baat kyun kehte hain, 4% byaj kis hisse par milega, JanSamarth apply aur documents — seedha jawab.',
     ogTitle: 'KCC Online Apply: ₹3 Lakh 4% Loan 2026',
-    seoTitle: 'Kisan Credit Card 2026: 4% Byaj Online Apply',
+    seoTitle: 'Kisan Credit Card Apply 2026: Limit Aur 4% Byaj',
     keywords: [
       'kisan credit card online apply 2026',
       'KCC apply online',
@@ -149,7 +149,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'KisanCreditCardOnlineApply2026',
     category: 'loan',
     publishedTime: '2026-06-21T07:43:48+05:30',
-    modifiedTime: '2026-11-15T14:00:00+05:30',
+    modifiedTime: '2026-12-17T10:30:00+05:30',
     readingTime: 14,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('KisanCreditCardOnlineApply2026'),
@@ -711,8 +711,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmKisanVillageWiseListPdfDownload',
-    title: 'Apne Gaon Ki PM Kisan List PDF Me Kaise Nikale',
-    desc: 'Apne gaon ki puri PM Kisan beneficiary list PDF mein download karo. Mobile + PC dono tarika. Excel convert trick + state portals.',
+    title: 'Gaon Ki PM Kisan List: Naam Hai, Phir Kist Kyun Ruki?',
+    desc: 'Apne gaon ki PM Kisan beneficiary list official portal se nikalo, aur naam hote hue kist rukne ki wajah bhi samjho. 25vi kist date abhi announce nahi — Dec 2026 update.',
     ogTitle: 'PM Kisan Village Wise List PDF',
     keywords: [
       'pm kisan village wise list pdf',
@@ -725,7 +725,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanVillageWiseListPdfDownload',
     category: 'status-check',
     publishedTime: '2026-07-09T06:54:59+05:30',
-    modifiedTime: '2026-08-12T17:59:16+05:30',
+    modifiedTime: '2026-12-17T10:30:00+05:30',
     readingTime: 15,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanVillageWiseListPdfDownload'),

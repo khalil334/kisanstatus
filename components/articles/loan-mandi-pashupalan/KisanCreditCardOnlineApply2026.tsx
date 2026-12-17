@@ -4,7 +4,7 @@ import { SI, StepList, SH, GovLink, AuthorBox, BottomNav, Disclaimer, CalcBanner
 import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 const PUBLISHED = '2026-06-21T07:43:48+05:30';
-const MODIFIED = '2026-11-15T14:00:00+05:30';
+const MODIFIED = '2026-12-17T10:30:00+05:30';
 
 function fmtDate(dateString: string): string {
   const date = new Date(dateString);
@@ -80,7 +80,7 @@ export default function KisanCreditCardOnlineApply2026({ article }: { article: A
             <span>{fmtDate(PUBLISHED)}</span>
             <span>Updated: {fmtDate(MODIFIED)}</span>
             <span>12 min read</span>
-            <span>✓ Facts verified: 15/11/2026</span>
+            <span>✓ Facts verified: 17/12/2026</span>
           </div>
         </div>
       </div>
@@ -91,6 +91,20 @@ export default function KisanCreditCardOnlineApply2026({ article }: { article: A
           <p className="text-sm md:text-base text-blue-900 dark:text-blue-100 leading-relaxed font-medium">
             <strong>Quick Answer:</strong> Kisan Credit Card (KCC) 2026 ek government-backed short-term loan hai. ₹3 lakh tak ke short-term agri-loan par 7% base rate lagta hai, aur time par chukane par 3% subvention ke saath <strong>4% effective byaj</strong> banta hai. Budget 2025-26 me ₹5 lakh tak ki limit ka ailaan hua tha, lekin uska notification abhi tak nahi aaya — isliye 2025-26 ke liye operative limit ₹3 lakh hi hai (RBI circular, 13 January 2026), aur 7% wala rate bhi usi ₹3 lakh tak lagta hai; usse upar ka hissa bank ke normal rate par milega. Beej, khaad aur kheti ke kharchon ke liye ₹2 lakh tak collateral-free loan milta hai. Apply karne ke liye Aadhaar, updated land records (Khatauni), aur bank passbook sabse zaroori documents hain.
           </p>
+        </div>
+
+        <div className="my-6 p-5 bg-green-50 dark:bg-green-900/20 border border-green-300 dark:border-green-800 rounded-xl">
+          <h2 className="text-base font-black text-green-900 dark:text-green-200 mb-2">December 2026 mein apply karne se pehle ye ek baat bank se likhit mein confirm karo</h2>
+          <p className="text-sm text-green-900 dark:text-green-100 leading-relaxed mb-3">
+            Internet par kahin ₹3 lakh, kahin ₹5 lakh likha milega, aur dono ke peeche sarkari kagaz hai. PIB ke March 2026 backgrounder mein MISS limit ₹5 lakh tak badhane ki baat hai, lekin RBI ka 13 January 2026 wala operating circular 7% wale fayde ko abhi ₹3 lakh tak ki overall limit par rakhta hai. Matlab saaf hai: card ki limit zyada ho sakti hai, par sasta byaj kis hisse par milega, ye aapke bank ke sanction letter se tay hoga. Apply karte waqt poochho — kitni limit, kis hisse par 7%, aur time par chukane par 4% wala fayda kis rakam tak. Jawab kagaz par lo, munh-zabani par mat ruko.
+          </p>
+          <p className="text-sm text-green-900 dark:text-green-100 leading-relaxed mb-4">
+            Online rasta JanSamarth hai. Kuch rajyon mein wahan Farmer ID se consent maanga ja sakta hai taaki zameen/fasal ka record bank tak jaye — ye consent sirf official portal par, apne mobile ke OTP se do. Koi agent ya website OTP maange to wahi ruk jao; KCC ke liye kisi ko commission nahi dena hota.
+          </p>
+          <div className="flex flex-wrap gap-3">
+            <a href="https://www.jansamarth.in" target="_blank" rel="noopener noreferrer" className="inline-block bg-green-700 text-white text-sm font-bold px-4 py-2 rounded-lg">JanSamarth par KCC Apply Karo</a>
+            <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="inline-block bg-white dark:bg-transparent border border-green-700 text-green-800 dark:text-green-200 text-sm font-bold px-4 py-2 rounded-lg">pmkisan.gov.in (Official)</a>
+          </div>
         </div>
 
         <div className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
