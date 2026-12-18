@@ -5,8 +5,8 @@ import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE, AUTHOR_NAME, AUTHOR_URL } from '
 const PAGE_URL = `${SITE_URL}/tools`;
 
 export const metadata: Metadata = {
-  title: 'Kisan Tools — Layak Jaanch, Kist Hisaab, Checklist',
-  description: 'PM-Kisan ke layak hain ya nahi, ab tak kitna paisa aaya, kist se pehle kya niptayein — bina Aadhaar maange muft tools. Asli kaam official pmkisan.gov.in par.',
+  title: 'Kisan Tools: PM-Kisan Jaanch Aur Hisaab',
+  description: '25vi kist ki date abhi ghoshit nahi. Tab tak layak jaanch, kist hisaab aur eKYC-land-bank three-check yahin nipta lein, bina Aadhaar maange. Asli kaam pmkisan.gov.in par.',
   authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
   creator: AUTHOR_NAME,
   robots: { index: true, follow: true },
@@ -15,14 +15,14 @@ export const metadata: Metadata = {
     type: 'website',
     url: PAGE_URL,
     siteName: SITE_NAME,
-    title: 'Kisan Tools — Layak Jaanch, Kist Hisaab, Checklist',
+    title: 'Kisan Tools: PM-Kisan Jaanch Aur Hisaab',
     description: 'Bina Aadhaar ya OTP maange: eligibility andaza, kist ka hisaab aur kist se pehle ki checklist. Asli kaam sirf official portal par.',
     locale: 'hi_IN',
     images: [{ url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: `Kisan Tools – ${SITE_NAME}` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Kisan Tools — Layak Jaanch, Kist Hisaab, Checklist',
+    title: 'Kisan Tools: PM-Kisan Jaanch Aur Hisaab',
     description: 'Muft kisan tools, bina Aadhaar maange. Asli kaam official pmkisan.gov.in par.',
     site: '@kisanstatus',
     images: [DEFAULT_OG_IMAGE],

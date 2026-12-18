@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SI, StepList, IB, WB, DB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { Yojana2026ArticleMeta } from '@/lib/yojana-2026-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
@@ -73,6 +74,25 @@ export default function FasalBimaClaimStatusCheck({ article }: { article: Yojana
       </div>
 
       <div className="container-site max-w-3xl py-8">
+        <figure className="mb-6">
+          <Image
+            src="/images/articles/pmfby-crop-insurance-2026/hero-image.webp"
+            alt="Fasal bima ke liye khet mein khadi fasal"
+            width={1200}
+            height={630}
+            className="w-full h-auto rounded-2xl"
+            priority
+          />
+          <figcaption className="text-xs text-[var(--color-text-muted)] mt-2">Claim ka pehla kadam status nahi, samay par intimation hai. Tasveer: KisanStatus</figcaption>
+        </figure>
+        <div className="mb-6 p-4 bg-amber-50 border border-amber-300 rounded-2xl text-sm text-amber-950 leading-relaxed">
+          <strong>December 2026 mein do tareekhein alag-alag samjhein.</strong> Ek hai Rabi fasal bima karane ki aakhri tareekh — zyada tar rajyon mein 31 December 2026, Bihar mein 15 January 2027, aur kuch rajyon/faslon ki tareekh 15 December ko hi nikal chuki hai, isliye apne rajya ki notification pmfby.gov.in par zaroor mila lein. Doosri hai nuksan batane ki ghadi: ola, jal-bharav ya katai ke baad ki baarish jaisa sthaniya nuksan ho to 72 ghante ke andar intimation deni padti hai. Pehli tareekh enrollment ki hai, doosri claim ki — dono ko ek mat samajhiye.
+          <span className="block mt-2">
+            Bima karane se pehle premium ka andaza{' '}
+            <Link href="/calculator/pmfby-premium" className="font-bold underline">premium calculator</Link>
+            {' '}se laga lein, phir enrollment official portal par karein.
+          </span>
+        </div>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
           Status check karne ke liye <strong>pmfby.gov.in</strong> kholo. Homepage par hi{' '}
           <strong>&ldquo;Application Status&rdquo;</strong> ka link hai. Us par click karo, apna receipt
@@ -85,6 +105,12 @@ export default function FasalBimaClaimStatusCheck({ article }: { article: Yojana
           portal se kiya tha to SMS aur email me. Number kho gaya? Loanee kisan apni bank branch se policy
           ki copy maang sakte hain, usme application number hota hai. Ek kisan ne policy number ke liye teen
           mahine idhar-udhar phone ghumaye, jabki uski branch ke record me pehle din se pada tha.
+        </p>
+        <p className="mb-6">
+          <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-5 py-2.5 rounded-full transition-colors">
+            Official portal pmfby.gov.in par status dekhein ↗
+          </a>
+          <span className="block text-xs text-[var(--color-text-muted)] mt-2">Receipt ya policy number wahi daalein, is site par kabhi nahi. Number na ho to 14447 par poochhein.</span>
         </p>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-6">
           Doosra rasta phone ka hai. Ministry of Agriculture ka official <strong>Crop Insurance app</strong>{' '}

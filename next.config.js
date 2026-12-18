@@ -92,6 +92,10 @@ const nextConfig = {
       { source: '/articles/kisan-credit-card-status', destination: '/articles/KisanCreditCardOnlineApply2026', permanent: true },
       { source: '/articles/pm-kisan-21st-kist-status', destination: '/articles/PmKisan24viKist2026', permanent: true },
       { source: '/hi/pm-kisan', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
+      // GSC cleanup 2026-12-18: live 404 confirm, destinations live 200.
+      { source: '/articles/pm-kisan-19vi-kist', destination: '/articles/PmKisan24viKist2026', permanent: true },
+      { source: '/articles/pm-kisan-old-news', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
+      { source: '/yojana/fasal-bima-yojana', destination: '/articles/PmfbyCropInsurance2026', permanent: true },
       { source: '/articles/loan/KisanCreditCardOnlineApply2026', destination: '/articles/KisanCreditCardOnlineApply2026', permanent: true },
       { source: '/articles/farming/pm-fme-yojana-food-processing', destination: '/articles/pm-fme-yojana-food-processing', permanent: true },
       { source: '/articles/farming/pm-matsya-sampada-yojana-fish-farming', destination: '/articles/pm-matsya-sampada-yojana-fish-farming', permanent: true },

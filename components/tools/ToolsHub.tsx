@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 
-const MODIFIED = '2026-12-12';
+const MODIFIED = '2026-12-18';
 
 type Answer = 'yes' | 'no' | null;
 
@@ -82,6 +82,17 @@ export default function ToolsHub() {
             Ek baat pehle saaf kar dun. Yahan koi Aadhaar number, OTP ya bank ki jaankari nahi maangi jati, aur maangni bhi nahi chahiye. Asli kaam — status, eKYC, registration — sirf sarkari portal pmkisan.gov.in par hota hai. Neeche uske seedhe button diye hain.
           </p>
         </header>
+
+        <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-sm text-emerald-950 leading-relaxed">
+          <strong>18 December 2026 ki sthiti:</strong> 25vi kist ki sarkari tareekh abhi ghoshit nahi hui hai, isliye kisi tareekh ke bharose mat baithiye. Ghoshna se pehle teen cheezein nipta lena hi asal kaam hai — eKYC poori ho, zameen ka record naam se mila ho, aur bank khata Aadhaar se DBT ke liye juda (NPCI seeding) ho. In teeno mein se ek bhi atka ho to kist ruk sakti hai, tareekh aa jaane ke baad bhi.
+          <span className="block mt-2">
+            Kahan atka hai, ye samajhne ke liye{' '}
+            <Link href="/articles/hi/status-check-mobile-se" className="font-bold underline">mobile se status check</Link>
+            {' '}aur FTO wala message aaya ho to{' '}
+            <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="font-bold underline">FTO ka matlab</Link>
+            {' '}padh lein. Dono guide bina kuch daale padhi ja sakti hain.
+          </span>
+        </div>
 
         <div className="mb-6 p-4 bg-amber-50 border border-amber-300 rounded-2xl text-sm text-amber-900 leading-relaxed">
           <strong>Savdhaan:</strong> jo website aapse Aadhaar ya OTP maange aur sarkari na ho, wahan ruk jaiye. OTP kisi ko mat bataiye — na phone par, na kisi form mein. Yahan ke tools sirf hisaab aur jaanch ke liye hain, inmein aapki koi niji jaankari nahi jati.
@@ -235,12 +246,20 @@ export default function ToolsHub() {
 
         <section className="bg-white rounded-2xl border border-gray-200 shadow-sm p-5 md:p-7 mb-6">
           <h2 className="text-lg font-black text-gray-900 mb-3">Hisaab wale aur tools</h2>
-          <p className="text-sm text-gray-600 leading-relaxed mb-3">
-            Loan ki EMI, fasal bima ka premium, MSP par aamdani — inka hisaab alag calculators mein hai.
+          <p className="text-sm text-gray-600 leading-relaxed mb-4">
+            KCC liya hai to EMI ka hisaab, aur Rabi ki fasal ka bima karana hai to premium ka andaza — dono ke seedhe calculator neeche hain. December mein fasal bima ki aakhri tareekh paas aati hai, isliye premium pehle jaan lena kaam aata hai.
           </p>
-          <Link href="/calculator" className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-5 py-2.5 rounded-full transition-colors">
-            Saare calculators dekhein →
-          </Link>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/calculator/kcc-loan-emi" className="inline-flex items-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold px-5 py-2.5 rounded-full transition-colors">
+              KCC EMI calculator →
+            </Link>
+            <Link href="/calculator/pmfby-premium" className="inline-flex items-center gap-2 bg-white border-2 border-emerald-700 text-emerald-800 hover:bg-emerald-50 text-sm font-bold px-5 py-2.5 rounded-full transition-colors">
+              Fasal bima premium calculator →
+            </Link>
+            <Link href="/calculator" className="inline-flex items-center gap-2 text-emerald-700 hover:underline text-sm font-bold px-3 py-2.5">
+              Saare calculators
+            </Link>
+          </div>
         </section>
 
         <section className="bg-white rounded-2xl border border-gray-200 shadow-sm p-5 md:p-7">
