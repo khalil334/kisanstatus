@@ -4,13 +4,13 @@ import type { HindiArticle } from '@/lib/hindi-articles-data';
 export const HINDI_RAJYA_YOJANA_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/mp-kisan-kalyan-yojana',
-    titleHi: 'MP किसान कल्याण योजना: ₹12000 सालाना कैसे मिलेंगे? जानिए',
-    seoTitleHi: 'MP Kisan Kalyan Yojana: ₹12000 कैसे मिलेंगे?',
-    desc: 'MP मुख्यमंत्री किसान कल्याण योजना से हर साल ₹12000 पाएं: kisan kalyan yojana status check, पात्रता और अगली किस्त की date की पूरी जानकारी हिंदी में देखें।',
+    titleHi: 'MP किसान कल्याण 16वीं किस्त: तारीख आई क्या? ₹12,000 का हिसाब',
+    seoTitleHi: 'MP Kisan Kalyan 16vi Kist Kab Aayegi?',
+    desc: 'MP किसान कल्याण 16वीं किस्त की तारीख 19 दिसंबर 2026 तक घोषित नहीं। पिछली दो किस्तें जुलाई में आईं। SAARA status, ₹12,000 का हिसाब और पात्रता यहां देखें।',
     keywords: ['मुख्यमंत्री किसान कल्याण योजना', 'mp kisan kalyan yojana status', '₹12000 किसान योजना MP'],
     category: 'farming',
     publishedTime: '2026-08-09T00:42:08+03:00',
-    modifiedTime: '2026-08-09T00:42:08+03:00',
+    modifiedTime: '2026-12-19T10:06:00+03:00',
     author: AUTHOR_NAME,
     component: 'MukhyamantriKisanKalyanYojanaMp',
     ogImage: '/images/articles/hindi-yojna/mp-kisan-kalyan/mp-farmer-field.webp',

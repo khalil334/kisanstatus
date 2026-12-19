@@ -164,6 +164,8 @@ const nextConfig = {
       { source: '/pm-kisan-25th-installment', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
       { source: '/pm-kisan-25vi-kist', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
       { source: '/pm-kisan-yojana', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
+      // GSC crawled-not-indexed 2026-12-19: ye Hindi slug live 404 tha, asal guide Master Guide hai.
+      { source: '/articles/hi/pm-kisan-yojana', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/pm-kisan-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },
       { source: '/pm-kisan-status-check-online', destination: '/articles/hi/status-check-mobile-se', permanent: true },
       { source: '/pm-kisan-beneficiary-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },

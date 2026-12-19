@@ -6,7 +6,7 @@ import { InputField, SelectField, ResultRow, fmt, OtherCalcs, CalcHeader, CalcDi
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-03-10T19:42:43+05:30';
-const MODIFIED = '2026-05-20T09:33:04+05:30';
+const MODIFIED = '2026-12-19T12:36:00+05:30';
 
 function fmtDate(iso: string) {
   return new Date(iso).toLocaleDateString('en-IN', {
@@ -16,18 +16,21 @@ function fmtDate(iso: string) {
   });
 }
 
-const MSP: Record<string,{name:string;msp:number;avgYield:number}> = {
-  wheat:     {name:'Gehun (Wheat)',         msp:2550, avgYield:35},
-  rice:      {name:'Dhan (Paddy)',          msp:2400, avgYield:25},
-  maize:     {name:'Makka (Maize)',         msp:2350, avgYield:30},
-  bajra:     {name:'Bajra (Pearl Millet)',  msp:2850, avgYield:15},
-  cotton:    {name:'Kapas (Cotton)',        msp:7400, avgYield:12},
-  soybean:   {name:'Soybean',              msp:5100, avgYield:10},
-  groundnut: {name:'Moongfali (Groundnut)',msp:7200, avgYield:15},
-  mustard:   {name:'Sarson (Mustard)',      msp:5850, avgYield:12},
-  tur:       {name:'Arhar/Tur Dal',        msp:8100, avgYield:8},
-  moong:     {name:'Moong (Green Gram)',   msp:8900, avgYield:8},
-  sugarcane: {name:'Ganna (Sugarcane)',    msp:380,  avgYield:600},
+// Rates: Kharif 2026-27 (CCEA/PIB, 13 May 2026) aur Rabi 2027-28 (30 Sep 2026).
+// Ganna is list mein nahi hai — uska daam FRP se tay hota hai, MSP se nahi.
+const MSP: Record<string,{name:string;msp:number;avgYield:number;season:string}> = {
+  wheat:     {name:'Gehun (Wheat)',         msp:2610, avgYield:35, season:'Rabi 2027-28'},
+  rice:      {name:'Dhan Common (Paddy)',   msp:2441, avgYield:25, season:'Kharif 2026-27'},
+  mustard:   {name:'Sarson (Mustard)',      msp:6613, avgYield:12, season:'Rabi 2027-28'},
+  chana:     {name:'Chana (Gram)',          msp:5958, avgYield:10, season:'Rabi 2027-28'},
+  masur:     {name:'Masur (Lentil)',        msp:7390, avgYield:8,  season:'Rabi 2027-28'},
+  maize:     {name:'Makka (Maize)',         msp:2410, avgYield:30, season:'Kharif 2026-27'},
+  bajra:     {name:'Bajra (Pearl Millet)',  msp:2900, avgYield:15, season:'Kharif 2026-27'},
+  cotton:    {name:'Kapas Medium (Cotton)', msp:8267, avgYield:12, season:'Kharif 2026-27'},
+  soybean:   {name:'Soybean (Yellow)',      msp:5708, avgYield:10, season:'Kharif 2026-27'},
+  groundnut: {name:'Moongfali (Groundnut)', msp:7517, avgYield:15, season:'Kharif 2026-27'},
+  tur:       {name:'Arhar/Tur Dal',         msp:8450, avgYield:8,  season:'Kharif 2026-27'},
+  moong:     {name:'Moong (Green Gram)',    msp:8780, avgYield:8,  season:'Kharif 2026-27'},
 };
 
 export default function MSPIncomeCalcPage() {
@@ -71,7 +74,7 @@ export default function MSPIncomeCalcPage() {
             <strong>MSP (Minimum Support Price)</strong> ek tarah ki guarantee hai, mandi mein rate kitna bhi gir jaye, government isse kam mein aapki fasal nahi khareedne degi. Ye kisano ko bade nuksan se bachane ke liye banayi gayi hai.
           </p>
           <p className="mb-2">
-            Jaise agar gehun ka MSP ₹2,550/quintal hai aur aapke paas 10 quintal gehun hai — to <strong>₹25,500</strong> milna tay hai, chahe mandi mein rate ₹2,000 chal raha ho ya ₹3,000.
+            December 2026 ki misaal lein: Rabi 2027-28 ke liye gehun ka MSP ₹2,610/quintal tay hai, to 10 quintal par hisaab <strong>₹26,100</strong> banta hai. Dhan bechne wale ke liye Kharif 2026-27 ka common rate ₹2,441 hai. Dhyaan rahe, ye sarkari khareed ka rate hai — paisa tabhi milega jab fasal procurement center par quality standards par khari utre.
           </p>
           <p className="text-xs text-orange-700 mt-3">
              MSP par bechna hai to FCI ya state procurement centers ka rukh karo. E-NAM portal par bhi ek baar dekh lena.
@@ -85,7 +88,7 @@ export default function MSPIncomeCalcPage() {
             label="Kaunsi fasal hai?"
             value={crop} onChange={setCrop}
             options={Object.entries(MSP).map(([k,v])=>({value:k,label:`${v.name} ₹${v.msp}/quintal`}))}
-            hint="Sabhi fasalon ka MSP 2025-26 ke hisaab se hai"
+            hint="Kharif 2026-27 aur Rabi 2027-28 ke official rates — season table mein dikh raha hai"
           />
           <SelectField
             label="Fasal kisme naap rahe ho?"
@@ -113,7 +116,7 @@ export default function MSPIncomeCalcPage() {
           {qtl>0 && (
             <div className="mt-4 bg-orange-50 border-2 border-orange-200 rounded-2xl p-5">
               <p className="text-xs text-orange-700 font-bold uppercase tracking-wide mb-3">
-                 {cropData.name} MSP Income 2025-26
+                 {cropData.name} MSP Income ({cropData.season})
               </p>
               <ResultRow label="MSP Rate" value={`₹${cropData.msp.toLocaleString('en-IN')}/quintal`} />
               <ResultRow label="Total Fasal (quintal)" value={`${qtl.toFixed(2)} qtl`} />
@@ -126,18 +129,19 @@ export default function MSPIncomeCalcPage() {
               </div>
 
               <div className="mt-3 pt-3 border-t border-orange-200 text-xs text-orange-700">
-                 Yeh rates 2025-26 ke hain — official confirmation ke liye dfpd.gov.in check karo
+                 Rate {cropData.season} ka hai. Bechne se pehle apne procurement center par usi season ki khareed aur quality shartein confirm kar lein.
               </div>
             </div>
           )}
 
           <div className="mt-5">
-            <p className="font-bold text-gray-900 text-xs mb-3">Sabhi Fasal Ka MSP Rate 2025-26</p>
+            <p className="font-bold text-gray-900 text-xs mb-3">Fasal-wise MSP Rate — Kharif 2026-27 / Rabi 2027-28</p>
             <div className="overflow-x-auto rounded-xl border border-gray-200">
               <table className="w-full text-xs border-collapse">
                 <thead>
                   <tr className="bg-orange-600 text-white">
                     <th className="p-2 text-left">Fasal</th>
+                    <th className="p-2 text-left">Season</th>
                     <th className="p-2 text-right">MSP (₹/quintal)</th>
                     <th className="p-2 text-right">Avg Yield</th>
                   </tr>
@@ -146,6 +150,7 @@ export default function MSPIncomeCalcPage() {
                   {Object.entries(MSP).map(([k,v],i)=>(
                     <tr key={k} className={i%2===0?'bg-white':'bg-orange-50/30'}>
                       <td className="p-2 font-medium">{v.name}</td>
+                      <td className="p-2 text-gray-500">{v.season}</td>
                       <td className="p-2 text-right font-bold text-orange-700">₹{v.msp.toLocaleString('en-IN')}</td>
                       <td className="p-2 text-right text-gray-500">{v.avgYield} qtl/ha</td>
                     </tr>
@@ -219,7 +224,14 @@ export default function MSPIncomeCalcPage() {
           </ul>
         </div>
 
-        <CalcDisclaimer note="MSP rates 2025-26 ke hain — CCEA ne approve kiye hain. Official confirmation ke liye dfpd.gov.in ya agricoop.nic.in check karo. Actual procurement center par rates aur process confirm karo." />
+        <CalcDisclaimer note="Kharif rates CCEA ke 13 May 2026 faisle aur Rabi rates 30 September 2026 ke faisle par hain (PIB). Grade A dhan ₹2,461 aur long-staple kapas ₹8,667 hai. Asal khareed, quality aur center ki jaankari apne rajya ke procurement center se confirm karein." />
+        <p className="mt-3 text-xs text-gray-600">
+          Official source:{' '}
+          <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160617&lang=1&reg=3" target="_blank" rel="noopener noreferrer" className="underline font-semibold">PIB — Rabi MSP 2027-28</a>
+          {' · '}Kist ka status dekhna hai to seedha{' '}
+          <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-semibold">pmkisan.gov.in</a>
+          {' '}par jayen, Aadhaar/OTP wahin official site par hi dalein.
+        </p>
 
         <OtherCalcs current="/calculator/msp-income" />
 
@@ -263,8 +275,8 @@ export default function MSPIncomeCalcPage() {
               <p className="mt-2 text-gray-700">23 fasalon par MSP milta hai, gehun, dhaan, makka, bajra, kapas, sarson, moongfali, dal, ganna aur baaki. Par har jagah procurement center nahi hota, isliye apne state mein kaunsi fasal procure hoti hai ye pehle check kar lena.</p>
             </details>
             <details className="bg-white border border-gray-200 rounded-lg p-3">
-              <summary className="font-bold text-gray-900 cursor-pointer">MSP rate kitna hai 2026 mein?</summary>
-              <p className="mt-2 text-gray-700">2025-26 ke rates kuch is tarah hain — Gehun ₹2,550/qtl, Dhaan ₹2,400/qtl, Sarson ₹5,850/qtl, Kapas ₹7,400/qtl, Arhar ₹8,100/qtl. Baaki fasalon ki full list upar table mein di gayi hai. Rates har saal CCEA tay karti hai.</p>
+              <summary className="font-bold text-gray-900 cursor-pointer">Gehun aur dhan ka MSP rate ab kitna hai?</summary>
+              <p className="mt-2 text-gray-700">December 2026 mein do season ke rate saath chal rahe hain — Rabi 2027-28 mein gehun ₹2,610, sarson ₹6,613, chana ₹5,958; Kharif 2026-27 mein dhan (common) ₹2,441, kapas (medium) ₹8,267, arhar ₹8,450 per quintal. Poori list upar table mein season ke saath hai.</p>
             </details>
             <details className="bg-white border border-gray-200 rounded-lg p-3">
               <summary className="font-bold text-gray-900 cursor-pointer">MSP se zyada price kaise milega?</summary>

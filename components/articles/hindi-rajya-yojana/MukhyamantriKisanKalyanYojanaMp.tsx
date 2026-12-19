@@ -10,7 +10,7 @@ const FAQS_PAISA = [
   },
   {
     q: 'MP की किस्तें साल में कब-कब आती हैं?',
-    a: 'राज्य सरकार साल में किस्तें अपने कार्यक्रम के हिसाब से release करती है. इसकी कोई PM Kisan वाली fix rhythm नहीं है। कई बार किस्तें इकट्ठी भी आती हैं। Exact dates की official घोषणा का ही भरोसा करें।',
+    a: '19 दिसंबर 2026 तक 16वीं किस्त की कोई official तारीख घोषित नहीं हुई है। पिछली 14वीं और 15वीं किस्त 27 जुलाई 2026 को एक साथ आई थीं। राज्य की किस्तें सरकारी कार्यक्रमों के हिसाब से release होती हैं, PM Kisan वाली fix rhythm यहां नहीं चलती — तारीख की घोषणा MP सरकार या SAARA portal से ही मानें।',
   },
   {
     q: 'किस्त आई पर SMS नहीं आया. कैसे पता करूं?',
@@ -164,6 +164,28 @@ export default function MukhyamantriKisanKalyanYojanaMp({ article }: { article: 
         <Link href="/rajya-yojana/mp-kisan-kalyan-yojana-kist-status">MP Kisan Kalyan Kist Status गाइड</Link>{' '}
         में है।
       </Tip>
+
+      <div className="my-5 p-4 rounded-xl border border-amber-300 bg-amber-50 dark:bg-amber-900/20 text-sm leading-relaxed">
+        <p className="font-bold mb-1">दिसंबर 2026 की स्थिति, सीधे शब्दों में</p>
+        <p>
+          16वीं किस्त का इंतजार चल रहा है, लेकिन <strong>19 दिसंबर 2026 तक MP सरकार ने इसकी कोई
+          तारीख घोषित नहीं की है</strong>। पिछला भुगतान 27 जुलाई 2026 को खंडवा से हुआ था — 14वीं और
+          15वीं किस्त एक साथ, करीब ₹3,308 करोड़, 82.7 लाख से ज्यादा किसानों को। तीसरी किस्त की
+          सामान्य अवधि दिसंबर–मार्च होती है, पर अवधि शुरू होना तारीख तय होना नहीं है।
+        </p>
+        <p className="mt-2">
+          एक और उलझन दूर कर लें: केंद्र की PM Kisan 25वीं किस्त की तारीख भी अभी घोषित नहीं है, और
+          दोनों किस्तों की घड़ी अलग-अलग चलती है। UP में इसी नाम से चल रही नई चर्चा उस राज्य की अलग
+          योजना है — MP के किसान के लिए काम के portal सिर्फ दो हैं, SAARA और pmkisan.gov.in। तारीख
+          का इंतजार करते हुए यही जांच लें कि SAARA पर आपका status साफ है और pmkisan.gov.in पर
+          eKYC, land seeding और bank seeding तीनों पूरे हैं। Aadhaar या OTP सिर्फ official portal
+          पर ही डालें, किसी और site पर नहीं।
+        </p>
+        <p className="mt-3 flex flex-wrap gap-2">
+          <a href="https://saara.mp.gov.in" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 bg-green-700 text-white rounded-lg font-bold text-xs">SAARA पर राज्य किस्त status ↗</a>
+          <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 bg-green-700 text-white rounded-lg font-bold text-xs">pmkisan.gov.in पर केंद्र status/eKYC ↗</a>
+        </p>
+      </div>
 
       <Figure
         priority
