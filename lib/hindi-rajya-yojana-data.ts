@@ -5,7 +5,7 @@ export const HINDI_RAJYA_YOJANA_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/mp-kisan-kalyan-yojana',
     titleHi: 'MP किसान कल्याण 16वीं किस्त: तारीख आई क्या? ₹12,000 का हिसाब',
-    seoTitleHi: 'MP Kisan Kalyan 16vi Kist Kab Aayegi?',
+    seoTitleHi: 'MP किसान कल्याण 16वीं किस्त कब आएगी?',
     desc: 'MP किसान कल्याण 16वीं किस्त की तारीख 19 दिसंबर 2026 तक घोषित नहीं। पिछली दो किस्तें जुलाई में आईं। SAARA status, ₹12,000 का हिसाब और पात्रता यहां देखें।',
     keywords: ['मुख्यमंत्री किसान कल्याण योजना', 'mp kisan kalyan yojana status', '₹12000 किसान योजना MP'],
     category: 'farming',
