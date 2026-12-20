@@ -1039,10 +1039,10 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'up-pm-kisan-ruki-kist-campaign-december-2026',
-    title: 'UP Mein Ruki PM-Kisan Kist: 23-31 Dec Campaign',
-    desc: 'UP ke paatr kisano ki atki PM-Kisan kist ke liye 23 se 31 December 2026 tak Krishi Vibhag ka special campaign. Kaun se mamle dekhe jayenge, camp se pehle kaun se 3 check aur kagaz taiyar rakhein.',
-    seoTitle: 'UP PM-Kisan Ruki Kist Campaign 23-31 Dec 2026',
-    ogTitle: 'UP Ruki Kist Campaign: 23-31 December 2026',
+    title: 'UP Mein Ruki PM-Kisan Kist: 23-30 Dec Campaign',
+    desc: 'UP ke paatr kisano ki atki PM-Kisan kist ke liye 23 se 30 December 2026 tak block aur nyaya panchayat star par special camp. Farmer ID bhi banegi — camp se pehle kaun se check aur kagaz taiyar rakhein.',
+    seoTitle: 'UP PM-Kisan Ruki Kist Campaign 23-30 Dec 2026',
+    ogTitle: 'UP Ruki Kist Campaign: 23-30 December 2026',
     keywords: [
       'up pm kisan ruki kist campaign',
       'pm kisan special campaign up december 2026',
@@ -1053,7 +1053,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'UpPmKisanRukiKistCampaign2026',
     category: 'status-check',
     publishedTime: '2026-12-14T13:45:00+05:30',
-    modifiedTime: '2026-12-14T13:45:00+05:30',
+    modifiedTime: '2026-12-20T12:00:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('UpPmKisanRukiKistCampaign2026'),

@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME, OFFICIAL_PORTALS } from '@/lib/site-config';
 
 const PUBLISHED = '2026-12-14T13:45:00+05:30';
-const MODIFIED = '2026-12-14T13:45:00+05:30';
+const MODIFIED = '2026-12-20T12:00:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -30,11 +30,11 @@ const RELATED = [
 const FAQS_DATA = [
   {
     q: 'UP mein ruki PM-Kisan kist ka special campaign kab chalega?',
-    a: 'Jagran aur ABP Live ki reports ke mutabiq Uttar Pradesh ka Krishi Vibhag 23 se 31 December 2026 tak special campaign chalaye ga. Shuruaat Kisan Diwas, yani Chaudhary Charan Singh ji ki jayanti wale din se hogi. Ye khabar Krishi Mantri Surya Pratap Shahi ki review meeting ke nirdeshon par based hai.',
+    a: 'Jagran ki 18-19 December 2026 ki report ke mutabiq Pramukh Sachiv Krishi Dr. MKS Sundaram ne 23 se 30 December 2026 tak sabhi block aur nyaya panchayaton mein special camp lagane ke nirdesh diye hain. Shuruaat Kisan Diwas, yani Chaudhary Charan Singh ji ki jayanti wale din se hogi. Dhyaan dein, pehle ki reports mein 23 se 31 December kaha gaya tha — taaza nirdeshon mein aakhri tareekh 30 December hai.',
   },
   {
     q: 'Campaign mein kahan jana hoga, camp kis jagah lagega?',
-    a: '14 December 2026 tak ye saaf announce nahi hua tha ki kisan kis jagah jayen ya jila-wise vyavastha kya hogi. ABP Live ne bhi apni report mein yahi likha hai. Isliye kisi forward ya video ke bharose kahin mat nikal padna — pehle apne jile ke Krishi Vibhag daftar ya block office se jagah aur samay confirm karo.',
+    a: 'Taaza reports ke mutabiq camp block aur nyaya panchayat star par lagenge, jahan Krishi, Rajasv aur gram panchayat ke adhikari-karmchari rahenge, aur inhi campon mein Farmer ID bhi banayi jayegi. Lekin apne gaon ke liye sahi jagah aur samay sthaniya star par hi tay hoga, isliye jaane se pehle apni gram panchayat ya block Krishi daftar se confirm kar lena.',
   },
   {
     q: 'Kya campaign mein jaane se ruki kist turant mil jayegi?',
@@ -64,7 +64,7 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
           </nav>
           <span className="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full mb-3">Uttar Pradesh • December 2026</span>
           <h1 className="text-2xl md:text-3xl font-black text-white leading-tight mb-3">
-            UP Mein PM-Kisan Ki Ruki Kist Ke Liye 23–31 December Special Campaign
+            UP Mein PM-Kisan Ki Ruki Kist Ke Liye 23–30 December Special Campaign
           </h1>
           <div className="flex flex-wrap gap-3 text-xs text-green-200">
             <span><Link href="/about" className="underline hover:text-white focus:outline-none focus:ring-2 focus:ring-white rounded">{AUTHOR_NAME}</Link></span>
@@ -95,18 +95,18 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
       <div className="container-site max-w-3xl py-8">
         <p className="text-[var(--color-text)] text-base leading-relaxed mb-4">
           UP ke jin paatr kisano ki PM-Kisan kist takneeki kami ki wajah se atki padi hai, unke liye ek
-          kaam ki khabar hai. <strong>23 se 31 December 2026</strong> tak rajya ka Krishi Vibhag special
-          campaign chala kar lambit mamlo ka nistaran karega. Shuruaat Kisan Diwas se hogi — wahi din jo
-          Chaudhary Charan Singh ji ki jayanti par manaya jata hai.
+          kaam ki khabar hai. <strong>23 se 30 December 2026</strong> tak block aur nyaya panchayat star
+          par special camp lag kar lambit mamlo ka nistaran hoga, aur inhi campon mein Farmer ID bhi
+          banayi jayegi. Shuruaat Kisan Diwas se hogi — wahi din jo Chaudhary Charan Singh ji ki
+          jayanti par manaya jata hai.
         </p>
         <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-          Ye nirdesh Krishi Mantri Surya Pratap Shahi ne Vidhan Bhavan mein hui vibhagiya review meeting
-          mein diye, jaisa <Src href="https://www.jagran.com:443/uttar-pradesh/lucknow-city-up-pm-kisan-samman-nidhi-issues-to-be-resolved-by-agri-dept-40465774.html">Jagran (Rajya Bureau, Lucknow)</Src> aur{' '}
-          <Src href="https://www.abplive.com/agriculture/pm-kisan-samman-nidhi-special-campaign-up-december-2026-3226312">ABP Live, 13 December 2026</Src> ne
-          report kiya hai. Ek baat pehle hi saaf kar dun: 14 December tak UP sarkar ki official website par
-          is campaign ki alag se ghoshna ya jila-wise camp ki list humne nahi dekhi. Isliye neeche jo
-          tareekh aur maksad likha hai wo in reports par based hai, aur camp ki jagah wali baat abhi
-          confirm honi baaki hai.
+          Campaign ki pehli khabar Krishi Mantri Surya Pratap Shahi ki review meeting se aayi thi, jismein
+          tareekh 23 se 31 December batayi gayi thi. Ab <Src href="https://www.jagran.com/uttar-pradesh/lucknow-city-pm-kisan-data-correction-campaign-in-up-get-farmer-id-40473575.html">Jagran, 18-19 December 2026</Src> ke
+          mutabiq Pramukh Sachiv Krishi Dr. MKS Sundaram ne sabhi block aur nyaya panchayaton mein
+          23 se 30 December tak camp lagane ke nirdesh diye hain. Isliye is article ki tareekh aur jagah
+          taaza report ke hisaab se badal di gayi hai. Apne gaon ke camp ki sahi jagah aur samay phir bhi
+          sthaniya gram panchayat ya block daftar se confirm karke hi jayen.
         </p>
 
         <div className="overflow-x-auto my-6 rounded-xl border border-[var(--color-border)] shadow-sm">
@@ -114,7 +114,7 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
             <tbody>
               <tr className="bg-[var(--color-card)]">
                 <td className="p-3 border-b border-[var(--color-border)] font-bold text-xs text-[var(--color-text)] w-36">Kab</td>
-                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">23–31 December 2026, kul 9 din</td>
+                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">23–30 December 2026, kul 8 din</td>
               </tr>
               <tr className="bg-[var(--color-bg-alt)]">
                 <td className="p-3 border-b border-[var(--color-border)] font-bold text-xs text-[var(--color-text)]">Kiske liye</td>
@@ -122,7 +122,7 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
               </tr>
               <tr className="bg-[var(--color-card)]">
                 <td className="p-3 border-b border-[var(--color-border)] font-bold text-xs text-[var(--color-text)]">Kahan</td>
-                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">Abhi announce nahi hua — jila Krishi Vibhag / block office se pehle confirm karo</td>
+                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">Block aur nyaya panchayat star ke camp — apni jagah aur samay gram panchayat / block daftar se confirm karo</td>
               </tr>
               <tr className="bg-[var(--color-bg-alt)]">
                 <td className="p-3 font-bold text-xs text-[var(--color-text)]">Paisa kab</td>
@@ -157,7 +157,7 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
         <section className="mb-8">
           <SH>23 December Se Pehle Ye Teen Check Kar Lo</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Camp ki jagah confirm hone ka intezaar karte hue ghar baithe ye kaam ho sakta hai. Official
+            Camp ka din aane se pehle ghar baithe ye kaam ho sakta hai. Official
             portal <Src href="https://pmkisan.gov.in">pmkisan.gov.in</Src> par Know Your Status kholo,
             registration number dalo aur mobile par aaye OTP se status dekho. Wahan teen cheezein saaf
             dikhti hain:
@@ -219,10 +219,12 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
         <section className="mb-8 mt-8">
           <SH>Abhi Kya Confirm Nahi Hai</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Imaandari se teen baatein abhi khuli hain. Pehli, camp kis jagah lagega — jila, block ya
-            tehsil star par — ye announce nahi hua. Dusri, har jile mein vyavastha ek jaisi hogi ya alag,
-            ye bhi saaf nahi. Teesri, kami door hone ke baad ruki kist kis bhugtan chakra mein aayegi,
-            iski koi tareekh kisi report mein nahi di gayi.
+            Do baatein abhi bhi khuli hain. Pehli, har gaon ke liye camp ki sahi jagah aur samay
+            sthaniya star par tay hoga — reports mein koi jila-wise list nahi di gayi hai. Dusri, kami
+            door hone ke baad ruki kist kis bhugtan chakra mein aayegi, iski koi tareekh kisi report
+            mein nahi di gayi. Haan, itna zaroor saaf hai ki campon mein Krishi, Rajasv aur gram
+            panchayat ke adhikari rahenge, jan seva kendron se data updation bhi hoga, aur jinki
+            Farmer ID abhi tak nahi bani, unki ID bhi wahi banayi jayegi.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
             Isliye hamari salah seedhi hai: 23 December se pehle apne jile ke Krishi Vibhag daftar ya block
@@ -243,8 +245,9 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
         <section className="my-8 p-5 bg-[var(--color-bg-alt)] border border-[var(--color-border)] rounded-xl">
           <h2 className="text-base font-black text-[var(--color-text)] mb-3">Sources</h2>
           <ul className="text-xs text-[var(--color-text-muted)] space-y-2 list-disc list-inside">
-            <li><Src href="https://www.jagran.com:443/uttar-pradesh/lucknow-city-up-pm-kisan-samman-nidhi-issues-to-be-resolved-by-agri-dept-40465774.html">Jagran, Rajya Bureau Lucknow (December 2026)</Src> — 23–31 December campaign, Krishi Mantri ke nirdesh</li>
-            <li><Src href="https://www.abplive.com/agriculture/pm-kisan-samman-nidhi-special-campaign-up-december-2026-3226312">ABP Live, 13 December 2026</Src> — campaign ki khabar; camp ki jagah abhi saaf nahi</li>
+            <li><Src href="https://www.jagran.com/uttar-pradesh/lucknow-city-pm-kisan-data-correction-campaign-in-up-get-farmer-id-40473575.html">Jagran, Rajya Bureau Lucknow, 18-19 December 2026</Src> — 23–30 December tak block aur nyaya panchayat camp, Farmer ID bhi banegi</li>
+            <li><Src href="https://www.amarujala.com/uttar-pradesh/aligarh/camps-for-issues-related-to-pm-kisan-samman-nidhi-2026-12-19">Amar Ujala, 19 December 2026</Src> — Aligarh mandal ke chaar jilon mein vikas khand aur nyaya panchayat star ke camp</li>
+            <li><Src href="https://www.abplive.com/agriculture/pm-kisan-samman-nidhi-special-campaign-up-december-2026-3226312">ABP Live, 13 December 2026</Src> — campaign ki pehli khabar, us samay tareekh 23–31 December batayi gayi thi</li>
             <li><Src href="https://www.jagran.com/uttar-pradesh/ghaziabad-pm-kisan-installments-ghaziabad-campaign-to-resolve-issues-40466842.html">Jagran, Ghaziabad jila report (December 2026)</Src> — namantaran, pati-patni record aur satyapan wale mamle</li>
             <li><Src href="https://pmkisan.gov.in">pmkisan.gov.in</Src> — Know Your Status, eKYC aur registration number ka official rasta</li>
           </ul>
