@@ -298,7 +298,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'AgriStackKyaHai2026',
     title: 'AgriStack Kya Hai: Kisan ID Kyu Banwani Padegi',
     seoTitle: 'AgriStack Kya Hai? Kisan ID Banwane Ka Tarika',
-    desc: 'AgriStack wali kisan ID do tareeke se banti hai: CSC/camp se ya khud ghar baithe. Dono ka step, documents ki list, aur ID banne ke baad kya badalta hai.',
+    desc: '30 November 2026 tak 11.64 crore Farmer ID ban chuki. AgriStack kya hai, Kisan ID CSC/camp ya ghar baithe kaise banayein, documents aur 25vi kist wali afwah ka sach.',
     ogTitle: 'AgriStack Kya Hai: Kisan ID Guide',
     keywords: [
       'AgriStack kya hai',
@@ -309,7 +309,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'AgriStackKyaHai2026',
     category: 'farming',
     publishedTime: '2026-06-24T07:05:14+05:30',
-    modifiedTime: '2026-07-14T22:08:58+05:30',
+    modifiedTime: '2026-12-20T10:06:39+03:00',
     readingTime: 11,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('AgriStackKyaHai2026'),

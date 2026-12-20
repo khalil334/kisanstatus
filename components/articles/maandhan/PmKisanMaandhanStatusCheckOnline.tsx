@@ -5,12 +5,12 @@ import { AuthorBox, FAQBlock, fmtDate } from "@/components/ArticleShared";
 import { AUTHOR_NAME } from "@/lib/site-config";
 
 const PUBLISHED = "2026-07-24";
-const MODIFIED = "2026-08-21";
+const MODIFIED = "2026-12-20";
 
 const FAQS_DATA = [
   {
     q: "PM Kisan Maandhan status online kaise check karein?",
-    a: "pmkmy.gov.in pe jakar apna registered mobile number ya KPAN no. daaliye. OTP verify kijiye. Dashboard pe aapka status, contribution history, aur pension card sab dikhega.",
+    a: "maandhan.in ya pmkmy.gov.in pe jakar apna registered mobile number ya KPAN no. daaliye. OTP sirf official portal par khud daalein, kisi ko phone par na batayein. Dashboard pe status, contribution history aur pension card dikhega. Login na ho to CSC se bhi status verify ho jata hai.",
   },
   {
     q: "Maandhan pension card kaise download karein?",
@@ -54,8 +54,9 @@ export default function PmKisanMaandhanStatusCheckOnline() {
         height={630}
         priority
         sizes="(max-width: 768px) 100vw, 1200px"
-        className="rounded-xl mb-8 shadow-md w-full h-auto object-cover not-prose"
+        className="rounded-xl mb-2 shadow-md w-full h-auto object-cover not-prose"
       />
+      <p className="text-center text-xs text-gray-500 mb-8 not-prose">Status sirf official maandhan.in / pmkmy.gov.in par dekhein, kisi random website par OTP na daalein.</p>
 
       <h1 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900 dark:text-gray-100 leading-tight">
         PM Kisan Maandhan Status Check Online: Pension Card, Passbook, Contribution History
@@ -71,6 +72,19 @@ export default function PmKisanMaandhanStatusCheckOnline() {
         <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 mb-0">
           <strong>Aksar yahi hota hai:</strong> registration kar liya, CSC wale ne kaha ke ho gaya sab. Lekin ab pata kaise chalega ke aapka naam sach mein list mein aaya hai ya nahi? Pension card kaise milega? Kitna contribution jama hua hai? Yeh guide un farmers ke liye hai jo apna status ghar baithe mobile se dekh karna chahte hain.
         </p>
+      </div>
+
+      <div className="mb-8 p-5 bg-green-50 dark:bg-green-900/20 rounded-xl border border-green-300 dark:border-green-700 not-prose">
+        <p className="font-bold text-green-900 dark:text-green-200 mb-2">December 2026 ki sthiti, seedhi baat</p>
+        <p className="text-sm text-gray-700 dark:text-gray-300 mb-3">
+          Yeh PM-Kisan ki kist se alag pension yojana hai. 18 se 40 saal ke chhote/seemant kisan jud sakte hain, umar ke hisaab se
+          mahina ₹55 se ₹200 tak ansh jaata hai, sarkar utna hi aur jodti hai, aur 60 saal ke baad mahina ₹3,000 pension ka niyam hai.
+          February 2026 mein Sansad mein diye gaye jawab ke hawale se khabron mein 24,96,252 kisanon ke judne ki sankhya aayi thi —
+          yeh us samay ka aankda hai, aaj ka live count portal par hi milega. Status, card aur history dekhne ka sahi rasta sirf
+          maandhan.in, pmkmy.gov.in ya nazdeeki CSC hai.
+        </p>
+        <ExternalLinkButton url="https://maandhan.in" label="Maandhan Official Portal Par Status Dekhein" />
+        <ExternalLinkButton url="https://pmkisan.gov.in" label="PM-Kisan Official Website (Kist Status Ke Liye)" />
       </div>
 
       <p className="text-gray-700 dark:text-gray-300 leading-relaxed mb-6">

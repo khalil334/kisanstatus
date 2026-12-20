@@ -11,7 +11,7 @@ function fmtDate(dateString: string): string {
 }
 
 const PUBLISHED = '2026-06-24T07:05:14+05:30';
-const MODIFIED = '2026-07-14T22:08:58+05:30';
+const MODIFIED = '2026-12-20T10:06:39+03:00';
 
 const FAQS_DATA = [
   {
@@ -32,11 +32,11 @@ const FAQS_DATA = [
   },
   {
     q: 'Farmer ID ban gayi, ab kya eKYC ki zaroorat nahi?',
-    a: 'Zaroorat hai bhai. Farmer ID aur eKYC do alag cheezein hain. eKYC ab har saal karni padti hai. 2026 se sarkar ne yeh saaf kar diya hai ki bina current eKYC ke agli kisht ruk sakti hai, chahe Farmer ID bani ho. Toh dono updated rakho: Farmer ID ek baar, eKYC har saal.',
+    a: 'Zaroorat alag se rehti hai. Farmer ID aur PM-Kisan eKYC do alag cheezein hain — ID ban jaane se eKYC apne aap complete nahi hoti. pmkisan.gov.in par Know Your Status mein eKYC ki sthiti dekh lo; pending dikhe to official portal ya CSC se nipta lo.',
   },
   {
     q: 'Meri Farmer ID nahi bani toh kya PM-Kisan ki kisht ruk jayegi?',
-    a: 'Kai states me haan. 14 states me PM-Kisan ke liye Farmer ID zaroori ki gayi hai: Andhra Pradesh, Assam, Bihar, Chhattisgarh, Gujarat, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Odisha, Rajasthan, Tamil Nadu, Telangana aur Uttar Pradesh. Sakhti khaas kar naye registration par hai, lekin purane labharthiyon ko bhi ID banwa lene ki salah di ja rahi hai. Aapka rajya list me na ho toh bhi der mat karo, baaki rajya bhi isi taraf badh rahe hain.',
+    a: '20 December 2026 tak aisa koi official announcement nahi mila hai ki sirf Farmer ID na hone se PM-Kisan ki 25vi kist ruk jayegi, aur 25vi kist ki date bhi abhi announce nahi hui hai. Haan, kai yojanaon mein Farmer Registry ka istemal badh raha hai, isliye free mein ID banwa lena samajhdari hai — lekin darr dikha kar paisa maangne wale ko ek rupya mat do.',
   },
   {
     q: 'AgriStack, Farmer Registry aur Kisan ID, teeno alag cheezein hain kya?',
@@ -95,6 +95,20 @@ export default function AgriStackKyaHai2026({ article }: { article: ArticleMeta 
             Phir maine khud registry karwai, portal ghangala, block ke krishi adhikari se baat ki. Ab jo samajh aaya, wahi seedhi
             bhasha mein yahan likh raha hoon. Na koi dar, na koi jhooti guarentee, jo hai so hai.
           </p>
+
+          <div className="my-6 p-5 rounded-2xl border border-green-300 bg-green-50 dark:bg-green-900/20 dark:border-green-700">
+            <p className="font-black text-[var(--color-text)] text-sm mb-2">20 December 2026 tak ki taaza sthiti</p>
+            <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-2">
+              PIB ke 5 December 2026 backgrounder ke mutabiq 30 November 2026 tak desh mein <strong>11.64 crore Farmer ID</strong> ban chuki thi.
+              AgriStack ke teen hisse hain: Farmer Registry, gaon ke geo-referenced nakse, aur fasal ka record — teeno rajya sarkarein sambhalti hain,
+              isliye har rajya ka apna portal hai.
+            </p>
+            <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
+              UP mein 23 se 30 December 2026 ke <Link href="/articles/up-pm-kisan-ruki-kist-campaign-december-2026" className="text-blue-600 dark:text-blue-400 underline font-semibold">special campaign campon mein Farmer ID bhi banegi</Link>,
+              aisi khabar aayi hai — apne block/nyaya panchayat camp ki jagah aur samay sthaniya daftar se confirm karke jayein.
+              Aur ek baat phir saaf: Farmer ID na ho to 25vi kist ruk jayegi, iska koi official announcement abhi nahi mila.
+            </p>
+          </div>
 
           <SH>Toh Yeh AgriStack Hai Kya Cheez?</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
@@ -158,12 +172,12 @@ export default function AgriStackKyaHai2026({ article }: { article: ArticleMeta 
           <SH>2026 Mein Kya Badla Hai. 4 Nayi Baatein</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
             Jab yeh article pehli baar likha tha (January 2026), tab Farmer ID "aage zaroori hogi" waali baat thi.
-            Ab August 2026 hai, aur kaafi kuch badal chuka hai. Jo naya hai, wo yeh raha:
+            Ab December 2026 hai, aur kaafi kuch badal chuka hai. Jo naya hai, wo yeh raha:
           </p>
           <div className="space-y-3 mb-4">
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
-              <p className="font-black text-[var(--color-text)] text-sm mb-1">1. Ab 14 states me Farmer ID mandatory hai</p>
-              <p className="text-xs text-[var(--color-text-muted)]">UP samet 14 states me PM-Kisan ki kisht ke liye Farmer Registry zaroori ho chuki hai. "Baad mein karwa lenge" waala time nikal gaya, agar aapke state me mandatory hai aur registry nahi hui, toh kisht atakne ka seedha risk hai.</p>
+              <p className="font-black text-[var(--color-text)] text-sm mb-1">1. Farmer Registry ka istemal tezi se badh raha hai</p>
+              <p className="text-xs text-[var(--color-text-muted)]">Kai rajyon mein naye registration aur yojanaon ke liye Farmer Registry ka record dekha ja raha hai. Lekin 20 December 2026 tak yeh official ghoshna nahi mili ki sirf ID na hone se maujooda labharthi ki 25vi kist ruk jayegi. Darr nahi, taiyaari rakho — ID free hai, banwa lo.</p>
             </div>
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
               <p className="font-black text-[var(--color-text)] text-sm mb-1">2. PM-Kisan 5 saal aur chalegi. Matlab registry ka faida lamba hai</p>
@@ -171,45 +185,29 @@ export default function AgriStackKyaHai2026({ article }: { article: ArticleMeta 
             </div>
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
               <p className="font-black text-[var(--color-text)] text-sm mb-1">3. Fasal bima me bhi Farmer ID maangi ja rahi hai</p>
-              <p className="text-xs text-[var(--color-text-muted)]">Kharif 2026 se kai states me <Link href="/articles/PmfbyCropInsurance2026" className="underline font-bold">PMFBY enrollment</Link> ke liye AgriStack registration number mandatory kiya gaya hai. Matlab bima karwana hai toh bhi yahi ID kaam aayegi.</p>
+              <p className="text-xs text-[var(--color-text-muted)]">Fasal bima aur MSP kharid jaisi jagahon par bhi AgriStack record ka istemal badh raha hai, isliye <Link href="/articles/PmfbyCropInsurance2026" className="underline font-bold">PMFBY enrollment</Link> ke samay ID haath mein ho to kaam aasan padta hai. Apne rajya ki us season ki shartein enrollment se pehle zaroor padhein.</p>
             </div>
             <div className="p-4 bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl">
-              <p className="font-black text-[var(--color-text)] text-sm mb-1">4. eKYC ab har saal. Farmer ID iska substitute nahi hai</p>
-              <p className="text-xs text-[var(--color-text-muted)]">2026 ke niyam ke hisaab se PM-Kisan ki <Link href="/articles/PmKisanEkycOnline2026" className="underline font-bold">eKYC har saal</Link> karni hai. Biometric CSC pe ya Face Auth app se. Farmer ID banne ke baad bhi yeh saalana kaam chalta rahega.</p>
+              <p className="font-black text-[var(--color-text)] text-sm mb-1">4. eKYC alag hai. Farmer ID iska substitute nahi hai</p>
+              <p className="text-xs text-[var(--color-text-muted)]">PM-Kisan ki <Link href="/articles/PmKisanEkycOnline2026" className="underline font-bold">eKYC</Link> apni jagah alag shart hai. Farmer ID ban jaaye tab bhi portal par eKYC ki sthiti check karte raho; pending dikhe to official tareeke se poori karo.</p>
             </div>
           </div>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
-            Chhota sa hisaab laga lo: registry me lagta hai aadha ghanta, aur na karwane pe daav pe hai saal ke ₹6,000 ki
-            samman nidhi + bima + KCC ki aasani. Sauda saaf hai.
+            Chhota sa hisaab laga lo: registry free hai aur aam taur par zyada samay nahi leti. Aage bima, KCC aur doosri yojanaon mein yahi record kaam aayega, isliye line lagne se pehle nipta lena behtar hai.
           </p>
         </section>
 
         <section className="mb-8">
-          <SH>Wo 14 States Kaun Hain. Naam Se Dekh Lo</SH>
+          <SH>"Mandatory Hai" Wali Baat Par Seedha Sach</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            &ldquo;14 states me mandatory hai&rdquo;. Ye line har jagah likhi milti hai, par naam kahin nahi milte,
-            aur asli sawal to yahi hai ki <em>mera</em> rajya usme hai ya nahi. To seedhi list:
+            Internet par &ldquo;itne rajyon mein mandatory hai&rdquo; wali linein bahut milti hain, par aksar unke saath official order ka hawala nahi hota. Isliye hum yahan rajyon ki aisi list nahi de rahe jiska pakka saboot hamare paas nahi hai. Apne rajya ka niyam rajya ke Farmer Registry portal ya jila krishi daftar se confirm karein:
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-4 text-xs">
-            {['Andhra Pradesh', 'Assam', 'Bihar', 'Chhattisgarh', 'Gujarat', 'Karnataka', 'Kerala', 'Madhya Pradesh', 'Maharashtra', 'Odisha', 'Rajasthan', 'Tamil Nadu', 'Telangana', 'Uttar Pradesh'].map((s) => (
-              <div key={s} className="px-3 py-2 bg-[var(--color-card)] border border-[var(--color-border)] rounded-lg font-semibold text-[var(--color-text)]">
-                {s}
-              </div>
-            ))}
-          </div>
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">UP ke liye portal hai <strong>upfr.agristack.gov.in</strong>; doosre rajyon ke portal ka pattern bhi aisa hi hai. Portal par jo shart likhi ho, wahi maanein — kisi video ya forward ki baat par paisa na dein.</p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
-            Aapka rajya is list me hai. To registry ko optional maan kar baithe rehna sabse mehnga faisla hai.
-            List me nahi hai. To bhi sirf waqt mila hai, chhoot nahi: Farmer ID kendra ka plan hai aur baaki
-            rajya bhi isi taraf badh rahe hain. Aur ek baat jo aksar chhoot jaati hai. Ye niyam khaas kar
-            <strong> naye registration</strong> par sakhti se lagta hai; purane labharthi ko turant dikkat na aaye,
-            phir bhi ID banwa lena hi samajhdari hai.
+            Naya registration ho ya purana labharthi, ID banwa lena hi samajhdari hai — kyunki record ek baar saaf ho jaaye to aage ke kaam aasan padte hain. Bas itna yaad rakho: koi agent &ldquo;kist ruk jayegi&rdquo; keh kar paisa maange to woh baat official ghoshna se saabit nahi hai.
           </p>
           <IB>
-            Paimana dekh lo, to andaza ho jaayega ki ye kitni tezi se aage badh raha hai: Farmer Registry
-            ke tahat karib <strong>11 crore Farmer ID</strong> ban chuki hain, aur registries 17 rajyon,
-            takreeban 492 zilon aur karib 4.2 lakh gaon tak plot level par pahunch chuki hain. Sabse aage
-            UP hai (1.99 crore se zyada IDs), uske baad Maharashtra aur Madhya Pradesh. Ye ab pilot nahi,
-            system hai.
+            Paimana dekh lo: PIB ke 5 December 2026 backgrounder ke mutabiq 30 November 2026 tak <strong>11.64 crore Farmer ID</strong> ban chuki thi, aur Rabi 2026-27 ki digital fasal survey 676 zilon mein 36.93 crore se zyada ploton tak pahunchi. Ye ab pilot nahi, system hai.
           </IB>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
             Ek reference bhi note kar lo: 23vi kisht 20 June 2026 ko aayi thi. Karib ₹18,880 crore, 9.44
@@ -290,6 +288,10 @@ export default function AgriStackKyaHai2026({ article }: { article: ArticleMeta 
           <ExternalLinkButton
             url="https://agristack.gov.in"
             label="AgriStack Official Website Par Jaayein"
+          />
+          <ExternalLinkButton
+            url="https://pmkisan.gov.in"
+            label="PM-Kisan Status / eKYC Official Portal"
           />
 
           <div className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
