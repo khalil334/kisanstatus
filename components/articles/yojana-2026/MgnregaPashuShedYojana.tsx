@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SI, StepList, IB, WB, DB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { Yojana2026ArticleMeta } from '@/lib/yojana-2026-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
@@ -12,7 +13,7 @@ const RELATED = [
 const FAQS_DATA = [
   {
     q: 'Pashu shed yojana ka online form kahan bharein?',
-    a: 'Kahin nahi. Yahi sabse badi galatfehmi hai. MGNREGA ke individual works ka online form hota hi nahi. Raasta panchayat se hai: likhit application → gram sabha approval → work sanction. "Pashu shed online registration" dikhane wali site par Aadhaar ya OTP bilkul mat daalo.',
+    a: 'Kahin nahi. Yahi sabse badi galatfehmi hai. VB-G RAM G (purana MGNREGA) ke individual works ka online form hota hi nahi. Raasta panchayat se hai: likhit application → gram sabha se approved Viksit Gram Panchayat Plan me naam → work sanction. "Pashu shed online registration" dikhane wali site par Aadhaar ya OTP bilkul mat daalo.',
   },
   {
     q: 'Kitne pashu hone par shed milega?',
@@ -83,6 +84,40 @@ export default function MgnregaPashuShedYojana({ article }: { article: Yojana202
           form bharwa rahi hai, wo ya to ad-clicks ke liye hai ya aapka data lene ke liye.
         </WB>
 
+        <div className="my-6 p-5 rounded-2xl border border-green-300 bg-green-50 dark:bg-green-900/20 dark:border-green-700 not-prose">
+          <p className="font-black text-[var(--color-text)] text-sm mb-2">21 December 2026 ki sabse badi baat: naam badal gaya hai</p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed mb-2">
+            1 July 2026 se MGNREGA ki jagah <strong>VB-G RAM G</strong> (Viksit Bharat – Guarantee for Rozgar
+            and Ajeevika Mission, Gramin) aa gaya hai — guarantee 100 din se badh kar 125 din ki ho gayi.
+            Pashu shed band nahi hua: October 2026 mein notify hue 375 permissible works mein pashu shelter
+            shamil hai, aur November 2026 mein kendra ne rajyon ko pashupalan se jude 22 kaamon par khaas
+            dhyaan dene ki salah bhi bheji. Fark sirf itna hai ki ab har kaam gram sabha se approved{' '}
+            <strong>Viksit Gram Panchayat Plan</strong> se aana chahiye. Matlab shed ka naam us plan mein
+            judwana hi asal darwaza hai, sirf application de dena kaafi nahi.
+          </p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed">
+            Official jaankari ke liye:{' '}
+            <a href="https://rural.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline font-semibold">Gramin Vikas Mantralaya (rural.nic.in)</a>
+            {' '}aur apne panchayat ke kaam/muster ka public record{' '}
+            <a href="https://nrega.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline font-semibold">nrega.nic.in</a>
+            {' '}par. Job card ki eKYC ya naye card ki sthiti gram rozgar sevak se confirm kar lein.
+          </p>
+        </div>
+
+        <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md not-prose">
+          <Image
+            src="/images/kisanguides/goat-farming-shed-construction.webp"
+            alt="Pashuon ke liye pakka shed — MGNREGA / VB-G RAM G individual work"
+            width={1200}
+            height={675}
+            className="w-full object-cover"
+            sizes="(max-width: 768px) 100vw, 768px"
+          />
+          <figcaption className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
+            Shed pehle sanction, phir kaam — ulta karne par paisa nahi milta
+          </figcaption>
+        </figure>
+
         <SH>Ye Scheme Asal Me Hai Kya</SH>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
           MGNREGA sirf sadak-talaab khodne ka program nahi hai. Iski works list me ek category hai —{' '}
@@ -152,7 +187,7 @@ export default function MgnregaPashuShedYojana({ article }: { article: Yojana202
         <StepList>
           <SI n={1}><strong>Likhit application likho</strong>, saada kagaz par: naam, job card number, pashu count, zameen ka vivaran, aur ye ki aap MGNREGA individual beneficiary work ke tahat cattle shed chahte ho. Do copy banao.</SI>
           <SI n={2}><strong>Gram panchayat me jama karo</strong>, gram rozgar sevak ya sachiv ko. Ek copy par receiving (date + sign) zaroor lo. Ye receiving hi aage kaam aayegi agar file atki.</SI>
-          <SI n={3}><strong>Gram sabha me naam judwao</strong>, individual works ki list gram sabha se approve hokar panchayat ke annual action plan / labour budget me jaati hai. Gram sabha ki meeting me khud jao aur apna naam list me bulwao. Yahi asli darwaza hai. Application dena kaafi nahi.</SI>
+          <SI n={3}><strong>Gram sabha me naam judwao</strong>, VB-G RAM G mein har kaam Viksit Gram Panchayat Plan se aata hai aur plan gram sabha approve karti hai. Meeting me khud jao, apne shed ka naam plan me bulwao. Yahi asli darwaza hai — plan se bahar ka kaam sanction nahi hoga, kagaz kitne bhi poore hon.</SI>
           <SI n={4}><strong>Technical sanction ka intezaar</strong>, naam plan me aane ke baad JE estimate banata hai, phir technical + financial sanction hota hai. Iske baad hi kaam shuru hota hai.</SI>
           <SI n={5}><strong>Kaam ke dauran</strong>, muster roll me naam, measurement book me entry, geo-tagged photo. Aap khud majdoori karo to wage seedha bank khaate me aayegi. Material ka hisaab panchayat rakhti hai.</SI>
         </StepList>
