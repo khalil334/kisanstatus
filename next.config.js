@@ -20,7 +20,10 @@ const nextConfig = {
       { protocol: 'https', hostname: '**.fbcdn.net' },
       { protocol: 'https', hostname: 'images.pexels.com' },
     ],
-    unoptimized: process.env.NODE_ENV === 'development',
+    // Vercel image optimizer quota khatam honay par /_next/image 402 de raha tha
+    // aur article tasveerein toot rahi theen. Originals pehle se webp hain,
+    // is liye seedha public files serve karo.
+    unoptimized: true,
   },
 
   turbopack: {

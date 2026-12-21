@@ -251,7 +251,7 @@ export default function HomeContent() {
           >
             <div className="flex-1">
               <p className="text-xs font-bold uppercase tracking-widest text-green-200 mb-2">Naya — bina Aadhaar maange</p>
-              <h3 className="text-xl sm:text-2xl font-black mb-2">Pehle ye teen kaam nipta lein, phir kist ka intezaar aasan</h3>
+              <h3 className="text-xl sm:text-2xl font-black mb-2 text-white">Pehle ye teen kaam nipta lein, phir kist ka intezaar aasan</h3>
               <p className="text-sm sm:text-base text-green-50 leading-relaxed max-w-2xl">
                 Layak hain ya nahi, paanch sawalon mein andaza lag jayega. Ab tak kitna paisa aaya, uska hisaab bhi wahi hai, aur kist se pehle wali checklist tick karte jayein — eKYC, bank seeding, zameen ka record. Koi number, koi OTP yahan nahi maanga jata.
               </p>
