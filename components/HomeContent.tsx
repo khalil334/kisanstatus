@@ -6,9 +6,9 @@ import { SITE_URL, AUTHOR_NAME } from '@/lib/site-config';
 import SearchBar from './SearchBar';
 import FaqItem from './FaqItem';
 
-import { TOOLS, FAQS, IconArrowRight, IconBookOpen, IconCheck } from './home-data';
+import { FAQS, IconArrowRight, IconBookOpen, IconCheck } from './home-data';
 
-const TOP_ARTICLES_LIMIT = 6;
+const TOP_ARTICLES_LIMIT = 3;
 
 function ArticleImage({ image, emoji, title }: { image: string; emoji?: string; title: string }) {
   return (
@@ -136,12 +136,7 @@ export default function HomeContent() {
             </h1>
 
             <p className="text-lg md:text-xl text-white/95 leading-relaxed mb-8 max-w-2xl" itemProp="description">
-              PM Kisan ki <strong className="text-white">24vi kist 30 October 2026</strong> ko aa chuki hai. 25vi kist Dec 2026–Mar 2027 ke period mein hai, official date abhi ghoshit nahi hui (21 Dec 2026 ko dobara check kiya). Yahan se apna beneficiary status
-              check karein, eKYC poori karein, aur agar status mein{' '}
-              <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">
-                FTO generated
-              </Link>{' '}
-              dikh raha hai to uska matlab samjhein. Sab tools free hain.
+              24vi kist <strong className="text-white">30 October 2026</strong> ko aa chuki hai. 25vi kist ki official date abhi ghoshit nahi (21 Dec 2026 check). Status, eKYC aur <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">FTO ka matlab</Link> — seedha jawab yahan hai.
             </p>
 
             <SearchBar />
@@ -157,24 +152,9 @@ export default function HomeContent() {
               <a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-amber-400 hover:bg-amber-300 text-green-950 font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-xl w-full sm:w-auto">
                 <span>Sarkari Portal Par Status Dekhein ↗</span>
               </a>
-              <Link href="/articles/PmKisanEkycOnline2026" className="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 border-2 border-white/40 w-full sm:w-auto">
-                <span>eKYC Kaise Karein</span>
-              </Link>
-              <Link href="/articles/PmKisanBeneficiaryList2026" className="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 border-2 border-white/40 w-full sm:w-auto">
-                <IconBookOpen className="w-6 h-6" />
-                <span>Gaon Ki Beneficiary List</span>
-              </Link>
             </div>
 
             <div className="flex flex-wrap gap-3 text-sm font-medium text-white">
-              <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
-                <IconCheck className="w-3 h-3" />
-                24vi kist: 9.34 Cr+ kisan parivaar
-              </span>
-              <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
-                <IconCheck className="w-3 h-3" />
-                100% Free Tools
-              </span>
               <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
                 <IconCheck className="w-3 h-3" />
                 Aadhaar/OTP yahan kabhi nahi maanga jata
@@ -188,7 +168,7 @@ export default function HomeContent() {
       <section className="bg-[#f7f3e8] dark:bg-gray-900 py-10 md:py-14" aria-labelledby="digital-cards-heading">
         <div className="container-site mx-auto px-4">
           <h2 id="digital-cards-heading" className="text-2xl md:text-3xl font-black text-[#123524] dark:text-white tracking-tight mb-2">Apna kaam chunein, card dabayein</h2>
-          <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">Har card seedha sahi jagah le jata hai. Sarkari kaam sarkari portal par hoga, guide yahan milegi. Aadhaar ya OTP is site par kabhi mat daalna.</p>
+          <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">Sarkari kaam sarkari portal par, guide yahan. Aadhaar/OTP is site par kabhi mat daalna.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {[
               { href: 'https://pmkisan.gov.in/', ext: true, top: 'PM-KISAN · SARKARI PORTAL', title: 'Status Check', line: 'Know Your Status — registration number aur OTP se apni kist dekhein', foot: 'pmkisan.gov.in ↗', cls: 'bg-[#14532d] text-white' },
@@ -247,37 +227,21 @@ export default function HomeContent() {
           </div>
         </div>
       </section>
-
-      <section className="py-12 bg-gray-50 dark:bg-gray-800/50 border-b border-gray-200 dark:border-gray-700" aria-labelledby="trust-heading">
-        <h2 id="trust-heading" className="sr-only">Trust Indicators</h2>
-        <div className="container-site mx-auto px-4">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-8 max-w-4xl mx-auto">
-            {[
-              { value: '9.34 Cr+', label: '24vi Kist Paane Wale Parivaar' },
-              { value: '₹6,000', label: 'Annual Benefit' },
-              { value: '155261', label: 'Sarkari Helpline (PM Kisan)' },
-            ].map((stat, i) => (
-              <div key={i} className="text-center">
-                <div className="text-2xl md:text-3xl font-black text-green-600 dark:text-green-400">{stat.value}</div>
-                <div className="text-xs text-gray-500 dark:text-gray-400 mt-1 font-medium">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-          <p className="max-w-3xl mx-auto text-center text-sm leading-relaxed text-gray-600 dark:text-gray-300 mt-8">
-            Ye guides {AUTHOR_NAME} likhta hai aur jaankari pmkisan.gov.in, PIB aur rajya ki sarkari soochnaon se mila kar di jati hai.
-            KisanStatus sarkari website nahi hai — status, eKYC ya registration ka asal kaam hamesha sarkari portal par hi karein.
-          </p>
-        </div>
+      <section className="py-6 bg-gray-50 dark:bg-gray-800/50 border-b border-gray-200 dark:border-gray-700" aria-labelledby="trust-heading">
+        <h2 id="trust-heading" className="sr-only">Bharosa aur helpline</h2>
+        <p className="container-site mx-auto px-4 max-w-3xl text-center text-sm leading-relaxed text-gray-600 dark:text-gray-300">
+          Guides {AUTHOR_NAME} likhta hai, jaankari pmkisan.gov.in aur PIB se mila kar. KisanStatus sarkari website nahi hai. Sarkari helpline: <strong>155261</strong>.
+        </p>
       </section>
 
-      <section className="py-16 md:py-20 bg-white dark:bg-gray-900" aria-labelledby="tools-heading">
+      <section className="py-10 md:py-12 bg-white dark:bg-gray-900" aria-labelledby="tools-heading">
         <div className="container-site mx-auto px-4">
-          <div className="text-center mb-14">
+          <div className="text-center mb-8">
             <h2 id="tools-heading" className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white mb-4 tracking-tight">
               Explore Kisan Tools
             </h2>
             <p className="text-gray-600 dark:text-gray-400 text-base max-w-xl mx-auto">
-              Har kisan ki zaroorat ke tools — PM Kisan status, KCC loan, tractor subsidy, EMI calculator sab ek jagah
+              Status, KCC, tractor subsidy aur calculators — sab muft, ek jagah
             </p>
           </div>
 
@@ -296,38 +260,12 @@ export default function HomeContent() {
               Tools kholein <IconArrowRight className="w-4 h-4" />
             </span>
           </Link>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 max-w-5xl mx-auto">
-            {TOOLS.map((tool, i) => {
-              const Icon = tool.icon;
-              return (
-                <Link
-                  key={i}
-                  href={tool.href}
-                  className={`group relative ${tool.bg} border-2 ${tool.border} rounded-2xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1`}
-                >
-                  <div className={`w-12 h-12 ${tool.iconBg} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
-                    <Icon className="w-6 h-6" />
-                  </div>
-                  <h3 className="font-bold text-gray-900 dark:text-white text-base mb-2 group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors">
-                    {tool.title}
-                  </h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-                    {tool.desc}
-                  </p>
-                  <div className="mt-4 flex items-center gap-1 text-sm font-semibold text-green-600 dark:text-green-400 opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity">
-                    Explore <IconArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50 dark:bg-gray-800/50" aria-labelledby="hubs-heading">
+      <section className="py-10 bg-gray-50 dark:bg-gray-800/50" aria-labelledby="hubs-heading">
         <div className="container-site mx-auto px-4">
-          <div className="text-center mb-10">
+          <div className="text-center mb-6">
             <h2 id="hubs-heading" className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white mb-4 tracking-tight">
               Sabhi Sections Ek Nazar Mein
             </h2>
@@ -336,25 +274,12 @@ export default function HomeContent() {
             </p>
           </div>
           <nav aria-label="Site sections">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-6xl mx-auto mb-8">
-              {[
-                { href: '/calculator', title: 'Free Kisan Tools', desc: 'EMI, MSP, status — 7 free calculators' },
-                { href: '/maandhan', title: 'PM Kisan Maandhan', desc: '₹3000 pension, registration se exit tak har guide' },
-                { href: '/rajya-yojana/odisha-cm-kisan-status-check-2026', title: 'CM Kisan Odisha Status Check', desc: 'Odisha CM Kisan status, village wise list aur e-KYC guide' },
-                { href: '/rajya-yojana', title: 'Rajya Yojana', desc: 'State-wise kisan schemes aur status check' },
-                { href: '/articles/hi', title: 'हिंदी गाइड', desc: 'पीएम किसान, कर्ज माफी और मंडी भाव — आसान हिंदी में' },
-              ].map((hub) => (
-                <Link key={hub.href} href={hub.href} className="group bg-white dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-2xl p-6 hover:border-green-400 dark:hover:border-green-500 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
-                  <h3 className="font-bold text-gray-900 dark:text-white text-base mb-2 group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors">{hub.title}</h3>
-                  <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">{hub.desc}</p>
-                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-green-600 dark:text-green-400">
-                    Dekho <IconArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                  </span>
-                </Link>
-              ))}
-            </div>
             <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto" aria-label="Calculators">
               {[
+                { href: '/calculator', label: 'Sab Calculators' },
+                { href: '/maandhan', label: 'Maandhan Pension' },
+                { href: '/rajya-yojana', label: 'Rajya Yojana' },
+                { href: '/articles/hi', label: 'हिंदी गाइड' },
                 { href: '/calculator/quick-status-check', label: 'PM Kisan Status Check' },
                 { href: '/calculator/installment-tracker', label: 'Kist Tracker' },
                 { href: '/calculator/pm-kisan-benefit', label: 'Benefit Calculator' },
@@ -375,9 +300,9 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <section className="py-20 bg-white dark:bg-gray-900" aria-labelledby="articles-heading">
+      <section className="py-12 bg-white dark:bg-gray-900" aria-labelledby="articles-heading">
         <div className="container-site mx-auto px-4">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
             <div>
               <div className="inline-flex items-center gap-2 bg-gradient-to-r from-green-100 to-emerald-100 dark:from-green-900/40 dark:to-emerald-900/40 text-green-800 dark:text-green-300 text-sm font-bold px-5 py-2.5 rounded-full mb-5 shadow-sm border border-green-200/50 dark:border-green-700/50">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -403,7 +328,7 @@ export default function HomeContent() {
             ))}
           </div>
 
-          <div className="text-center mt-14">
+          <div className="text-center mt-8">
             <Link href="/articles" className="group inline-flex items-center gap-2.5 bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:scale-105 shadow-xl shadow-green-600/30 hover:shadow-2xl hover:shadow-green-600/40">
               <IconBookOpen className="w-5 h-5" />
               <span>Sabhi Articles Dekho</span>
@@ -413,9 +338,9 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <section className="py-20 bg-amber-50/60 dark:bg-amber-900/10" aria-labelledby="hindi-articles-heading" lang="hi">
+      <section className="py-12 bg-amber-50/60 dark:bg-amber-900/10" aria-labelledby="hindi-articles-heading" lang="hi">
         <div className="container-site mx-auto px-4">
-          <div className="mb-14">
+          <div className="mb-8">
             <div className="inline-flex items-center gap-2 bg-gradient-to-r from-amber-100 to-orange-100 dark:from-amber-900/40 dark:to-orange-900/40 text-amber-800 dark:text-amber-300 text-sm font-bold px-5 py-2.5 rounded-full mb-5 shadow-sm border border-amber-200/50 dark:border-amber-700/50">
               <span aria-hidden="true">अ</span>
               <span>हिंदी गाइड</span>
@@ -464,7 +389,7 @@ export default function HomeContent() {
             })}
           </div>
 
-          <div className="text-center mt-14">
+          <div className="text-center mt-8">
             <Link href="/articles/hi" className="group inline-flex items-center gap-2.5 bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:scale-105 shadow-xl shadow-amber-600/30 hover:shadow-2xl hover:shadow-amber-600/40">
               <IconBookOpen className="w-5 h-5" />
               <span>सभी हिंदी गाइड देखें</span>
@@ -474,9 +399,9 @@ export default function HomeContent() {
         </div>
       </section>
 
-      <section className="py-20 bg-gray-50 dark:bg-gray-800/50" aria-labelledby="faq-heading">
+      <section className="py-12 bg-gray-50 dark:bg-gray-800/50" aria-labelledby="faq-heading">
         <div className="container-site mx-auto px-4 max-w-3xl">
-          <div className="text-center mb-14">
+          <div className="text-center mb-8">
             <h2 id="faq-heading" className="text-3xl md:text-4xl font-black text-gray-900 dark:text-white mb-4 tracking-tight">
               PM Kisan FAQs
             </h2>
@@ -486,7 +411,7 @@ export default function HomeContent() {
           </div>
 
           <div>
-            {FAQS.map((faq, index) => (
+            {FAQS.slice(0, 4).map((faq, index) => (
               <FaqItem key={index} question={faq.question} answer={faq.answer} index={index} />
             ))}
           </div>
@@ -496,7 +421,7 @@ export default function HomeContent() {
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
                 '@type': 'FAQPage',
-                mainEntity: FAQS.map((faq) => ({
+                mainEntity: FAQS.slice(0, 4).map((faq) => ({
                   '@type': 'Question',
                   name: faq.question,
                   acceptedAnswer: { '@type': 'Answer', text: faq.answer },
