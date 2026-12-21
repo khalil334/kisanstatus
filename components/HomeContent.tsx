@@ -198,7 +198,7 @@ export default function HomeContent() {
             ].map((c) => {
               const inner = (<>
                 <div className="flex items-center justify-between mb-8"><span className="text-[11px] font-black tracking-widest opacity-80">{c.top}</span><span className="w-9 h-7 rounded-md bg-amber-300/90 border border-amber-500/50" aria-hidden="true" /></div>
-                <h3 className="text-xl font-black mb-2">{c.title}</h3>
+                <h3 className="text-xl font-black mb-2 text-inherit">{c.title}</h3>
                 <p className="text-sm leading-relaxed opacity-90 flex-1">{c.line}</p>
                 <p className="mt-6 pt-4 border-t border-current text-sm font-bold tracking-wide">{c.foot}</p>
               </>);
