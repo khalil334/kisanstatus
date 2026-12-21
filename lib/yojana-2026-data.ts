@@ -1,4 +1,3 @@
-
 export type Yojana2026ArticleMeta = {
   slug: string;
   mainKeyword: string;
@@ -139,16 +138,16 @@ export const YOJANA_2026_ARTICLES: readonly Yojana2026ArticleMeta[] = [
       'pashu shed yojana job card',
       'gaay bhains shed subsidy',
     ],
-    title: 'MGNREGA Pashu Shed Yojana: ₹1.6L Tak',
+    title: 'Pashu Shed Yojana: VB-G RAM G Me Shed',
     description:
-      'Pashu shed ka koi online form nahi hota. Kaam gram panchayat se hota hai. Job card, 2-3 pashu ka rule, asli amount, aur file atke to BDO tak complaint.',
+      'December 2026: MGNREGA ab VB-G RAM G hai, shed phir bhi mil sakta hai. Gram sabha plan me naam, job card, asli amount aur online form wale fraud se bachaav.',
     ogTitle: 'MGNREGA Pashu Shed Yojana: ₹1.6 Lakh Tak, Asli Process',
     component: 'MgnregaPashuShedYojana',
     officialPortal: 'https://nrega.nic.in',
     published: '2026-08-18T08:42:59+05:30',
-    modified: '2026-08-19T14:29:34+05:30',
+    modified: '2026-12-21T10:47:18+03:00',
+    ogImage: '/images/kisanguides/goat-farming-shed-construction.webp',
     readTime: '11 min read',
-    noindex: true,
     relatedPaths: [
       '/articles/bakri-palan-yojana-nlm-subsidy',
       '/articles/murgi-palan-loan-nlm-subsidy',

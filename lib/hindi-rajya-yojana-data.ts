@@ -100,7 +100,7 @@ export const HINDI_RAJYA_YOJANA_ARTICLES: readonly HindiArticle[] = [
     slug: 'hi/odisha-cm-kisan-status',
     titleHi: 'ओडिशा CM Kisan स्थिति: भूमिहीन को भी ₹12,500 का रास्ता',
     seoTitleHi: 'ओडिशा CM Kisan स्थिति: भूमिहीन को ₹12,500',
-    desc: 'KALIA की जगह आई ओडिशा CM Kisan: आधार से स्टेटस चेक, जमीन वालों को ₹4,000 और भूमिहीन परिवार को ₹12,500 का हिसाब, और पैसा अटकने की आम वजहें।',
+    desc: 'दिसंबर 2026: पांचवीं किस्त 4 सितंबर को आई, छठी की तारीख घोषित नहीं। आधार से स्टेटस, ₹4,000 और भूमिहीन को ₹12,500 का हिसाब, पैसा अटकने की वजहें।',
     keywords: [
       'ओडिशा सीएम किसान स्थिति',
       'odisha cm kisan status check',
@@ -113,11 +113,10 @@ export const HINDI_RAJYA_YOJANA_ARTICLES: readonly HindiArticle[] = [
     ],
     category: 'status-check',
     publishedTime: '2026-08-17T09:33:43+05:30',
-    modifiedTime: '2026-08-21T01:54:45+05:30',
+    modifiedTime: '2026-12-21T11:19:42+03:00',
     author: AUTHOR_NAME,
     component: 'OdishaCmKisanStatusHindi',
     ogImage: '/images/articles/rajya-yojna/odisha-cm-kisan-status-check-2026/hero.webp',
-    noindex: true,
   },
   {
     slug: 'hi/pati-patni-pm-kisan-rule',

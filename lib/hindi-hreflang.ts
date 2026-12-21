@@ -8,11 +8,9 @@ import { SITE_URL } from '@/lib/site-config';
  * Ref: docs/spam-hit/04-page-level-audit.md
  */
 export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
-  '/yojana/fasal-bima-claim-status-check',
   '/yojana/kisan-karj-mafi-list-all-states',
   '/yojana/pm-kisan-khad-yojana-11000-sach',
   '/yojana/pm-kisan-helpline-155261',
-  '/yojana/mgnrega-pashu-shed-yojana',
   '/yojana/pashu-kisan-credit-card-apply',
   '/articles/hi/fasal-bima-claim-status',
   '/articles/hi/pm-kisan-khad-yojana-sach',
@@ -22,11 +20,9 @@ export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
   '/articles/hi/rajasthan-kisan-samman-nidhi',
   '/articles/hi/annadata-sukhibhava-status',
   '/articles/hi/rythu-bharosa-status',
-  '/articles/hi/odisha-cm-kisan-status',
   '/articles/hi/pati-patni-pm-kisan-rule',
   '/articles/hi/state-kisan-yojana-list',
   '/articles/hi/parihara-payment-status',
-  '/articles/hi/namo-drone-didi-yojana',
   // Roman-Hindi twin of the top Hindi page is noindex; do not pair them.
   '/articles/PmKisan25viKist2027',
 ]);

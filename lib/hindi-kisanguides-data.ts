@@ -19,7 +19,7 @@ export const HINDI_KISANGUIDES_ARTICLES: readonly HindiArticle[] = [
     slug: 'hi/namo-drone-didi-yojana',
     titleHi: 'नमो ड्रोन दीदी योजना: कोई form नहीं, रास्ता SHG से जाता है',
     seoTitleHi: 'नमो ड्रोन दीदी योजना: SHG चयन, ₹8 लाख',
-    desc: 'नमो ड्रोन दीदी में online form नहीं है: चयन SHG से होता है। 80% subsidy (₹8 लाख तक), 15 दिन की training और कमाई का सच्चा हिसाब: पूरा रास्ता यहां पढ़िए।',
+    desc: 'दिसंबर 2026: मूल अवधि खत्म, Budget में ₹676.85 करोड़, नया चयन घोषित नहीं। 80% subsidy (₹8 लाख तक), SHG चयन और training का सच्चा रास्ता।',
     keywords: [
       'नमो ड्रोन दीदी योजना',
       'namo drone didi yojana in hindi',
@@ -32,10 +32,9 @@ export const HINDI_KISANGUIDES_ARTICLES: readonly HindiArticle[] = [
     ],
     category: 'agri-business',
     publishedTime: '2026-08-15T20:50:23+05:30',
-    modifiedTime: '2026-08-21T23:25:29+05:30',
+    modifiedTime: '2026-12-21T12:03:27+03:00',
     author: AUTHOR_NAME,
     component: 'NamoDroneDidiYojanaHindi',
     ogImage: '/images/articles/namo-drone-didi-yojana-shg-selection/drone-didi-spray-hero.webp',
-    noindex: true,
   },
 ] as const;
