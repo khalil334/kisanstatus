@@ -116,12 +116,12 @@ export default function HomeContent() {
 
       <Breadcrumb />
 
-      <section className="relative bg-gradient-to-br from-green-800 via-green-700 to-emerald-800 dark:from-green-950 dark:via-green-900 dark:to-emerald-950 py-12 md:py-24 overflow-hidden" aria-labelledby="hero-heading">
+      <section className="relative bg-[#123524] dark:bg-[#0b2417] py-10 md:py-20 overflow-hidden" aria-labelledby="hero-heading">
         <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/20 to-transparent" aria-hidden="true" />
         <div className="absolute top-0 right-0 w-96 h-96 bg-amber-200/10 rounded-full -translate-y-1/2 translate-x-1/3 blur-3xl" aria-hidden="true" />
 
         <div className="container-site mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
+          <div className="max-w-3xl">
 
             <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white text-xs font-bold px-4 py-2 rounded-full mb-6 border border-white/20">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -135,8 +135,8 @@ export default function HomeContent() {
               <span className="block text-amber-200 text-2xl md:text-4xl lg:text-5xl mt-2">eKYC aur Beneficiary List — seedha jawab</span>
             </h1>
 
-            <p className="text-lg md:text-xl text-white/95 leading-relaxed mb-8 max-w-2xl mx-auto" itemProp="description">
-              PM Kisan ki <strong className="text-white">24vi kist 30 October 2026</strong> ko aa chuki hai. 25vi kist Dec 2026–Mar 2027 ke period mein hai, official date abhi ghoshit nahi hui (13 Dec 2026 ko dobara check kiya). Yahan se apna beneficiary status
+            <p className="text-lg md:text-xl text-white/95 leading-relaxed mb-8 max-w-2xl" itemProp="description">
+              PM Kisan ki <strong className="text-white">24vi kist 30 October 2026</strong> ko aa chuki hai. 25vi kist Dec 2026–Mar 2027 ke period mein hai, official date abhi ghoshit nahi hui (21 Dec 2026 ko dobara check kiya). Yahan se apna beneficiary status
               check karein, eKYC poori karein, aur agar status mein{' '}
               <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">
                 FTO generated
@@ -146,7 +146,7 @@ export default function HomeContent() {
 
             <SearchBar />
 
-            <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-3 sm:gap-4 mb-8 px-2">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 mb-8 px-2">
               <Link href="/articles/hi/pm-kisan-25vi-kist" className="group inline-flex items-center justify-center gap-2.5 bg-white text-green-700 font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:scale-105 shadow-xl w-full sm:w-auto">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
@@ -166,7 +166,7 @@ export default function HomeContent() {
               </Link>
             </div>
 
-            <div className="flex flex-wrap justify-center gap-3 text-sm font-medium text-white">
+            <div className="flex flex-wrap gap-3 text-sm font-medium text-white">
               <span className="px-3.5 py-2 bg-white/15 border border-white/25 rounded-full flex items-center gap-1.5">
                 <IconCheck className="w-3 h-3" />
                 24vi kist: 9.34 Cr+ kisan parivaar
@@ -184,13 +184,57 @@ export default function HomeContent() {
         </div>
       </section>
 
+
+      <section className="bg-[#f7f3e8] dark:bg-gray-900 py-10 md:py-14" aria-labelledby="digital-cards-heading">
+        <div className="container-site mx-auto px-4">
+          <h2 id="digital-cards-heading" className="text-2xl md:text-3xl font-black text-[#123524] dark:text-white tracking-tight mb-2">Apna kaam chunein, card dabayein</h2>
+          <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl">Har card seedha sahi jagah le jata hai. Sarkari kaam sarkari portal par hoga, guide yahan milegi. Aadhaar ya OTP is site par kabhi mat daalna.</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { href: 'https://pmkisan.gov.in/', ext: true, top: 'PM-KISAN · SARKARI PORTAL', title: 'Status Check', line: 'Know Your Status — registration number aur OTP se apni kist dekhein', foot: 'pmkisan.gov.in ↗', cls: 'bg-[#14532d] text-white' },
+              { href: '/articles/PmKisanEkycOnline2026', ext: false, top: 'GUIDE · AASAAN HINDI', title: 'eKYC Kaise Karein', line: 'OTP, face authentication ya CSC — teeno tareeqe, jo aapke liye sahi ho', foot: 'Guide padhein →', cls: 'bg-[#b45309] text-white' },
+              { href: '/articles/PmKisanBeneficiaryList2026', ext: false, top: 'GAON KI LIST', title: 'Beneficiary List', line: 'Rajya, jila, block, gaon chunein aur apna naam list mein dekhein', foot: 'Tareeqa dekhein →', cls: 'bg-[#1e40af] text-white' },
+              { href: '/tools', ext: false, top: 'MUFT TOOLS · BINA NUMBER', title: 'Kisan Tools', line: 'Layak hain ya nahi, kist ka hisaab aur kist se pehle ki checklist', foot: 'Tools kholein →', cls: 'bg-white dark:bg-gray-800 text-gray-900 dark:text-white border-2 border-[#14532d]/30' },
+            ].map((c) => {
+              const inner = (<>
+                <div className="flex items-center justify-between mb-8"><span className="text-[11px] font-black tracking-widest opacity-80">{c.top}</span><span className="w-9 h-7 rounded-md bg-amber-300/90 border border-amber-500/50" aria-hidden="true" /></div>
+                <h3 className="text-xl font-black mb-2">{c.title}</h3>
+                <p className="text-sm leading-relaxed opacity-90 flex-1">{c.line}</p>
+                <p className="mt-6 pt-4 border-t border-current text-sm font-bold tracking-wide">{c.foot}</p>
+              </>);
+              const cls = `group flex flex-col rounded-3xl p-6 min-h-[220px] shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 ${c.cls}`;
+              return c.ext
+                ? <a key={c.title} href={c.href} target="_blank" rel="noopener noreferrer" className={cls}>{inner}</a>
+                : <Link key={c.title} href={c.href} className={cls}>{inner}</Link>;
+            })}
+          </div>
+          <div className="mt-8 rounded-3xl bg-white dark:bg-gray-800 border border-[#14532d]/15 p-6 md:p-8">
+            <h3 className="font-black text-lg text-[#123524] dark:text-white mb-1">25vi kist se pehle ye teen tick hone chahiye</h3>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mb-5">Status page par teeno ke saamne Yes dikhe to paisa rukne ki wajah aam taur par khatam ho jati hai.</p>
+            <ol className="grid gap-4 md:grid-cols-3">
+              {[
+                ['1 · eKYC', 'OTP se ghar baithe, ya CSC par ungli ke nishan se. Bina eKYC kist nahi aati.'],
+                ['2 · Zameen record', 'Land seeding Yes hona chahiye. No hai to patwari / rajya record sudharwana hoga.'],
+                ['3 · Bank seeding', 'Aadhaar bank khate se juda ho aur DBT chalu ho, warna paisa wapas laut jata hai.'],
+              ].map(([t, d]) => (
+                <li key={t} className="rounded-2xl bg-[#f7f3e8] dark:bg-gray-900 p-4">
+                  <p className="font-black text-[#14532d] dark:text-green-400 mb-1">{t}</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">{d}</p>
+                </li>
+              ))}
+            </ol>
+            <p className="mt-5 text-sm font-semibold text-red-700 dark:text-red-400">Dhyaan dein: koi phone karke OTP, ATM PIN ya fees maange to woh dhokha hai. Sarkari helpline 155261 hai.</p>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-amber-50 dark:bg-amber-950/40 border-b border-amber-200 dark:border-amber-900" aria-labelledby="abhi-ki-khabar">
         <div className="container-site mx-auto px-4 py-6">
           <h2 id="abhi-ki-khabar" className="text-sm font-black uppercase tracking-widest text-amber-800 dark:text-amber-300 mb-3">Abhi kaam ki khabar</h2>
           <div className="grid gap-3 md:grid-cols-3">
             <Link href="/articles/PmfbyCropInsurance2026" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
               <p className="font-bold text-gray-900 dark:text-white">Fasal Bima ki aakhri tareekh qareeb hai</p>
-              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Kuch rajyon mein 15 December, zyada tar mein 31 December. Apne rajya ki tareekh pehle mila lein, premium ka hisaab baad mein aaram se ho jayega.</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Zyada tar rajyon mein aakhri tareekh 31 December hai, Bihar mein 15 January. Kuch rajyon mein kuch faslon ka enrollment 15 December ko band ho chuka hai.</p>
             </Link>
             <Link href="/articles/hi/pm-kisan-25vi-kist" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
               <p className="font-bold text-gray-900 dark:text-white">25vi kist ki tareekh abhi ghoshit nahi</p>
