@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SI, StepList, IB, WB, DB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { Yojana2026ArticleMeta } from '@/lib/yojana-2026-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
@@ -10,6 +11,10 @@ const RELATED = [
 ];
 
 const UPDATE_LOG = [
+  {
+    d: '22 Dec 2026',
+    t: 'Maharashtra ki November tak ki sthiti jodi: chaar waiver list ke baad 20 November ko pehli OTS list aayi, poori rajya list ka koi ek PDF sarkari site par nahi hai — naam bank branch, sahakari society ya gram panchayat ki list mein dekho. Purana MJPSKY portal 2019 wali band scheme ka tha, isliye official link sahakar ayukta ki site se badla.',
+  },
   {
     d: '18 Aug 2026',
     t: 'Maharashtra ki nayi Punyashlok Ahilyadevi Holkar Karjmafi Yojana ke pehle charan ki jankari jodi. Telangana wale section me saaf kiya ki wo scheme 2024 me poori ho chuki hai.',
@@ -27,7 +32,7 @@ const FAQS_DATA = [
   },
   {
     q: 'Karj mafi list me apna naam kahan dekhein?',
-    a: 'Sirf apne state ke official portal par, aur wo bhi tab jab us state ki scheme actually chal rahi ho. Maharashtra ke liye mjpsky.maharashtra.gov.in, UP ke liye upkisankarjrahat.upsdc.gov.in, Telangana ke liye clw.telangana.gov.in. In teeno ke alawa jo bhi "list check karo" wali site mile, .in, .com, .org kuch bhi. Wo sarkari nahi hai. List nikalne ka koi charge nahi hota, aur naam dekhne ke liye OTP kabhi nahi maanga jaata.',
+    a: 'Maharashtra mein poori rajya list ka koi ek PDF sarkari site par nahi hai — jila-wise list bank branch, vikas seva sahakari society aur gram panchayat tak jaati hai, naam wahi dekho. UP ke liye upkisankarjrahat.upsdc.gov.in aur Telangana ke liye clw.telangana.gov.in purani schemes ke portal hain. Inke alawa jo bhi "list check karo" wali site mile, .in, .com, .org kuch bhi, wo sarkari nahi hai. List dekhne ka koi charge nahi hota, aur naam dekhne ke liye OTP kabhi nahi maanga jaata.',
   },
   {
     q: 'Meri state me scheme nahi hai, KCC default ho gaya hai. Ab kya raasta hai?',
@@ -83,6 +88,40 @@ export default function KisanKarjMafiAllStates({ article }: { article: Yojana202
       <div className="container-site max-w-3xl py-8">
         <LogBlock />
 
+        <div className="my-6 p-5 rounded-2xl border border-amber-300 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700 not-prose">
+          <p className="font-black text-[var(--color-text)] text-sm mb-2">December 2026 mein Maharashtra kahan tak pahuncha</p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed mb-2">
+            Chaar waiver list nikalne ke baad <strong>20 November 2026 ko pehli One Time Settlement
+            (OTS) list</strong> aayi — un kisano ki jinka bakaya ₹2 lakh se zyada hai. Unhe ₹2 lakh se
+            upar wala hissa <strong>31 March 2027 tak</strong> bank mein jama karna hai, tab sarkar
+            ₹2 lakh tak ka hissa clear karegi. November ki reports ke hisaab se tab tak karib 25.8 lakh
+            kisan liston mein aa chuke the aur Aadhaar authentication poora karne walon ke loan khaaton
+            mein karib ₹18,000 crore ja chuka tha. Agli list ki tareekh abhi ghoshit nahi hai.
+          </p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed">
+            Sabse kaam ki baat: <strong>poori rajya list ka koi ek PDF kisi sarkari website par nahi
+            hai.</strong> Jila-wise list bank branch, sahakari society aur gram panchayat tak jaati
+            hai. Naam wahi milega. Jo site &ldquo;Maharashtra karj mafi list PDF download&rdquo; ka
+            vaada kare, wo sarkari nahi hai. Naam list mein ho to Aaple Sarkar Seva Kendra par Aadhaar
+            authentication wala kadam baaki rehta hai — wahi poora kiye bina paisa loan khaate mein
+            nahi jaata.
+          </p>
+        </div>
+
+        <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md not-prose">
+          <Image
+            src="/images/kisan-credit-card-apply-online-hero.webp"
+            alt="Bank se fasal rin lene wala kisan — karj mafi list bank record se banti hai"
+            width={1200}
+            height={675}
+            className="w-full object-cover"
+            sizes="(max-width: 768px) 100vw, 768px"
+          />
+          <figcaption className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
+            List form se nahi, bank ke loan record se banti hai — isliye pehla kadam apni branch hai
+          </figcaption>
+        </figure>
+
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
           Pehle wo baat, jo aapko kahin aur mushkil se milegi. <strong>&ldquo;Kisan Karj Mafi Yojana&rdquo;
           naam ki koi ek national scheme nahi hai.</strong> Na koi central portal hai jahan sab states ke
@@ -113,7 +152,7 @@ export default function KisanKarjMafiAllStates({ article }: { article: Yojana202
                 <td className="p-3 border-b border-[var(--color-border)] font-medium text-xs text-[var(--color-text)]">Maharashtra</td>
                 <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">Punyashlok Ahilyadevi Holkar Shetkari Karjmafi Yojana. ₹2 lakh tak</td>
                 <td className="p-3 border-b border-[var(--color-border)] text-xs font-bold text-green-700 dark:text-green-400">Chal rahi, charanbadh</td>
-                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">mjpsky.maharashtra.gov.in</td>
+                <td className="p-3 border-b border-[var(--color-border)] text-xs text-[var(--color-text-muted)]">sahakarayukta.maharashtra.gov.in (list branch/society mein)</td>
               </tr>
               <tr className="bg-[var(--color-bg-alt)]">
                 <td className="p-3 border-b border-[var(--color-border)] font-medium text-xs text-[var(--color-text)]">Telangana</td>
@@ -167,10 +206,12 @@ export default function KisanKarjMafiAllStates({ article }: { article: Yojana202
           parivaar ke do khaate, galti in chaar me se kisi ek me hoti hai.
         </p>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
-          Pehle charan me lagbhag 31 lakh kisan liye gaye hain, aur pehle un logon ko liya gaya jinka bakaya
-          ₹2 lakh tak hai. Jinka karz isse zyada hai, unke liye One Time Settlement ka raasta rakha gaya hai
-          yaani zyada karz wale kisan ko poora maaf hone ka intezaar nahi karna chahiye, OTS ki baat bank
-          se shuru kar deni chahiye.
+          List ek saath nahi aayi, charanon mein aayi hai — pehle sahakari bankon ke khaate, phir
+          rashtriya aur niji bankon ke. Isliye pehli list mein naam na hona matlab inkaar nahi tha.
+          Haan, agar chaaron waiver list aur OTS list ke baad bhi naam nahi hai, to ab intezaar ka
+          matlab nahi banta: branch se poochho ki bank ne tumhara khaata upload kiya tha ya nahi, aur
+          agar kiya tha to kis karan se bahar rakha gaya. Jawab na mile to taluka ke sahakar adhikari
+          (Assistant Registrar) ke paas likhit shikayat ka rasta hai.
         </p>
         <WB>
           Karjmafi ka paisa loan account me jaata hai, aapke savings khaate me nahi. Passbook me balance
@@ -307,8 +348,8 @@ export default function KisanKarjMafiAllStates({ article }: { article: Yojana202
         <SH>Official Links Aur Sources</SH>
         <ul className="text-sm text-[var(--color-text-muted)] space-y-2 mb-6 list-disc pl-5">
           <li>
-            Mahatma Jotirao Phule Shetkari Karjmukti Yojana. Govt. of Maharashtra, Co-operation Dept.{' '}
-            <a href="https://mjpsky.maharashtra.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline">mjpsky.maharashtra.gov.in</a>
+            Sahakar Ayukta, Maharashtra (Co-operation Department) — Karjmukti 2026 ke GR aur press note.{' '}
+            <a href="https://sahakarayukta.maharashtra.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline">sahakarayukta.maharashtra.gov.in</a>
           </li>
           <li>
             Telangana Crop Loan Waiver. Agriculture Dept., Govt. of Telangana.{' '}

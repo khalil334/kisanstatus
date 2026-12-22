@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { IB, WB, DB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { Yojana2026ArticleMeta } from '@/lib/yojana-2026-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
@@ -16,7 +17,7 @@ const FAQS_DATA = [
   },
   {
     q: 'To kya khad par sarkar koi paisa deti hi nahi?',
-    a: 'Deti hai. Bahut bada. Par kisan ke khaate me nahi. Subsidy fertilizer company ko jaati hai: urea aapko ₹242 me milta hai (45 kg bag, neem-coating/tax alag) jabki asli laagat ₹2,200 se upar. Fayda sasti bori hai, cash nahi. Isi liye "khaate me ₹11,000" wala dawa hi galat hai.',
+    a: 'Deti hai. Bahut bada. Par kisan ke khaate me nahi. Subsidy fertilizer company ko jaati hai: December 2026 mein sarkar ne khud bataya ki urea ki 45 kg bori kisan ko ₹266.50 aur DAP ki 50 kg bori ₹1,350 mein milti hai, aur saal bhar ki khad subsidy ₹2–3 lakh crore ke aas-paas hai. Fayda sasti bori hai, cash nahi. Isi liye "khaate me ₹11,000" wala dawa hi galat hai.',
   },
   {
     q: 'Khad Yojana ka form kisi site par dikha to kya karoon?',
@@ -54,6 +55,15 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
 
       <div className="container-site max-w-3xl py-8">
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
+          December 2026 ki taaza sarkari baat pehle rakh deta hoon, phir rumor ki kahani. 12 December
+          2026 ko Press Information Bureau ki release mein Khad Vibhag ne kaha: urea ki 45 kg bori
+          kisan ko <strong>₹266.50</strong> mein aur DAP ki 50 kg bori <strong>₹1,350</strong> mein
+          milti hai, peeche <strong>₹2–3 lakh crore saalana subsidy</strong> hai jo DBT aur iFMS
+          system se chalti hai, aur ausatan har kisan ko saal mein karib ₹27,000 ki khad subsidy ka
+          fayda milta hai. Dhyaan do — ye ₹27,000 bhi khaate mein nahi aata. Ye sasti bori ke roop
+          mein milta hai. Yahi ek line poore ₹11,000 wale dawe ko kaat deti hai.
+        </p>
+        <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
           Seedha jawab: <strong>&ldquo;PM Kisan Khad Yojana&rdquo; naam ki koi alag central scheme
           officially exist nahi karti.</strong> Na pmkisan.gov.in par aisi kisi yojana ka zikr hai, na
           Department of Fertilizers (fert.nic.in) ki kisi list me. Aur khaate me ₹11,000 aane wali baat?
@@ -67,6 +77,20 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
           hain: rumor aaya kahan se, khad par sarkar asal me kya deti hai, aur asli paisa kis scheme se
           milta hai.
         </p>
+
+        <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md not-prose">
+          <Image
+            src="/images/nano-dap-buy-online-fertilizer.webp"
+            alt="Khad ki bori kharidta kisan — subsidy bori ke daam mein milti hai, khaate mein nahi"
+            width={1200}
+            height={675}
+            className="w-full object-cover"
+            sizes="(max-width: 768px) 100vw, 768px"
+          />
+          <figcaption className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
+            Khad ki subsidy dukaan par bori ke daam mein dikhti hai — isliye PoS parchi zaroor lo
+          </figcaption>
+        </figure>
 
         <SH>₹11,000 Ka Hisaab Kisne Banaya?</SH>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
@@ -92,8 +116,10 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
           Isko hi fertilizer DBT kehte hain. DBT naam hai, par transfer company ko hota hai.
         </p>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
-          Number dekhoge to samajh aayega subsidy kitni badi hai. Urea ki 45 kg bori aapko{' '}
-          <strong>₹242</strong> ki milti hai (neem-coating aur tax alag se). Usi bori ki asli laagat —
+          Number dekhoge to samajh aayega subsidy kitni badi hai. Urea ki 45 kg bori ka base daam
+          ₹242 hai, neem-coating aur tax milakar dukaan par aapko{' '}
+          <strong>₹266.50</strong> dene padte hain — December 2026 mein sarkar ne yahi daam phir
+          confirm kiya. Usi bori ki asli laagat —
           banane aur aap tak pahunchane ki, <strong>₹2,200 se ₹2,600</strong> ke beech baithti hai. Matlab
           har bori par sarkar ₹2,000 ke aas-paas de rahi hai. Ye raha wo &ldquo;khad ka paisa&rdquo; jo
           aapko milta hai. Cash me nahi, sasti bori me.
@@ -108,8 +134,8 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
             </thead>
             <tbody className="text-[var(--color-text)]">
               <tr className="border-t border-[var(--color-border)]">
-                <td className="p-3">Aap dukaan par dete ho (MRP)</td>
-                <td className="p-3 font-bold">₹242</td>
+                <td className="p-3">Aap dukaan par dete ho (neem-coating + tax milakar)</td>
+                <td className="p-3 font-bold">₹266.50</td>
               </tr>
               <tr className="border-t border-[var(--color-border)]">
                 <td className="p-3">Asli laagat (production + transport)</td>
@@ -123,7 +149,8 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
           </table>
         </div>
         <p className="text-sm text-[var(--color-text)] leading-relaxed mb-4">
-          MRP se zyada koi dealer nahi le sakta. Ye kanoon hai. ₹242 wali bori ₹300 me? District agriculture
+          MRP se zyada koi dealer nahi le sakta. Ye kanoon hai. ₹266.50 wali bori ₹300 me, ya DAP ke
+          saath zabardasti doosra saaman chipkaya ja raha hai (tagging)? District agriculture
           officer se shikayat karo. Kharidte waqt PoS machine ki parchi lo; usme subsidy ka amount bhi
           chhapa hota hai — khud dikh jaayega ki sarkar aapki har bori par kitna de rahi hai.
         </p>
@@ -257,6 +284,10 @@ export default function PmKisanKhadYojanaSach({ article }: { article: Yojana2026
           <li>
             Department of Fertilizers, Govt. of India, subsidy policy.{' '}
             <a href="https://www.fert.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline">fert.nic.in</a>
+          </li>
+          <li>
+            PIB, 12 December 2026 — urea ₹266.50, DAP ₹1,350 aur DBT/iFMS se ₹2–3 lakh crore subsidy.{' '}
+            <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348836&lang=1&reg=1" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline">pib.gov.in release</a>
           </li>
           <li>
             PIB Fact Check, sarkari yojana rumors ki jaanch.{' '}
