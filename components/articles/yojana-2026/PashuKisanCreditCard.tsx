@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SI, StepList, IB, WB, DB, SH, RelatedArticles, AuthorBox, BottomNav, Disclaimer, FAQBlock, fmtDate } from '@/components/ArticleShared';
 import type { Yojana2026ArticleMeta } from '@/lib/yojana-2026-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
@@ -88,6 +89,37 @@ export default function PashuKisanCreditCard({ article }: { article: Yojana2026A
           <em>KCC for animal husbandry / working capital for dairy</em>. Ye bolo, baat turant samajh aa
           jayegi.
         </p>
+
+        <div className="my-6 p-5 rounded-2xl border border-green-300 bg-green-50 dark:bg-green-900/20 dark:border-green-700 not-prose">
+          <p className="font-black text-[var(--color-text)] text-sm mb-2">₹3 lakh ya ₹5 lakh? December 2026 ki asli sthiti</p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed mb-2">
+            Budget 2025-26 mein ghoshna hui thi ki KCC par byaaj-subsidy wali seema ₹3 lakh se badhakar
+            ₹5 lakh hogi. Lekin January 2026 ke RBI circular mein 2025-26 ke liye seema abhi bhi{' '}
+            <strong>kul ₹3 lakh</strong> hai, aur sirf pashupalan/dairy/matsya ke liye{' '}
+            <strong>₹2 lakh</strong>. Matlab ghoshna ho chuki hai, bankon par lagu hona baaki hai.
+            Branch mein koi ₹5 lakh ka vaada kare to sanction letter mein byaaj-dar likhit mein lo —
+            7% (samay par chukane par 4%) kis seema tak milega, yahi asal sawaal hai.
+          </p>
+          <p className="text-sm text-[var(--color-text)] leading-relaxed">
+            Apply ka ek aur rasta bhi hai: <strong>JanSamarth portal</strong> (jansamarth.in) par KCC
+            ke liye online aavedan karke bank chuna ja sakta hai. Pashu wala hissa wahan bhi bank hi
+            tay karega, isliye pashu record aur tagging pehle taiyaar rakho.
+          </p>
+        </div>
+
+        <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md not-prose">
+          <Image
+            src="/images/articles/loan-mandi-pashupalan/bihar-pashupalan-loan-yojana/doodh-center.webp"
+            alt="Doodh sangrah kendra par pashupalak — doodh ka payment bank khaate mein aana KCC limit badhata hai"
+            width={1200}
+            height={675}
+            className="w-full object-cover"
+            sizes="(max-width: 768px) 100vw, 768px"
+          />
+          <figcaption className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
+            Doodh ka paisa khaate mein aaye to bank ko aamdani dikhti hai — limit wahi se badhti hai
+          </figcaption>
+        </figure>
 
         <IB>
           <strong>Is article me kya-kya hai:</strong>
@@ -293,6 +325,12 @@ export default function PashuKisanCreditCard({ article }: { article: Yojana2026A
           </li>
           <li>
             RBI (Dec 2024), collateral-free agriculture loan limit ₹1.6 lakh se ₹2 lakh, effective Jan 2025.
+          </li>
+          <li>
+            PIB KCC backgrounder aur RBI ka January 2026 MISS circular — Budget mein ₹5 lakh ki ghoshna,
+            2025-26 mein lagu seema kul ₹3 lakh, sirf pashupalan ke liye ₹2 lakh.{' '}
+            <a href="https://www.jansamarth.in" target="_blank" rel="noopener noreferrer" className="text-green-700 dark:text-green-400 underline">jansamarth.in</a>{' '}
+            par KCC aavedan ka sarkari rasta hai.
           </li>
         </ul>
 

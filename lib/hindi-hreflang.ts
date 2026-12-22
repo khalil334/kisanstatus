@@ -8,13 +8,8 @@ import { SITE_URL } from '@/lib/site-config';
  * Ref: docs/spam-hit/04-page-level-audit.md
  */
 export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
-  '/yojana/kisan-karj-mafi-list-all-states',
-  '/yojana/pm-kisan-khad-yojana-11000-sach',
-  '/yojana/pm-kisan-helpline-155261',
-  '/yojana/pashu-kisan-credit-card-apply',
   '/articles/hi/fasal-bima-claim-status',
   '/articles/hi/pm-kisan-khad-yojana-sach',
-  '/articles/hi/pm-kisan-helpline-155261',
   '/articles/hi/mgnrega-pashu-shed-yojana',
   '/articles/hi/pashu-kisan-credit-card',
   '/articles/hi/rajasthan-kisan-samman-nidhi',
