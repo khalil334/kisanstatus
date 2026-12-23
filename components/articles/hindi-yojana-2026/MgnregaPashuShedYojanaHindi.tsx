@@ -67,6 +67,22 @@ export default function MgnregaPashuShedYojanaHindi({ article }: { article: Hind
         </figcaption>
       </figure>
 
+      <div className="my-5 p-4 rounded-xl border border-amber-300 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700">
+        <p className="text-sm leading-relaxed mb-2">
+          <strong>पहले नाम वाला बदलाव समझ लीजिए।</strong> 1 जुलाई 2026 से मनरेगा की जगह{' '}
+          <strong>VB-G RAM G</strong> (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission
+          Gramin) लागू है: गारंटी 100 से बढ़कर <strong>125 दिन</strong> प्रति परिवार सालाना, और
+          मज़दूरी का राष्ट्रीय न्यूनतम ₹300 रोज़। इसलिए पंचायत में अब &ldquo;मनरेगा पशु शेड&rdquo;
+          कहने पर भी काम नए कानून के तहत ही आगे बढ़ेगा।
+        </p>
+        <p className="text-sm leading-relaxed">
+          पुराना job card फेंकिए मत — reports के हिसाब से e-KYC वाला मौजूदा कार्ड 31 दिसंबर 2026 तक
+          मान्य है और नया Gramin Rozgar Guarantee Card उसके बाद बनेगा; अपने पंचायत सचिव से अपनी
+          स्थिति confirm कर लीजिए। शेड का काम भी तभी sanction होगा जब वह गांव की वार्षिक योजना में
+          शामिल हो, इसलिए आवेदन साल की योजना बनने से पहले देना सबसे काम का रहता है।
+        </p>
+      </div>
+
       <Head2>यह योजना असल में है क्या</Head2>
       <p>
         MGNREGA सिर्फ सड़क-तालाब खोदने का program नहीं है। इसकी works list में एक category है —{' '}

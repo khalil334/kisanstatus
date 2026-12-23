@@ -8,9 +8,6 @@ import { SITE_URL } from '@/lib/site-config';
  * Ref: docs/spam-hit/04-page-level-audit.md
  */
 export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
-  '/articles/hi/fasal-bima-claim-status',
-  '/articles/hi/pm-kisan-khad-yojana-sach',
-  '/articles/hi/mgnrega-pashu-shed-yojana',
   '/articles/hi/pashu-kisan-credit-card',
   '/articles/hi/rajasthan-kisan-samman-nidhi',
   '/articles/hi/annadata-sukhibhava-status',
