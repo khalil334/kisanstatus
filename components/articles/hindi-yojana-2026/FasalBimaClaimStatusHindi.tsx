@@ -47,6 +47,21 @@ export default function FasalBimaClaimStatusHindi({ article }: { article: HindiA
         stage पर है: under processing, survey pending, claim approved या amount credited.
       </p>
 
+      <div className="my-5 p-4 rounded-xl border border-emerald-300 bg-emerald-50 dark:bg-emerald-900/20 dark:border-emerald-700">
+        <p className="text-sm leading-relaxed">
+          <strong>दिसंबर 2026 की स्थिति:</strong> रबी 2026-27 का बीमा ज़्यादातर राज्यों में{' '}
+          <strong>31 दिसंबर 2026</strong> तक खुला है, कुछ राज्य-फ़सल खिड़कियां 15 दिसंबर को बंद हो
+          चुकी हैं और बिहार में 15 जनवरी 2027 तक का समय reported है — अपने ज़िले की तारीख़ बैंक/CSC
+          से confirm कर लीजिए, क्योंकि तारीख़ राज्य और फ़सल के हिसाब से बदलती है। एक बात अलग रखिए:
+          बीमा कराने की आख़िरी तारीख़ और क्लेम की 72 घंटे वाली घड़ी दो अलग चीज़ें हैं। नया बीमा
+          कराना हो तो{' '}
+          <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">
+            pmfby.gov.in
+          </a>{' '}
+          या बैंक/CSC से होगा; पुराना क्लेम अटका है तो नीचे वाला रास्ता आपका है।
+        </p>
+      </div>
+
       <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
         <Image
           src="/images/articles/pmfby-crop-insurance-2026/status-check.webp"
