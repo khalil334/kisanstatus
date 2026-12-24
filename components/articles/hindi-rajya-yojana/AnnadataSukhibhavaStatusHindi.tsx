@@ -149,7 +149,19 @@ export default function AnnadataSukhibhavaStatusHindi({ article }: { article: Hi
               <td className="border border-[var(--color-border)] px-3 py-2 font-medium">पहली (2026-27)</td>
               <td className="border border-[var(--color-border)] px-3 py-2">20 जून 2026</td>
               <td className="border border-[var(--color-border)] px-3 py-2">₹7,000 (₹5,000 + ₹2,000)</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">करीब ₹3,125 करोड़ / 46.85 लाख परिवार</td>
+            </tr>
+            <tr>
+              <td className="border border-[var(--color-border)] px-3 py-2 font-medium">दूसरी (2026-27)</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">30 अक्टूबर 2026</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">₹7,000 (₹5,000 + ₹2,000)</td>
               <td className="border border-[var(--color-border)] px-3 py-2">₹3,125.47 करोड़ / 46,85,838 परिवार</td>
+            </tr>
+            <tr>
+              <td className="border border-[var(--color-border)] px-3 py-2 font-medium">तीसरी (2026-27)</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">तारीख़ घोषित नहीं (दिसंबर 2026 तक)</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">₹6,000 (₹4,000 + ₹2,000)</td>
+              <td className="border border-[var(--color-border)] px-3 py-2">यही किस्त बाकी है</td>
             </tr>
           </tbody>
         </table>
@@ -159,6 +171,14 @@ export default function AnnadataSukhibhavaStatusHindi({ article }: { article: Hi
         बराबर नहीं होतीं। दूसरी. जारी होने की तारीखों का कोई तय कैलेंडर नहीं है। 20 जून 2026 वाली किस्त तो जानबूझकर राष्ट्रीय पीएम किसान उत्सव दिवस के दिन
         जारी की गई थी।
       </p>
+      <Note tone="amber">
+        <strong>दिसंबर 2026 की स्थिति:</strong> इस साल की दो किस्तें — 20 जून और 30 अक्टूबर — जा चुकी
+        हैं, यानी ₹14,000 खाते में आ चुका होना चाहिए। बाकी है तीसरी किस्त ₹6,000, जिसकी तारीख़ राज्य
+        सरकार ने अभी घोषित नहीं की; सोशल मीडिया पर घूमती कोई तय तारीख़ आधिकारिक नहीं है। दूसरी किस्त
+        में करीब 17,828 खातों में पैसा तकनीकी वजहों (आधार-seeding न होना, बंद खाता) से अटका reported
+        है — आपका पैसा न आया हो तो पहले बैंक में NPCI mapping और e-KYC जांचिए, फिर RSK जाइए। राज्य और
+        केंद्र का हिस्सा कभी-कभी अलग-अलग credit भी दिखता है, इसलिए statement में दोनों entry देखिए।
+      </Note>
       <p>
         एक और आंकड़ा जो कम बताया जाता है: 20 जून 2026 की किस्त में शामिल 46,85,838 परिवारों में
         45,69,817 जमीन-मालिक किसान परिवार थे और 1,16,021 परिवार वन अधिकार (RoFR) पट्टे वाले। यानी वन भूमि

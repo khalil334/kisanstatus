@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type { HindiArticle } from '@/lib/hindi-articles-data';
 import { buildFaqSchema } from '@/lib/faq-schema';
 
@@ -39,6 +40,21 @@ export default function PashuKisanCreditCardHindi({ article }: { article: HindiA
         dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }}
       />
 
+      <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
+        <Image
+          src="/images/articles/loan-mandi-pashupalan/dairy-farm-loan-without-collateral/pashu-shed.webp"
+          alt="पशुपालक अपने पशुओं के साथ शेड में"
+          width={1200}
+          height={675}
+          className="w-full object-cover"
+          sizes="(max-width: 768px) 100vw, 768px"
+          priority
+        />
+        <figcaption className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
+          पशु KCC में limit जमीन से नहीं, पशुओं की संख्या से बनती है
+        </figcaption>
+      </figure>
+
       <p>
         पहली बात जो कोई साफ नहीं बताता: <strong>पशु किसान क्रेडिट कार्ड कोई नई या अलग योजना नहीं है।</strong>{' '}
         यह वही Kisan Credit Card है जो 2019 में animal husbandry और fisheries तक बढ़ाया गया था। हरियाणा सरकार
@@ -51,6 +67,25 @@ export default function PashuKisanCreditCardHindi({ article }: { article: HindiA
         दो&rdquo; बोलेंगे तो clerk उल्टा-सीधा जवाब दे सकता है। सही शब्द हैं: <em>KCC for animal husbandry /
         dairy के लिए working capital</em>। यह बोलिए, बात तुरंत समझ आ जाएगी।
       </p>
+
+      <div className="my-5 p-4 rounded-xl border border-sky-300 bg-sky-50 dark:bg-sky-900/20 dark:border-sky-700">
+        <p className="text-sm leading-relaxed mb-2">
+          <strong>दिसंबर 2026 में सबसे बड़ी उलझन limit की है, वही पहले साफ कर लीजिए।</strong> Budget में
+          सस्ते ब्याज वाली KCC सीमा ₹3 लाख से ₹5 लाख करने की घोषणा हुई थी, लेकिन जनवरी 2026 के RBI
+          circular में ब्याज-सहायता अब भी कुल <strong>₹3 लाख</strong> तक है — और जो किसान सिर्फ
+          पशुपालन/मछली पालन करता है, उसके लिए यह उप-सीमा <strong>₹2 लाख</strong> है। मतलब बैंक
+          इससे ज़्यादा limit दे भी दे, तो 7% से समय पर चुकाने पर 4% वाला फायदा उसी हिस्से पर मिलेगा
+          जो योजना में आता है।
+        </p>
+        <p className="text-sm leading-relaxed">
+          आवेदन के दो रास्ते हैं: अपनी बैंक शाखा, या सरकार का{' '}
+          <a href="https://www.jansamarth.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">
+            JanSamarth portal
+          </a>{' '}
+          (Agri Loan में Kisan Credit Card चुनिए)। बैंक से एक बात लिखित में पूछ लीजिए — आपकी limit का
+          कितना हिस्सा सस्ते ब्याज में आएगा। यही एक सवाल बाद की आधी बहस खत्म कर देता है।
+        </p>
+      </div>
 
       <Head2>हर पशु पर कितना loan. असली आंकड़े</Head2>
       <p>
