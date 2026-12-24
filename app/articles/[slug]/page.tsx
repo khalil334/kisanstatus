@@ -224,6 +224,7 @@ const COMPONENTS: Record<string, React.ComponentType<{ article: ArticleMeta }>> 
   GauMutraKharidYojanaUp2026: dynamic(() => import('@/components/articles/rajya-yojana/GauMutraKharidYojanaUp2026'), { ssr: true }),
   UpPmKisanRukiKistCampaign2026: dynamic(() => import('@/components/articles/pm-kisan/UpPmKisanRukiKistCampaign2026'), { ssr: true }),
   UpMukhyamantriKisanKalyanYojana2026: dynamic(() => import('@/components/articles/rajya-yojana/UpMukhyamantriKisanKalyanYojana2026'), { ssr: true }),
+  AssamFarmerIdPmKisanLink2026: dynamic(() => import('@/components/articles/rajya-yojana/AssamFarmerIdPmKisanLink2026'), { ssr: true }),
 };
 
 export const revalidate = 86400;
