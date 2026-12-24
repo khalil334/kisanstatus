@@ -108,9 +108,9 @@ export const HINDI_YOJANA_2026_ARTICLES: readonly HindiArticle[] = [
   },
   {
     slug: 'hi/pashu-kisan-credit-card',
-    titleHi: 'पशु किसान क्रेडिट कार्ड: ₹3 लाख तक लोन, बिना जमीन के भी',
-    seoTitleHi: 'पशु किसान क्रेडिट कार्ड: ₹3 लाख तक',
-    desc: 'पशु KCC कोई अलग योजना नहीं: KCC का ही animal husbandry रूप है। भैंस ₹60,249, गाय ₹40,783 प्रति पशु, ₹2 लाख तक बिना guarantee और 4% interest का पूरा math।',
+    titleHi: 'पशु किसान क्रेडिट कार्ड: ₹2 लाख तक सस्ता लोन, बिना जमीन के भी',
+    seoTitleHi: 'पशु किसान क्रेडिट कार्ड: ₹2 लाख तक',
+    desc: 'दिसंबर 2026: सिर्फ पशुपालन पर सस्ते ब्याज की उप-सीमा ₹2 लाख, ₹5 लाख वाली घोषणा का सच, JanSamarth से आवेदन और प्रति-पशु limit का हिसाब।',
     keywords: [
       'पशु किसान क्रेडिट कार्ड',
       'pashu kisan credit card',
@@ -121,10 +121,9 @@ export const HINDI_YOJANA_2026_ARTICLES: readonly HindiArticle[] = [
     ],
     category: 'farming',
     publishedTime: '2026-08-18T11:13:04+05:30',
-    modifiedTime: '2026-08-21T18:46:55+05:30',
+    modifiedTime: '2026-12-24T11:53:00+05:30',
     author: AUTHOR_NAME,
     component: 'PashuKisanCreditCardHindi',
-    ogImage: '/og-image.webp',
-    noindex: true,
+    ogImage: '/images/articles/loan-mandi-pashupalan/dairy-farm-loan-without-collateral/pashu-shed.webp',
   },
 ];
