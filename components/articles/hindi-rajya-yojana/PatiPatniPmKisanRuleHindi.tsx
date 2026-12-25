@@ -215,6 +215,27 @@ export default function PatiPatniPmKisanRuleHindi({ article }: { article: HindiA
         होती है।
       </p>
 
+      <div className="my-5 p-4 rounded-xl border border-green-300 bg-green-50 dark:bg-green-900/20 dark:border-green-700">
+        <p className="text-sm leading-relaxed mb-2">
+          <strong>दिसंबर 2026 में सरकार ने यह बात संसद में भी रखी है।</strong> 22 दिसंबर 2026 को
+          लोकसभा में दिए लिखित जवाब की reports के मुताबिक देश भर में करीब 58.65 लाख लाभार्थी
+          आयकरदाता या एक ही किसान-परिवार से एक से ज़्यादा दावेदार के रूप में चिह्नित हुए हैं।
+          एक ही परिवार के मामले में नियम यह बताया गया: सत्यापन के बाद सिर्फ़ एक पात्र सदस्य का
+          लाभ चलेगा, और बाकी सदस्य को गई अतिरिक्त किस्तें उसी पात्र सदस्य की आगे की किस्तों में
+          समायोजित (adjust) हो सकती हैं। reports में ₹487 करोड़ वसूली और ₹1,012 करोड़ से ज़्यादा
+          समायोजन का आंकड़ा भी आया है।
+        </p>
+        <p className="text-sm leading-relaxed">
+          इसका मतलब आपके घर के लिए सीधा है — दो पंजीकरण चल रहे हैं तो आगे की किस्तें अटकना या
+          कटना हैरानी की बात नहीं होगी। खुद एक पंजीकरण छोड़ना, नोटिस के बाद की भागदौड़ से
+          हल्का पड़ता है। आधिकारिक काम सिर्फ़{' '}
+          <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">
+            pmkisan.gov.in
+          </a>{' '}
+          पर कीजिए, किसी और site पर आधार या OTP बिल्कुल नहीं।
+        </p>
+      </div>
+
       <p>
         और पकड़ में आने का समय चुनने का हक आपके पास नहीं। कोई दो साल बाद पकड़ा जाता है।
         कोई पांच साल बाद। पर वसूली पूरी रकम की होती है. अब तक की सारी किस्तें जोड़कर।
@@ -234,7 +255,7 @@ export default function PatiPatniPmKisanRuleHindi({ article }: { article: HindiA
           सीडिंग तीनों दुरुस्त हों, वही रखिए।
         </li>
         <li>
-          pmkisan.gov.in के Farmers Corner में <strong>Voluntary Surrender of PM Kisan
+          <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a> के Farmers Corner में <strong>Voluntary Surrender of PM Kisan
           Benefits</strong> खोलिए. पंजीकरण संख्या और OTP से दूसरा लाभ छोड़ दीजिए। सरेंडर
           का पूरा तरीका हमने{' '}
           <Link href="/articles/PmKisanVoluntarySurrenderGuide">अलग गाइड में step-by-step</Link>{' '}
