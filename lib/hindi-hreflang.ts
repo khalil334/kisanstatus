@@ -8,9 +8,6 @@ import { SITE_URL } from '@/lib/site-config';
  * Ref: docs/spam-hit/04-page-level-audit.md
  */
 export const DEINDEXED_PATHS: ReadonlySet<string> = new Set([
-  '/articles/hi/pati-patni-pm-kisan-rule',
-  '/articles/hi/state-kisan-yojana-list',
-  '/articles/hi/parihara-payment-status',
   // Roman-Hindi twin of the top Hindi page is noindex; do not pair them.
   '/articles/PmKisan25viKist2027',
 ]);

@@ -77,6 +77,26 @@ export default function PariharaPaymentStatusHindi({ article }: { article: Hindi
         चलता है। इसीलिए जब पैसा न आए, तो झगड़ा पोर्टल से नहीं, रिकॉर्ड से होता है।
       </p>
 
+      <div className="my-5 p-4 rounded-xl border border-amber-300 bg-amber-50 dark:bg-amber-900/20 dark:border-amber-700">
+        <p className="text-sm leading-relaxed mb-2">
+          <strong>2026 की सूखा-राहत इस पेज की सबसे ताज़ा बात है।</strong> कर्नाटक के 226 तालुक
+          सूखा-प्रभावित घोषित हुए और पात्र किसान-परिवार को कम से कम <strong>₹5,000</strong> दो
+          किस्तों (₹2,500 + ₹2,500) में देने का क्रम चला — पहली किस्त 5 नवंबर 2026 से, दूसरी का
+          आदेश 23 नवंबर को reported है। दिसंबर के मध्य की reports में करीब 47 लाख किसानों तक
+          लगभग ₹2,200 करोड़ पहुंचने और करीब 10 लाख किसानों का भुगतान बाकी रहने की बात आई;
+          16 दिसंबर को मुख्यमंत्री ने बाकी भुगतान एक हफ्ते में निपटाने को कहा, ऐसा reported है।
+        </p>
+        <p className="text-sm leading-relaxed">
+          आपका ₹5,000 या उसका कोई हिस्सा न आया हो, तो नया आवेदन भरने की जगह पहले{' '}
+          <a href="https://parihara.karnataka.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">
+            parihara.karnataka.gov.in
+          </a>{' '}
+          पर अपनी एंट्री देखिए — 2026 के राउंड में खोज आधार के अलावा FRUITS ID (FID), मोबाइल
+          या survey number से भी होती है। रकम ₹2,500 से कम आई हो तो बाकी हिस्सा बाद में जोड़ने
+          की बात भी reports में है, इसलिए statement की दोनों entry संभालकर रखिए।
+        </p>
+      </div>
+
       <figure className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
         <Image
           src="/images/articles/rajya-yojna/parihara-payment-status-check-2026/hero.webp"
@@ -95,7 +115,7 @@ export default function PariharaPaymentStatusHindi({ article }: { article: Hindi
       <H2>तरीका 1. आधार नंबर से, सीधे मोबाइल पर</H2>
 
       <ol>
-        <li>parihara.karnataka.gov.in खोलिए और आधार नंबर वाला स्टेटस विकल्प चुनिए।</li>
+        <li><a href="https://parihara.karnataka.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">parihara.karnataka.gov.in</a> खोलिए और आधार नंबर वाला स्टेटस विकल्प चुनिए।</li>
         <li>आपदा का प्रकार (Drought / Flood जैसा) और साल-सीजन चुनिए।</li>
         <li>12 अंकों का आधार नंबर डालिए, captcha भरिए, रिपोर्ट निकालिए।</li>
         <li>
@@ -319,8 +339,9 @@ export default function PariharaPaymentStatusHindi({ article }: { article: Hindi
       </div>
 
       <div className="my-4 p-4 rounded-xl bg-amber-50 dark:bg-amber-900/20 border border-amber-300 dark:border-amber-800 text-sm leading-relaxed text-[var(--color-text)]">
-        <strong>जरूरी बात:</strong> दरें और top-up हर आपदा-राउंड की घोषणा से बदलते हैं
-       . ऊपर की दरें नवंबर 2025 की घोषणा और SDRF नियमों की हैं। अपनी मंजूर रकम हमेशा
+        <strong>जरूरी बात:</strong> दरें और top-up हर आपदा-राउंड की घोषणा से बदलते हैं।
+        ऊपर वाली तालिका SDRF आधार-दरों की है; 2026 के सूखा-राउंड में कम से कम ₹5,000 वाला
+        क्रम अलग से चला, जिसका ज़िक्र पेज की शुरुआत में है। अपनी मंजूर रकम हमेशा
         पोर्टल की एंट्री में देखें। स्टेटस देखना, objection देना, re-process कराना —
         इस पूरी चेन में कहीं कोई शुल्क नहीं है।
       </div>
