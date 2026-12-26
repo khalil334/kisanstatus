@@ -28,7 +28,7 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/status-check-mobile-se',
     titleHi: 'मोबाइल नंबर से पीएम किसान स्टेटस कैसे चेक करें? आसान तरीका',
-    seoTitleHi: 'पीएम किसान स्टेटस चेक: मोबाइल नंबर से 2 मिनट में',
+    seoTitleHi: 'पीएम किसान स्टेटस चेक: मोबाइल से 2 मिनट',
     desc: '24वीं किस्त 30 अक्टूबर को आ चुकी, 25वीं की तारीख घोषित नहीं। मोबाइल नंबर से registration number निकालकर स्टेटस और eKYC/land seeding field ऐसे देखें।',
     keywords: [
       'पीएम किसान स्टेटस चेक मोबाइल नंबर से',
