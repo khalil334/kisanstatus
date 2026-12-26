@@ -7,7 +7,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T21:34:06+05:30';
-const MODIFIED = '2026-12-13T12:40:00+05:30';
+const MODIFIED = '2026-12-26T12:48:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -122,6 +122,30 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
           />
           <p className="text-center text-xs text-[var(--color-text-muted)] py-2 bg-[var(--color-bg-alt)] border-t border-[var(--color-border)]">
             Chhoti si premium, badi suraksha
+          </p>
+        </div>
+
+        <div className="my-6 p-5 bg-green-50 dark:bg-green-900/20 border border-green-300 dark:border-green-700 rounded-xl">
+          <p className="text-sm leading-relaxed mb-2">
+            <strong>26 December 2026 ki sthiti: Rabi bima ke sirf paanch din baqi hain — lekin har rajya ke liye nahi.</strong>{' '}
+            Uttar Pradesh, Madhya Pradesh, Rajasthan aur Haryana mein notified Rabi faslon ki enrollment{' '}
+            <strong>31 December 2026</strong> tak khuli reported hai; Andhra Pradesh mein yehi tareekh sirf Rabi
+            dhaan aur aam ke liye hai. Maharashtra, Odisha aur Himachal Pradesh ki mukhya Rabi list 15 December ko
+            band ho chuki hai, is liye wahan ab naya enrollment nahi hoga. Bihar is hisaab se alag hai — wahan
+            window 15 January 2027 tak hai.
+          </p>
+          <p className="text-sm leading-relaxed mb-2">
+            Ek baat loan wale kisan ke liye khaas hai. Bima se bahar nikalna (opt-out) ho to ghoshna cut-off se
+            kam se kam saat din pehle deni hoti hai; 31 December wale rajyon ke liye woh waqt 24 December ko
+            nikal chuka hai. Matlab ab faisla &quot;bima chahiye ya nahi&quot; ka kam, aur &quot;meri fasal aur
+            zila notified hai ya nahi&quot; ka zyada hai.
+          </p>
+          <p className="text-sm leading-relaxed">
+            Apni fasal ki asal tareekh{' '}
+            <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmfby.gov.in</a>{' '}
+            par ya helpline <strong>14447</strong> par confirm karke hi premium bharein, aur rakam ka andaza pehle{' '}
+            <Link href="/calculator/pmfby-premium" className="underline font-bold">Fasal Bima Premium Calculator</Link>{' '}
+            par laga lein. Aakhri din portal par bheed hoti hai — 31 ka intezar mat kijiye.
           </p>
         </div>
 

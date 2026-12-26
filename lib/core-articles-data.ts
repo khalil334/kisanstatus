@@ -81,7 +81,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'PmKisanEkycOnline2026',
     title: 'PM Kisan eKYC 2 Minute Me: OTP Ya Biometric',
     seoTitle: 'PM Kisan eKYC 2026: OTP, Biometric, Face Auth',
-    desc: 'eKYC mandatory hai: bina iske PM Kisan kist nahi milegi. OTP ya CSC biometric se free mein 2 minute mein eKYC karne ka step-by-step tarika.',
+    desc: 'Karnataka mein saalana eKYC ki aakhri tareekh 31 December reported hai. OTP, face authentication ya CSC biometric se eKYC karne ka step-by-step tarika.',
     ogTitle: 'PM Kisan eKYC Online 2026 Guide',
     keywords: [
       'pm kisan ekyc online 2026',
@@ -93,7 +93,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanEkycOnline2026',
     category: 'status-check',
     publishedTime: '2026-06-20T08:43:48+05:30',
-    modifiedTime: '2026-12-12T11:07:01+05:30',
+    modifiedTime: '2026-12-26T13:02:00+05:30',
     readingTime: 8,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanEkycOnline2026'),
@@ -103,8 +103,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmfbyCropInsurance2026',
-    title: 'PMFBY Status Aur Last Date: 2% Premium Ka Hisaab',
-    desc: 'Rabi 2026-27 mein Maharashtra, Odisha, West Bengal aur Himachal ki 15 December wali date, Bihar ki 15 January tak ki window, premium hisaab aur claim ka rasta.',
+    title: 'PMFBY Last Date 31 Dec: Rabi Bima Ke 5 Din Baqi',
+    desc: '26 December tak UP, MP, Rajasthan, Haryana mein Rabi bima ki last date 31 Dec, Bihar 15 January tak. Band ho chuki faslein, premium hisaab, claim ka rasta.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -120,7 +120,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2026-12-13T12:40:00+05:30',
+    modifiedTime: '2026-12-26T12:48:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),

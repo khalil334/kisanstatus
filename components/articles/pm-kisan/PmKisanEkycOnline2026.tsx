@@ -5,7 +5,7 @@ import { EXTERNAL_LINK_PROPS, AUTHOR_NAME } from '@/lib/site-config';
 import type { ArticleMeta } from '@/lib/articles-data';
 
 const PUBLISHED = '2026-06-20T08:43:48+05:30';
-const MODIFIED = '2026-12-12T11:07:01+05:30';
+const MODIFIED = '2026-12-26T13:02:00+05:30';
 
 const RELATED_CARDS = [
   {
@@ -83,6 +83,19 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
           </p>
         </div>
 
+        <p className="text-sm leading-relaxed my-5 border-l-4 border-amber-500 pl-4">
+          <strong>Karnataka ke kisan ke liye December ke aakhir mein ek tareekh hai, baqi desh ke liye nahi.</strong>{' '}
+          Rajya ke Krishi Vibhag ki hidayat par reports (Udayavani, 20 aur 24 December 2026) kehti hain ki
+          Karnataka ke PM-KISAN labharthi 2026-27 ki saalana e-KYC <strong>31 December 2026</strong> tak poori
+          kar lein — nazdeeki CSC ya taluk ke Assistant Director of Agriculture daftar mein biometric se, ya
+          ghar baithe PMKISAN mobile app par face authentication se. Dakshina Kannada jile ki report mein
+          Raitha Samparka Kendra, Karnataka One aur Grama One ka rasta bhi diya gaya hai. Ye koi all-India
+          deadline nahi hai; doosre rajyon mein aisi tareekh ghoshit nahi hui, lekin eKYC pending ho to kist
+          rukne ka khatra har jagah ek jaisa hai. Kaam sirf{' '}
+          <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a>{' '}
+          ya official app par karein, kisi aur site par Aadhaar ya OTP kabhi nahi.
+        </p>
+
         <div className="my-6 rounded-2xl overflow-hidden border border-[var(--color-border)] shadow-md">
           <Image
             src={article.ogImage || '/images/articles/pm-kisan-ekyc-online-2026/otp-vs-biometric.webp'}
@@ -118,7 +131,12 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
             eKYC (Electronic Know Your Customer) ka matlab hai aapki Aadhaar details ko PM Kisan database se live match karna. Jab aap OTP dalte hain ya fingerprint scan karte hain, toh UIDAI (Aadhaar wale) sarkar ko wahin "Haan" ya "Na" mein jawab dete hain.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
-            <strong>Ek baar ka kaam:</strong> Ek baar eKYC successful ho gayi, toh aapko baar-baar nahi karni padti. Haan, agar aapne haal hi mein apna mobile number badla hai, naam mein sudhaar karaya hai, ya naya bank account khulwaya hai, toh system dobara verification maang sakta hai.
+            <strong>Har saal wala sawal:</strong> Karnataka ki December 2026 hidayat mein e-KYC ko saalana
+            (har vittiya varsh ki) kaha gaya hai, is liye &quot;ek baar kar di, hamesha ke liye ho gayi&quot;
+            samajhna theek nahi. Apne rajya mein niyam jo bhi ho, pakka jawab status page par hai — Know Your
+            Status mein eKYC wala field is saal ke liye &quot;Yes&quot; dikh raha hai to kaam ho gaya, &quot;No&quot;
+            hai to tareekh ka intezar kiye baghair upar wale teen raston mein se ek chun lein. Mobile number
+            badla ho ya naam mein sudhaar hua ho to bhi dobara verification maanga ja sakta hai.
           </p>
         </section>
 
