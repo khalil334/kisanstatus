@@ -170,6 +170,8 @@ const nextConfig = {
       // GSC crawled-not-indexed 2026-12-19: ye Hindi slug live 404 tha, asal guide Master Guide hai.
       { source: '/articles/hi/pm-kisan-yojana', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/pm-kisan-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },
+      { source: '/articles/pm-kisan-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },
+      { source: '/articles/pm-kisan-beneficiary-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },
       { source: '/pm-kisan-status-check-online', destination: '/articles/hi/status-check-mobile-se', permanent: true },
       { source: '/pm-kisan-beneficiary-status-check', destination: '/articles/hi/status-check-mobile-se', permanent: true },
       { source: '/pm-kisan-ekyc', destination: '/articles/PmKisanEkycOnline2026', permanent: true },

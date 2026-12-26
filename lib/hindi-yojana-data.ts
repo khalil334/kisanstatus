@@ -28,8 +28,8 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
   {
     slug: 'hi/status-check-mobile-se',
     titleHi: 'मोबाइल नंबर से पीएम किसान स्टेटस कैसे चेक करें? आसान तरीका',
-    seoTitleHi: 'मोबाइल नंबर से पीएम किसान स्टेटस चेक करें',
-    desc: 'पीएम किसान स्टेटस मोबाइल नंबर से 2 मिनट में चेक करें: रजिस्ट्रेशन नंबर भूल गए या OTP नहीं आ रहा? हर problem का आसान step-by-step solution यहां जानिए।',
+    seoTitleHi: 'पीएम किसान स्टेटस चेक: मोबाइल नंबर से 2 मिनट में',
+    desc: '24वीं किस्त 30 अक्टूबर को आ चुकी, 25वीं की तारीख घोषित नहीं। मोबाइल नंबर से registration number निकालकर स्टेटस और eKYC/land seeding field ऐसे देखें।',
     keywords: [
       'पीएम किसान स्टेटस चेक मोबाइल नंबर से',
       'pm kisan status mobile number',
@@ -43,7 +43,7 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
     ],
     category: 'status-check',
     publishedTime: '2026-07-24T09:35:32+05:30',
-    modifiedTime: '2026-08-07T21:33:32+05:30',
+    modifiedTime: '2026-12-26T13:19:00+05:30',
     author: AUTHOR_NAME,
     component: 'PmKisanStatusCheckMobileNumberSe',
     ogImage: '/images/articles/hindi-yojna/status-check-mobile-se/phone-status-check.webp',

@@ -147,6 +147,16 @@ export default function PmKisanStatusCheckMobileNumberSe({ article }: { article:
         status देखें। कुल 5 मिनट का काम।
       </div>
 
+      <p>
+        दिसंबर 2026 में स्टेटस खोलने पर क्या दिखना चाहिए, यह भी जान लीजिए। 24वीं किस्त 30 अक्टूबर 2026 को
+        जारी हो चुकी है, इसलिए पात्र किसान के status में उसकी ₹2,000 वाली entry दिखनी चाहिए। 25वीं किस्त
+        दिसंबर 2026–मार्च 2027 की अवधि की है और 26 दिसंबर तक उसकी कोई official तारीख घोषित नहीं हुई थी —
+        कोई site या video पक्की तारीख बता रहा हो तो वह अंदाज़ा है, घोषणा नहीं। अगर 24वीं की entry ही नहीं
+        दिख रही, तो तारीख खोजने से पहले नीचे वाले तीन field देखिए: eKYC, land seeding और Aadhaar-bank
+        seeding। इनमें से एक भी NO है तो अगली किस्त की तारीख आने पर भी पैसा अटकेगा, और सुधार का काम
+        तारीख से पहले ही शुरू करना पड़ता है।
+      </p>
+
       <Figure
         priority
         src="/images/articles/hindi-yojna/status-check-mobile-se/phone-status-check.webp"
