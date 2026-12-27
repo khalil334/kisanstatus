@@ -132,6 +132,19 @@ export default function NpciAadhaarSeedingDbtPayment({ article }: { article: Hin
         अनुभव कहता है।
       </p>
 
+      <Alert tone="care">
+        <strong>दिसंबर 2026 की स्थिति:</strong> 24वीं किस्त 30 अक्टूबर 2026 को जारी हो चुकी है और 25वीं किस्त
+        की official तारीख 27 दिसंबर तक घोषित नहीं हुई थी। अगर 24वीं का पैसा नहीं आया और eKYC व land seeding
+        दोनों सही दिख रहे हैं, तो अगला शक यही NPCI seeding है। पहले{' '}
+        <a href="https://myaadhaar.uidai.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">myaadhaar.uidai.gov.in</a>{' '}
+        पर Bank Seeding Status खोलकर देखिए कि कौन सा बैंक mapped है और status Active है या नहीं — कई बार
+        पैसा पुराने या बंद खाते की तरफ mapped होता है और किसान नए खाते में देखता रहता है। सुधार बैंक शाखा
+        में Aadhaar Seeding Consent Form से होता है; इसके लिए कोई fees नहीं लगती और OTP किसी व्यक्ति को
+        कभी नहीं देना है। अपना PM-KISAN record{' '}
+        <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a>{' '}
+        पर ही जांचें।
+      </Alert>
+
       <T2>पहले यह फर्क समझ लीजिए. बाकी सब आसान है</T2>
       <p>
         बैंक में आधार link होना KYC की जरूरत है. इससे खाता चलता रहता है। लेकिन सरकारी पैसा (DBT) भेजने वाला
