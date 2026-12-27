@@ -14,7 +14,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { SITE_URL, SITE_NAME, AUTHOR_NAME, AUTHOR_URL } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T10:08:48+05:30';
-const MODIFIED = '2026-12-14T11:12:00+05:30';
+const MODIFIED = '2026-12-27T12:09:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanVillageWiseListPdfDownload', title: 'Village Wise List PDF' },
@@ -219,6 +219,24 @@ export default function PmKisanBeneficiaryList2026({ article }: { article: Artic
           <IB>
             Naam list mein hona ek baat hai, paisa aana doosri. eKYC, land seeding ya bank seeding mein se kuch bhi &quot;No&quot; dikhe to kist rukegi — pehle wahi theek karo.
           </IB>
+        </div>
+
+        <div className="my-6 p-5 bg-amber-50 dark:bg-amber-900/20 border border-amber-300 dark:border-amber-700 rounded-xl">
+          <p className="text-sm leading-relaxed mb-2">
+            <strong>December 2026 mein list kholne se pehle ye farak samajh lo, aadhi uljhan wahi khatam ho
+            jaayegi.</strong> Gaon wali beneficiary list sirf ye batati hai ki aapka naam scheme ke record mein
+            hai ya nahi — usmein kist aayi ya nahi, ye nahi dikhta. Paisa wala jawab Know Your Status mein hai:
+            24vi kist 30 October 2026 ko jaari ho chuki hai, to eligible kisan ke status mein uski ₹2,000 wali
+            entry dikhni chahiye. 25vi kist December 2026–March 2027 ki avadhi ki hai aur 27 December tak uski
+            official tareekh ghoshit nahi hui thi.
+          </p>
+          <p className="text-sm leading-relaxed">
+            Naam list mein hai lekin 24vi ki entry nahi dikh rahi? To list baar-baar kholne se kuch nahi hoga.
+            Status page par eKYC, land seeding aur Aadhaar-bank seeding — teeno field dekho. Ek bhi
+            &quot;No&quot; hai to pehle wahi sudhaaro, kyunki tareekh aane par bhi paisa wahi atkega. Kaam sirf{' '}
+            <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a>{' '}
+            par karo; koi site list dikhane ke badle Aadhaar, OTP ya fees maange to woh official nahi hai.
+          </p>
         </div>
 
         <section className="mb-8">
