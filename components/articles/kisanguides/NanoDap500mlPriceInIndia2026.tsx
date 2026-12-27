@@ -7,7 +7,7 @@ import SourcesSection from '@/components/ui/SourcesSection';
 import BrandedPhoto from '@/components/BrandedPhoto';
 
 const PUBLISHED = '2026-06-24T04:22:58+05:30';
-const MODIFIED = '2026-12-15T12:00:00+05:30';
+const MODIFIED = '2026-12-27T11:47:00+05:30';
 
 const RELATED = [
   { slug: 'soil-health-card-complete-guide-2026', title: 'Soil Health Card Guide' },
@@ -87,6 +87,17 @@ export default function NanoDap500mlPriceInIndia2026({ article }: { article: Art
             <strong>Nano DAP 500 ml price: ₹600.</strong> Ye IFFCO ki apni price list ka MRP hai (1 January 2025 se lagu list, humne 15 December 2026 ko dobara check ki). Dealer ko bottle GST samet takreeban ₹547.50 mein padti hai, isliye dukaan par ₹600 se ek rupaya zyada dena overcharging hai, aur kaafi sasta offer unauthorized seller ki nishani. <strong>Dosage:</strong> 500ml per acre, 100-150L paani mein, 2-3 sprays. Dosage apne crop ke hisaab se KVK se confirm karein.
           </p>
         </div>
+
+        <p className="text-sm leading-relaxed my-5">
+          <strong>Rabi ke is mausam mein bottle lete waqt teen cheezein mila lo, rate ka jhanjhat khatam.</strong>{' '}
+          Pehli, bottle par chhapa MRP — 500ml par ₹600 aur 250ml par ₹350 se zyada likha ho ya dukaan-daar is se
+          zyada maange, to woh IFFCO ki list wala rate nahi hai. Doosri, poore acre ke liye hisaab: do chhoti
+          250ml bottles ₹700 ki padengi, ek badi 500ml bottle ₹600 ki, yani chhoti bottle sirf chhote plot ya
+          pehli baar aazmane ke liye theek hai. Teesri, spray ka waqt fasal ki stage se jodo, calendar ki tareekh
+          se nahi — gehun-sarson mein patti par spray tab kaam karta hai jab fasal badhwar par ho, aur matra
+          apne KVK se confirm karna ab bhi sab se surakshit rasta hai. Bottle sahakari samiti ya authorized
+          dealer se lo, QR code scan karo, aur receipt par rate zaroor dekho.
+        </p>
 
         <section className="mb-8">
           <SH>Nano DAP Kya Hai. Simple Bhasha Mein</SH>

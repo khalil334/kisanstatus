@@ -68,6 +68,8 @@ const nextConfig = {
       { source: '/articles/pm-kisan-rejected-list-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/pm-kisan-payment-failed-status-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/nano-dap-500ml-price-in-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      { source: '/articles/nano-dap-price-in-india-2025', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      { source: '/articles/nano-dap-price-500ml-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
       // GSC 2026-12-15: ye slug 929 impressions/0 clicks par 404 tha, asal page upar wala hai.
       { source: '/articles/nano-dap-fertilizer-price-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
       { source: '/articles/pm-kisan-21vi-kist-status-check-hindi', destination: '/articles/hi/pm-kisan-25vi-kist', permanent: true },
