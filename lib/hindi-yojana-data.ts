@@ -99,7 +99,7 @@ export const HINDI_YOJANA_ARTICLES: readonly HindiArticle[] = [
   },
   {
     slug: 'hi/npci-aadhaar-seeding',
-    titleHi: 'Aadhaar Not Seeded? NPCI सीडिंग जांचें, किस्त पाएं',
+    titleHi: 'Aadhaar Not Seeded? NPCI सीडिंग जांचें',
     desc: '24वीं किस्त नहीं आई और eKYC सही है? myAadhaar पर Bank Seeding Status जांचें — कौन सा खाता mapped है, Inactive हो तो बैंक में consent form का रास्ता।',
     keywords: ['npci aadhaar seeding online', 'dbt enable kaise kare', 'आधार बैंक लिंक स्टेटस', 'de seeded meaning in hindi', 'aadhaar not seeded', 'bank seeding status active means'],
     category: 'status-check',
