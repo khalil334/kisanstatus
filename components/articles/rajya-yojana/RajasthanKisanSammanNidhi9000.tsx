@@ -15,12 +15,12 @@ export default function RajasthanKisanSammanNidhi9000() {
       a: 'Ye abhi sirf ghoshna hai, official notification nahi aaya. Jab tak Finance ya Agriculture Department ka gazette notification na aaye, paisa ₹9,000 wale hisaab se hi maano.',
     },
     {
-      q: '6vi kist kab tak aa jaani chahiye?',
-      a: 'Officially koi date announce nahi hui hai. Kisi bhi tareekh ka andaaza lagana bekaar hai. WhatsApp par ghoom rahi dates par bharosa na karein. Sahi jaankari ek hi jagah milegi: apna Aadhaar number Jan Soochna portal par daal kar khud status dekh lein.',
+      q: '6vi kist aa gayi hai ya abhi pending hai?',
+      a: '6vi kist 16 August 2026 ko jaari ho chuki hai — ₹1,000 prati kisan, karib 66.74 lakh kisanon ko DBT se. Agar aapke khate mein woh ₹1,000 nahi dikha, to tareekh ka intezaar nahi, record ki jaanch ka kaam hai: Raj Sahakar ya Jan Soochna par status dekhein aur e-KYC, bank seeding, Jan Aadhaar linking mila lein.',
     },
     {
       q: 'CM Kisan Samman Nidhi Rajasthan 7vi kist kab aayegi 2026?',
-      a: '7vi kist ka number 6vi ke baad lagega. Aur 6vi abhi pending hai. Koi official date announce nahi hui. WhatsApp ya YouTube wali tareekhon par bharosa na karein; sahi update sirf Jan Soochna portal aur Rajasthan sarkar ki official ghoshna se milega.',
+      a: '6vi kist 16 August 2026 ko aa chuki hai, ab baari 7vi ki hai — lekin 28 December 2026 tak uski official tareekh ghoshit nahi hui thi. WhatsApp ya YouTube wali tareekhon par bharosa na karein; sahi update sirf Jan Soochna portal aur Rajasthan sarkar ki official ghoshna se milega.',
     },
     {
       q: 'Registration alag se karna padega kya?',
@@ -46,7 +46,7 @@ export default function RajasthanKisanSammanNidhi9000() {
 
         <div className="mb-8 p-5 bg-blue-50 dark:bg-blue-900/20 rounded-xl border-l-4 border-blue-600 not-prose shadow-sm">
           <p className="text-sm md:text-base text-gray-700 dark:text-gray-300 mb-0">
-            <strong>Status (10/11/2026):</strong> 6vi kist abhi pending hai.  Next kist date officially announce nahi hua. Jan Soochna portal check karte rahein, kisi bhi WhatsApp forward wali tareekh par bharosa na karein.
+            <strong>28 December 2026 ki sthiti:</strong> 6vi kist 16 August 2026 ko ₹1,000 prati kisan jaari ho chuki hai. 7vi kist ki official tareekh abhi ghoshit nahi hui. State ka hissa ₹3,000 se ₹6,000 karne ka 7 December wala sankalp abhi sankalp hi hai — lagu raqam wahi ₹9,000 saalana hai. Status Raj Sahakar / Jan Soochna par dekhein, WhatsApp forward wali tareekh par bharosa na karein.
           </p>
         </div>
 
@@ -74,13 +74,15 @@ export default function RajasthanKisanSammanNidhi9000() {
           baatein saaf-saaf alag karke rakhi hain: kya pakka hai, aur kya sirf umeed.
         </p>
 
-        <h2>6vi Kist. Ruki Kyun Hai</h2>
+        <h2>6vi Kist Aa Chuki, Ab Nazar 7vi Par</h2>
 
         <p>
-          Pehli paanch kiste time par aa chuki hain. Koi issue nahi hua. 6vi kist
-          verification aur data-matching mein atki hai. Kab aayegi? Next kist ki date
-          officially announce nahi hui. Intezaar khalta hai, samajh sakta hoon, par afwaahon se date nahi
-          banti. Jan Soochna portal check karte rahein. Aur bas, yehi tha is kist ka scene.
+          Lamba intezaar August mein khatam hua tha. 16 August 2026 ko Alwar se 6vi kist
+          jaari hui — ₹1,000 prati kisan, karib 66.74 lakh kisan, kul lagbhag ₹667 crore
+          DBT se. Ye wohi kist hai jo April se talti aa rahi thi, isliye bahut se purane
+          page aaj bhi use &ldquo;pending&rdquo; likhe baithe hain. December ke aakhir tak
+          asal sawal badal chuka hai: 7vi kab? Uska jawab abhi kisi ke paas pakka nahi,
+          kyunki sarkar ne tareekh ghoshit hi nahi ki.
         </p>
 
         <p>
@@ -118,7 +120,11 @@ export default function RajasthanKisanSammanNidhi9000() {
         <h2>7vi Kist Kab Aayegi. CM Kisan Samman Nidhi Rajasthan</h2>
 
         <p>
-          Bahut log seedha “7vi kist kab aayegi” search kar rahe hain. To saaf baat: <strong>7vi se pehle 6vi kist aayegi</strong>, aur woh abhi tak aayi nahi hai. Jab tak 6vi release nahi hoti, 7vi ki kisi bhi “confirm date” wali khabar ka koi matlab nahi. Internet ya WhatsApp par ghoom rahi tareekhein sirf andaaza hain. Official date sirf Rajasthan sarkar ki ghoshna ya Jan Soochna portal se hi milegi. Jaise hi koi official update aayega, ye page usi din update hoga.
+          Bahut log seedha “7vi kist kab aayegi” search kar rahe hain. To saaf baat: 6vi
+          August mein aa chuki, aur <strong>7vi ki koi official tareekh 28 December 2026
+          tak ghoshit nahi hui thi</strong>. Internet ya WhatsApp par ghoom rahi
+          &ldquo;confirm date&rdquo; sirf andaaza hai. Pakki jaankari Rajasthan sarkar ki
+          ghoshna ya Jan Soochna portal se hi milegi, aur elaan aate hi ye page update hoga.
         </p>
 
         <p>
