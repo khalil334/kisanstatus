@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-23T02:40:59+05:30';
-const MODIFIED = '2026-12-15T12:00:00+05:30';
+const MODIFIED = '2026-12-28T13:51:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisan24viKist2026', title: '24vi Kist Status' },
@@ -221,7 +221,7 @@ export default function PmKisanFtoGeneratedKaMatlabKyaHai({ article }: { article
             <Link href="/articles/PmKisan24viKist2026" className="underline font-semibold text-[var(--color-primary)] hover:opacity-80">24vi Kist. Latest Update</Link>.
           </p>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            <strong>15 December 2026 ki sthiti:</strong> 25vi kist (December 2026–March 2027 wali) ki official date abhi announce nahi hui, isliye uske liye FTO abhi banna shuru nahi hoga. Agar aaj status mein purani kist ka FTO generated dikh raha hai aur paisa nahi aaya, to wohi upar wali jaanch — Aadhaar seeding, account band to nahi, naam match — pehle karwao. Date ka elaan aate hi ye page update hoga.
+            <strong>28 December 2026 ki sthiti:</strong> 25vi kist (December 2026–March 2027 wali) ki official date abhi announce nahi hui, isliye uske liye FTO abhi banna shuru nahi hoga. Koi page ya video December ki pakki tareekh bata raha hai to woh andaza hai, elaan nahi. Agar aaj status mein purani kist ka FTO generated dikh raha hai aur paisa nahi aaya, to wohi upar wali jaanch — Aadhaar seeding, account band to nahi, naam match — pehle karwao. Date ka elaan aate hi ye page update hoga.
           </p>
           <DB>
             eKYC abhi tak pending hai? Aaj hi karwa lo, bina iske kist rok di jati hai. OTP wali to ghar baithe ho jati hai. Poora process:{' '}

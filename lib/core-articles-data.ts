@@ -187,7 +187,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'pm-kisan-fto-generated-ka-matlab-kya-hai',
     title: 'FTO Ka Full Form & FTO Generated Meaning',
-    desc: 'FTO generated matlab Fund Transfer Order ban gaya, paisa bank ke paas hai. 25vi kist ki date abhi announce nahi — der ho to kya check karein, andar.',
+    desc: 'FTO generated matlab Fund Transfer Order ban gaya, paisa bank ke paas hai. 25vi kist ki date 28 Dec tak announce nahi — der ho to kya check karein, andar.',
     ogTitle: 'FTO Ka Full Form: FTO Generated/Processed Meaning',
     seoTitle: 'FTO Generated Matlab: Paisa Kab Aayega',
     keywords: [
@@ -206,7 +206,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'pm-kisan-fto-generated-ka-matlab-kya-hai',
     category: 'status-check',
     publishedTime: '2026-06-23T02:40:59+05:30',
-    modifiedTime: '2026-12-27T11:47:00+05:30',
+    modifiedTime: '2026-12-28T13:51:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('pm-kisan-fto-generated-ka-matlab-kya-hai'),
@@ -233,7 +233,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'NanoDap500mlPriceInIndia2026',
     category: 'farming',
     publishedTime: '2026-06-24T04:22:58+05:30',
-    modifiedTime: '2026-12-15T12:00:00+05:30',
+    modifiedTime: '2026-12-27T11:47:00+05:30',
     readingTime: 7,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('NanoDap500mlPriceInIndia2026'),
