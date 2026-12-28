@@ -69,6 +69,8 @@ const nextConfig = {
       { source: '/articles/pm-kisan-payment-failed-status-2026', destination: '/articles/PmKisanMasterGuide2026', permanent: true },
       { source: '/articles/nano-dap-500ml-price-in-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
       { source: '/articles/nano-dap-price-in-india-2025', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
+      { source: '/articles/odisha-cm-kisan-yojana', destination: '/rajya-yojana/odisha-cm-kisan-status-check-2026', permanent: true },
+      { source: '/articles/cm-kisan-status-rajasthan', destination: '/rajya-yojana/rajasthan-kisan-samman-nidhi-9000', permanent: true },
       { source: '/articles/nano-dap-price-500ml-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },
       // GSC 2026-12-15: ye slug 929 impressions/0 clicks par 404 tha, asal page upar wala hai.
       { source: '/articles/nano-dap-fertilizer-price-india-2026', destination: '/articles/NanoDap500mlPriceInIndia2026', permanent: true },

@@ -75,6 +75,20 @@ export default function OdishaCmKisanStatusCheck({
         </p>
 
         <p>
+          December 2026 ke aakhir mein sthiti ye hai: paanchvi kist 4 September 2026 ko
+          Nuakhai se pehle jaari ho chuki thi, aur chhathi kist ki tareekh 28 December tak
+          sarkar ne ghoshit nahi ki thi. Pichle saalon mein ek kist Akshaya Tritiya ke
+          aas-paas aayi hai, lekin woh sirf purana pattern hai, pakki tareekh nahi — usi
+          andaze par kharch ka plan mat banao. Is beech kaam ka sawal ek hi hai: status
+          mein aapka record kis stage par atka hai? Gaon ke VAW se block, zila aur
+          Collector tak ki verification line, eligibility wali line aur e-KYC — teeno{' '}
+          <a href="https://cmkisan.odisha.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">cmkisan.odisha.gov.in</a>{' '}
+          par Check Status mein dikhte hain. Wahan e-KYC pending ya ineligible ki wajah
+          likhi mile to pehle wahi sudhaaro; tareekh aane par paisa wahi atkega. Status
+          dekhna muft hai, koi fees ya OTP maange to woh official rasta nahi hai.
+        </p>
+
+        <p>
           Hua kuch aisa, isi farak ne bahut confusion paida kar diya. Kuch log purane portal par status
           dhoondte reh jaate hain, kuch samajhte hain ki purani scheme band hone se unka
           paisa hi band ho gaya. Darne ki zaroorat nahi. Haan, paisa season ka sawaal
