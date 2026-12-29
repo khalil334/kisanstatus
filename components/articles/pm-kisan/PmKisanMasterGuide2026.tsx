@@ -6,11 +6,11 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-05T02:01:06+05:30';
-const MODIFIED = '2026-12-14T11:12:00+05:30';
+const MODIFIED = '2026-12-29T13:17:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisan24viKist2026', title: '24vi Kist Status' },
-  { slug: 'PmKisan25viKist2027', title: '25vi Kist 2027. Kab Aayegi' },
+  { slug: 'up-pm-kisan-ruki-kist-campaign-december-2026', title: 'UP Ruki Kist Campaign: 30 Dec Aakhri Din' },
   { slug: 'PmKisanEkycOnline2026', title: 'eKYC Guide' },
   { slug: 'PmKisanPaymentFailedFix2026', title: 'Payment Failed, 7 Fixes' },
   { slug: 'PmKisanBeneficiaryList2026', title: 'Beneficiary List' },
@@ -97,8 +97,18 @@ export default function PmKisanMasterGuide2026({ article }: { article: ArticleMe
         </div>
 
         <p className="text-sm text-[var(--color-text-muted)] leading-relaxed mb-8">
-          Aaj ki sthiti, 14 December 2026 ko check ki hui: 24vi kist 30 October 2026 ko ja chuki hai, 25vi kist ki official tareekh abhi announce nahi hui. Scheme 2030-31 tak chalegi, ye faisla ho chuka hai — to intezar date ka hai, scheme band hone ka nahi. Tareekh aate hi <Link href="/articles/hi/pm-kisan-25vi-kist" className="text-[var(--color-primary)] underline font-medium">25vi kist wale page</Link> par sabse pehle update milega, aur pushti hamesha <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline font-medium">pmkisan.gov.in</a> se hi karna.
+          Aaj ki sthiti, 29 December 2026 ko check ki hui: 24vi kist 30 October 2026 ko ja chuki hai, aur 25vi kist ki official tareekh abhi tak announce nahi hui — December ki koi pakki tareekh batane wala page ya video andaza laga raha hai, elaan nahi suna raha. Scheme 2030-31 tak chalegi, ye faisla ho chuka hai, to intezar sirf date ka hai, scheme band hone ka nahi. Tareekh aate hi <Link href="/articles/hi/pm-kisan-25vi-kist" className="text-[var(--color-primary)] underline font-medium">25vi kist wale page</Link> par sabse pehle update milega, aur pushti hamesha <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline font-medium">pmkisan.gov.in</a> se hi karna.
         </p>
+
+        <section className="mb-8">
+          <SH>₹6,000 Se ₹12,000 Hoga Kya? Budget 2027 Wali Baat</SH>
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
+            Budget qareeb aate hi ye sawal har saal uthata hai, aur is saal bhi uth raha hai. Seedha jawab: <strong>29 December 2026 tak rakam badhane ka koi official elaan nahi hua hai.</strong> July 2026 mein Cabinet ne scheme 2030-31 tak badhayi, lekin raqam wahi rakhi — saal ke ₹6,000, teen kiston mein ₹2,000. ₹12,000 wali baat ek sansadiya samiti ki sifarish aur kisan sangathanon ki maang se aati hai; sifarish aur sarkari faisla do alag cheezein hain.
+          </p>
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
+            Agla mauka 1 February 2027 ka Budget hai. Us din tak koi video ya forward &ldquo;₹12,000 pakka&rdquo; kahe to use khabar mat samjho. Asli badlav hoga to Budget bhashan aur phir <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline font-medium">pmkisan.gov.in</a> par dikhega — aur tab 25vi kist bhi nayi raqam se aayegi ya purani se, ye bhi wahi se saaf hoga. Tab tak hisaab ₹2,000 par hi rakho.
+          </p>
+        </section>
 
         <section className="mb-8">
           <SH>PM Kisan Kya Hai? (PM Kisan Samman Nidhi Scheme)</SH>

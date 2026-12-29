@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME, OFFICIAL_PORTALS } from '@/lib/site-config';
 
 const PUBLISHED = '2026-12-14T13:45:00+05:30';
-const MODIFIED = '2026-12-20T12:00:00+05:30';
+const MODIFIED = '2026-12-29T14:03:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -94,11 +94,12 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
 
       <div className="container-site max-w-3xl py-8">
         <p className="text-[var(--color-text)] text-base leading-relaxed mb-4">
-          UP ke jin paatr kisano ki PM-Kisan kist takneeki kami ki wajah se atki padi hai, unke liye ek
-          kaam ki khabar hai. <strong>23 se 30 December 2026</strong> tak block aur nyaya panchayat star
-          par special camp lag kar lambit mamlo ka nistaran hoga, aur inhi campon mein Farmer ID bhi
-          banayi jayegi. Shuruaat Kisan Diwas se hogi — wahi din jo Chaudhary Charan Singh ji ki
-          jayanti par manaya jata hai.
+          UP ke jin paatr kisano ki PM-Kisan kist takneeki kami ki wajah se atki padi hai, unke liye
+          waqt lagbhag khatam ho raha hai. <strong>Kal, 30 December 2026, is special campaign ka
+          aakhri din hai.</strong> 23 December se block aur nyaya panchayat star par camp lag kar lambit
+          mamlo ka nistaran ho raha hai, aur inhi campon mein Farmer ID bhi ban rahi hai. Aaj tak nahi
+          gaye to kal subah hi apne block ya nyaya panchayat camp ki jagah confirm karke nikal jayen —
+          ye mauka nikal gaya to wahi purana daftar-daftar wala chakkar bachega.
         </p>
         <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
           Campaign ki pehli khabar Krishi Mantri Surya Pratap Shahi ki review meeting se aayi thi, jismein
@@ -155,9 +156,9 @@ export default function UpPmKisanRukiKistCampaign2026({ article }: { article: Ar
         </section>
 
         <section className="mb-8">
-          <SH>23 December Se Pehle Ye Teen Check Kar Lo</SH>
+          <SH>Camp Jaane Se Pehle Ye Teen Check Kar Lo</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
-            Camp ka din aane se pehle ghar baithe ye kaam ho sakta hai. Official
+            Camp nikalne se pehle ghar baithe ye kaam ho sakta hai, aur kal aakhri din hai isliye aaj hi kar lein. Official
             portal <Src href="https://pmkisan.gov.in">pmkisan.gov.in</Src> par Know Your Status kholo,
             registration number dalo aur mobile par aaye OTP se status dekho. Wahan teen cheezein saaf
             dikhti hain:

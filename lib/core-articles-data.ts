@@ -103,8 +103,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmfbyCropInsurance2026',
-    title: 'PMFBY Last Date 31 Dec: Rabi Bima Ke 5 Din Baqi',
-    desc: '26 December tak UP, MP, Rajasthan, Haryana mein Rabi bima ki last date 31 Dec, Bihar 15 January tak. Band ho chuki faslein, premium hisaab, claim ka rasta.',
+    title: 'PMFBY Last Date 31 Dec: Sirf 2 Din Baqi Hain',
+    desc: '29 December ki sthiti: UP, MP, Rajasthan, Haryana mein Rabi bima ki last date 31 Dec, sirf 2 din baqi. Bihar 15 January tak. Band faslein, premium, claim ka rasta.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -120,7 +120,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2026-12-26T12:48:00+05:30',
+    modifiedTime: '2026-12-29T13:41:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),
@@ -321,7 +321,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'PmKisanMasterGuide2026',
     title: 'PM Kisan Yojana: 25vi Kist, Status, eKYC Aur Registration',
     seoTitle: 'PM Kisan Yojana 2026: 25vi Kist, Status, eKYC',
-    desc: '24vi kist 30 October 2026 ko ja chuki, 25vi ki official date abhi nahi aayi. Registration, eKYC, Know Your Status aur ruki kist ka fix — official portal ke steps ke saath.',
+    desc: '25vi kist ki official date 29 Dec tak nahi aayi, aur ₹12,000 wali baat bhi elaan nahi hai. Registration, eKYC, Know Your Status aur ruki kist ka fix andar.',
     ogTitle: 'PM Kisan Complete Guide: Sab Fix',
     keywords: [
       'pm kisan complete guide 2026',
@@ -331,7 +331,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanMasterGuide2026',
     category: 'status-check',
     publishedTime: '2026-07-05T02:01:06+05:30',
-    modifiedTime: '2026-12-14T11:12:00+05:30',
+    modifiedTime: '2026-12-29T13:17:00+05:30',
     readingTime: 15,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanMasterGuide2026'),
@@ -1039,8 +1039,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'up-pm-kisan-ruki-kist-campaign-december-2026',
-    title: 'UP Mein Ruki PM-Kisan Kist: 23-30 Dec Campaign',
-    desc: 'UP ke paatr kisano ki atki PM-Kisan kist ke liye 23 se 30 December 2026 tak block aur nyaya panchayat star par special camp. Farmer ID bhi banegi — camp se pehle kaun se check aur kagaz taiyar rakhein.',
+    title: 'UP Ruki Kist Campaign: Kal 30 Dec Aakhri Din',
+    desc: 'UP ruki kist campaign ka kal 30 December aakhri din hai. Block/nyaya panchayat camp, Farmer ID bhi banegi — jaane se pehle teen check aur kagaz taiyar rakhein.',
     seoTitle: 'UP PM-Kisan Ruki Kist Campaign 23-30 Dec 2026',
     ogTitle: 'UP Ruki Kist Campaign: 23-30 December 2026',
     keywords: [
@@ -1053,7 +1053,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'UpPmKisanRukiKistCampaign2026',
     category: 'status-check',
     publishedTime: '2026-12-14T13:45:00+05:30',
-    modifiedTime: '2026-12-20T12:00:00+05:30',
+    modifiedTime: '2026-12-29T14:03:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('UpPmKisanRukiKistCampaign2026'),
