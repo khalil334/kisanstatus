@@ -103,8 +103,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmfbyCropInsurance2026',
-    title: 'PMFBY Last Date 31 Dec: Sirf 2 Din Baqi Hain',
-    desc: '29 December ki sthiti: UP, MP, Rajasthan, Haryana mein Rabi bima ki last date 31 Dec, sirf 2 din baqi. Bihar 15 January tak. Band faslein, premium, claim ka rasta.',
+    title: 'PMFBY Last Date Kal 31 Dec: Aaj Hi Niptao',
+    desc: '30 December ki sthiti: UP, MP, Rajasthan, Haryana mein Rabi bima ki last date kal 31 Dec hai. Bihar 15 January tak. Band faslein, premium aur claim ka rasta andar.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -120,7 +120,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2026-12-29T13:41:00+05:30',
+    modifiedTime: '2026-12-30T12:49:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),
@@ -509,7 +509,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   {
     slug: 'PmKisanLandSeedingForm',
     title: "Land Seeding 'No' Hai To Kist Rukegi: Form Kahan Se Milega",
-    desc: 'Land seeding form kahan se milta hai, kaise bharein aur kaunse documents chahiye. State wise Bhulekh portal links aur khasra-khatauni ke saath poori guide.',
+    desc: 'Land Seeding No phone se khud theek nahi hota — rajya adhikari hi Yes karega. Form kahan milega, kagaz kaun se, aur 25vi kist se pehle ka sahi rasta, Dec 2026 sthiti ke saath.',
     ogTitle: 'PM Kisan Land Seeding Form 2026: Kahan Se Milega, Kaise Bharein',
     seoTitle: 'PM Kisan Land Seeding Form: PDF Aur Tarika',
     keywords: [
@@ -526,7 +526,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmKisanLandSeedingForm',
     category: 'status-check',
     publishedTime: '2026-07-09T05:39:09+05:30',
-    modifiedTime: '2026-11-16T07:30:00+05:30',
+    modifiedTime: '2026-12-30T13:00:00+05:30',
     readingTime: 14,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmKisanLandSeedingForm'),
@@ -1039,8 +1039,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'up-pm-kisan-ruki-kist-campaign-december-2026',
-    title: 'UP Ruki Kist Campaign: Kal 30 Dec Aakhri Din',
-    desc: 'UP ruki kist campaign ka kal 30 December aakhri din hai. Block/nyaya panchayat camp, Farmer ID bhi banegi — jaane se pehle teen check aur kagaz taiyar rakhein.',
+    title: 'UP Ruki Kist Campaign: Aaj 30 Dec Aakhri Din',
+    desc: 'UP ruki kist campaign ka aaj 30 December camp ka aakhri din hai, 31 wali reports par bharosa mat karo. Block/nyaya panchayat camp, Farmer ID, teen check aur kagaz.',
     seoTitle: 'UP PM-Kisan Ruki Kist Campaign 23-30 Dec 2026',
     ogTitle: 'UP Ruki Kist Campaign: 23-30 December 2026',
     keywords: [
@@ -1053,7 +1053,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'UpPmKisanRukiKistCampaign2026',
     category: 'status-check',
     publishedTime: '2026-12-14T13:45:00+05:30',
-    modifiedTime: '2026-12-29T14:03:00+05:30',
+    modifiedTime: '2026-12-30T12:38:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('UpPmKisanRukiKistCampaign2026'),

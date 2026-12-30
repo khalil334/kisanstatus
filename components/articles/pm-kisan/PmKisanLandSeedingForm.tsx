@@ -5,7 +5,7 @@ import { AUTHOR_NAME } from '@/lib/site-config';
 import SourcesSection from '@/components/ui/SourcesSection';
 
 const PUBLISHED = '2026-07-09T05:39:09+05:30';
-const MODIFIED = '2026-11-16T07:30:00+05:30';
+const MODIFIED = '2026-12-30T13:00:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanCorrectionForm2026', title: 'Correction Form Guide' },
@@ -181,8 +181,19 @@ export default function PmKisanLandSeedingFormPdf2026() {
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3 mt-4">
             Isliye main aapka waqt kisi jaali download mein barbaad nahi karunga. Iski jagah wo sab bataunga jo asal mein kaam aata hai. Yeh kagaz milta kahan se hai, bharte kaise hain, saath mein kya lagana hota hai, aur har rajya ke <strong>sarkari Bhulekh portal</strong> ke seedhe links, jahan se khatauni ki copy nikalti hai.
           </p>
-          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-3">
             Beneficiary list mein naam hone ke bawajood paisa nahi aa raha? Toh aage padhte jaayein, dus mein se nau baar dikkat yahin se shuru hoti hai.
+          </p>
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
+            <strong>30 December 2026 ki sthiti:</strong> 24vi kist 30 October ko ja chuki hai aur 25vi
+            kist ki official tareekh abhi announce nahi hui, isliye yehi sahi waqt hai Land Seeding
+            &lsquo;No&rsquo; ko &lsquo;Yes&rsquo; karwane ka — kist ke elaan ke baad daftar mein bheed
+            badh jaati hai. Ek baat pehle saaf kar dun: ye kaam phone se khud online nahi hota. eKYC
+            aap khud kar sakte hain, bank seeding bank karega, lekin zameen ka milan rajya ke revenue
+            / krishi adhikari hi portal par darj karte hain. UP mein ho to aaj 30 December <Link href="/articles/up-pm-kisan-ruki-kist-campaign-december-2026" className="underline">ruki-kist
+            camp ka aakhri din</Link> hai, wahan khatauni lekar ye mamla bhi utha sakte ho. Naam ki spelling
+            khatauni aur Aadhaar mein alag hai to pehle revenue record theek hoga, portal usi ki copy
+            hai — wo khud record ko badal nahi sakta.
           </p>
         </section>
 
