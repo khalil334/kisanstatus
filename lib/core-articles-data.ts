@@ -103,8 +103,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmfbyCropInsurance2026',
-    title: 'PMFBY Last Date Kal 31 Dec: Aaj Hi Niptao',
-    desc: '30 December ki sthiti: UP, MP, Rajasthan, Haryana mein Rabi bima ki last date kal 31 Dec hai. Bihar 15 January tak. Band faslein, premium aur claim ka rasta andar.',
+    title: 'PMFBY Last Date Aaj 31 Dec: Shaam Se Pehle',
+    desc: '31 December aaj aakhri din: UP, MP, Rajasthan, Haryana mein Rabi bima band hone wala hai. Rajasthan mein ₹10 stamp self-declaration rasta, Bihar 15 January tak.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -120,7 +120,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2026-12-30T12:49:00+05:30',
+    modifiedTime: '2026-12-31T13:11:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),
@@ -298,7 +298,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     slug: 'AgriStackKyaHai2026',
     title: 'AgriStack Kya Hai: Kisan ID Kyu Banwani Padegi',
     seoTitle: 'AgriStack Kya Hai? Kisan ID Banwane Ka Tarika',
-    desc: '30 November 2026 tak 11.64 crore Farmer ID ban chuki. AgriStack kya hai, Kisan ID CSC/camp ya ghar baithe kaise banayein, documents aur 25vi kist wali afwah ka sach.',
+    desc: '12 crore Farmer ID ka lakshya waqt se pehle poora (30 Dec). AgriStack kya hai, Kisan ID CSC ya ghar baithe kaise banayein, documents aur 25vi kist afwah ka sach.',
     ogTitle: 'AgriStack Kya Hai: Kisan ID Guide',
     keywords: [
       'AgriStack kya hai',
@@ -309,7 +309,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'AgriStackKyaHai2026',
     category: 'farming',
     publishedTime: '2026-06-24T07:05:14+05:30',
-    modifiedTime: '2026-12-20T10:06:39+03:00',
+    modifiedTime: '2026-12-31T13:37:00+05:30',
     readingTime: 11,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('AgriStackKyaHai2026'),
@@ -1039,8 +1039,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'up-pm-kisan-ruki-kist-campaign-december-2026',
-    title: 'UP Ruki Kist Campaign: Aaj 30 Dec Aakhri Din',
-    desc: 'UP ruki kist campaign ka aaj 30 December camp ka aakhri din hai, 31 wali reports par bharosa mat karo. Block/nyaya panchayat camp, Farmer ID, teen check aur kagaz.',
+    title: 'UP Ruki Kist Campaign Khatam: Ab Kya Karein?',
+    desc: 'UP ruki kist campaign 30 December ko khatam. Mamla ab bhi atka hai to teen check karke sahi daftar jao — eKYC CSC, seeding bank, zameen tehsil. Poora rasta.',
     seoTitle: 'UP PM-Kisan Ruki Kist Campaign 23-30 Dec 2026',
     ogTitle: 'UP Ruki Kist Campaign: 23-30 December 2026',
     keywords: [
@@ -1053,7 +1053,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'UpPmKisanRukiKistCampaign2026',
     category: 'status-check',
     publishedTime: '2026-12-14T13:45:00+05:30',
-    modifiedTime: '2026-12-30T12:38:00+05:30',
+    modifiedTime: '2026-12-31T13:23:00+05:30',
     readingTime: 6,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('UpPmKisanRukiKistCampaign2026'),

@@ -11,7 +11,7 @@ function fmtDate(dateString: string): string {
 }
 
 const PUBLISHED = '2026-06-24T07:05:14+05:30';
-const MODIFIED = '2026-12-20T10:06:39+03:00';
+const MODIFIED = '2026-12-31T13:37:00+05:30';
 
 const FAQS_DATA = [
   {
@@ -97,16 +97,19 @@ export default function AgriStackKyaHai2026({ article }: { article: ArticleMeta 
           </p>
 
           <div className="my-6 p-5 rounded-2xl border border-green-300 bg-green-50 dark:bg-green-900/20 dark:border-green-700">
-            <p className="font-black text-[var(--color-text)] text-sm mb-2">20 December 2026 tak ki taaza sthiti</p>
+            <p className="font-black text-[var(--color-text)] text-sm mb-2">31 December 2026 tak ki taaza sthiti</p>
             <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-2">
-              PIB ke 5 December 2026 backgrounder ke mutabiq 30 November 2026 tak desh mein <strong>11.64 crore Farmer ID</strong> ban chuki thi.
-              AgriStack ke teen hisse hain: Farmer Registry, gaon ke geo-referenced nakse, aur fasal ka record — teeno rajya sarkarein sambhalti hain,
-              isliye har rajya ka apna portal hai.
+              Krishi Mantri ne 30 December 2026 ko bataya ki desh mein <strong>12 crore Farmer ID</strong> ka lakshya
+              samay se paanch mahine pehle poora ho gaya, jismein mahilaon ka hissa karib 20-24% hai. Ye ID ab
+              9 rajyon mein MSP kharid aur kai rajyon mein khad bantware mein istemal ho rahi hai. AgriStack ke
+              teen hisse hain: Farmer Registry, gaon ke geo-referenced nakse, aur fasal ka record — teeno rajya
+              sarkarein sambhalti hain, isliye har rajya ka apna portal hai. Fasal salah ke liye Bharat VISTAAR
+              helpline <strong>155261</strong> bhi note kar lo.
             </p>
             <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
-              UP mein 23 se 30 December 2026 ke <Link href="/articles/up-pm-kisan-ruki-kist-campaign-december-2026" className="text-blue-600 dark:text-blue-400 underline font-semibold">special campaign campon mein Farmer ID bhi banegi</Link>,
-              aisi khabar aayi hai — apne block/nyaya panchayat camp ki jagah aur samay sthaniya daftar se confirm karke jayein.
-              Aur ek baat phir saaf: Farmer ID na ho to 25vi kist ruk jayegi, iska koi official announcement abhi nahi mila.
+              UP mein 23 se 30 December 2026 ka <Link href="/articles/up-pm-kisan-ruki-kist-campaign-december-2026" className="text-blue-600 dark:text-blue-400 underline font-semibold">special campaign khatam ho chuka hai</Link>;
+              ID abhi nahi bani to apne rajya ke Farmer Registry portal ya CSC se banwa lo, camp ka intezar mat karo.
+              Aur ek baat phir saaf: Farmer ID na ho to 25vi kist ruk jayegi, iska koi official announcement abhi nahi mila — 12 crore wala number bhi is dawe ko saabit nahi karta.
             </p>
           </div>
 
