@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-27T01:43:26+05:30';
-const MODIFIED = '2026-08-13T12:33:27+05:30';
+const MODIFIED = '2027-01-01T14:03:00+05:30';
 
 const RELATED = [
   { slug: 'NanoDap500mlPriceInIndia2026', title: 'Nano DAP Price & Rate' },
@@ -110,6 +110,17 @@ export default function SoilHealthCardCompleteGuide2026({ article }: { article: 
           </p>
           <p className="text-sm text-amber-950 leading-relaxed">
             Ye guide mein har state ka seedha tareeka likha hai. Link, offline process, sab kuch.
+          </p>
+          <p className="text-sm text-amber-950 leading-relaxed mt-2">
+            January 2027 mein iska fayda seedha dikhta hai: Rabi fasal khadi hai aur upar ki khaad
+            (top-dressing) ka faisla andaze se hota hai. Purana card almari mein pada hai to usi ki
+            sifarish dekho — nitrogen zyada wali zameen mein urea ki doosri khurak kam lagti hai, aur
+            zinc ya boron ki kami report mein saaf likhi hoti hai. Card kabhi bana hi nahi, to fasal
+            katne ke baad wala khaali waqt sample dene ke liye sabse sahi hai; report aane tak agle
+            season ki khaad ka hisaab tayyar rahega. Official portal{' '}
+            <a href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener noreferrer" className="underline font-bold">soilhealth.dac.gov.in</a>{' '}
+            hai, aur sample ka rasta apne block krishi daftar se shuru hota hai — card ke naam par koi
+            fees ya OTP mange to woh sarkari rasta nahi hai.
           </p>
         </div>
 

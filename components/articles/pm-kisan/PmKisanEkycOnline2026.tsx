@@ -5,7 +5,7 @@ import { EXTERNAL_LINK_PROPS, AUTHOR_NAME } from '@/lib/site-config';
 import type { ArticleMeta } from '@/lib/articles-data';
 
 const PUBLISHED = '2026-06-20T08:43:48+05:30';
-const MODIFIED = '2026-12-26T13:02:00+05:30';
+const MODIFIED = '2027-01-01T13:19:00+05:30';
 
 const RELATED_CARDS = [
   {
@@ -84,14 +84,16 @@ export default function PmKisanEkycOnline2026({ article }: { article: ArticleMet
         </div>
 
         <p className="text-sm leading-relaxed my-5 border-l-4 border-amber-500 pl-4">
-          <strong>Karnataka ke kisan ke liye December ke aakhir mein ek tareekh hai, baqi desh ke liye nahi.</strong>{' '}
-          Rajya ke Krishi Vibhag ki hidayat par reports (Udayavani, 20 aur 24 December 2026) kehti hain ki
-          Karnataka ke PM-KISAN labharthi 2026-27 ki saalana e-KYC <strong>31 December 2026</strong> tak poori
-          kar lein — nazdeeki CSC ya taluk ke Assistant Director of Agriculture daftar mein biometric se, ya
-          ghar baithe PMKISAN mobile app par face authentication se. Dakshina Kannada jile ki report mein
-          Raitha Samparka Kendra, Karnataka One aur Grama One ka rasta bhi diya gaya hai. Ye koi all-India
-          deadline nahi hai; doosre rajyon mein aisi tareekh ghoshit nahi hui, lekin eKYC pending ho to kist
-          rukne ka khatra har jagah ek jaisa hai. Kaam sirf{' '}
+          <strong>1 January 2027 ki sthiti: Karnataka wali 31 December ki tareekh nikal gayi, lekin eKYC
+          ka kaam band nahi hua.</strong>{' '}
+          Rajya ke Krishi Vibhag ki hidayat par reports (Udayavani, 20 aur 24 December 2026) ne Karnataka ke
+          PM-KISAN labharthiyon ko 2026-27 ki saalana e-KYC 31 December 2026 tak poori karne ko kaha tha.
+          Woh tareekh guzar chuki hai, par iska matlab ye nahi ki ab eKYC hogi hi nahi — CSC ya taluk ke
+          Assistant Director of Agriculture daftar mein biometric, aur ghar baithe PMKISAN mobile app par
+          face authentication, dono raste ab bhi khule hain. Der ka asal nuksan sirf itna hai ki jab tak
+          status mein eKYC &quot;Yes&quot; nahi hota, agli kist atki reh sakti hai; 25vi kist ki official
+          tareekh abhi announce nahi hui, isliye yehi sahi waqt hai pending eKYC niptane ka. Ye Karnataka
+          ki hidayat thi, koi all-India deadline ghoshit nahi hui thi. Kaam sirf{' '}
           <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a>{' '}
           ya official app par karein, kisi aur site par Aadhaar ya OTP kabhi nahi.
         </p>

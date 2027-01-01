@@ -7,7 +7,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T21:34:06+05:30';
-const MODIFIED = '2026-12-31T13:11:00+05:30';
+const MODIFIED = '2027-01-01T12:47:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -127,25 +127,32 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
 
         <div className="my-6 p-5 bg-green-50 dark:bg-green-900/20 border border-green-300 dark:border-green-700 rounded-xl">
           <p className="text-sm leading-relaxed mb-2">
-            <strong>31 December 2026 — aaj hi aakhri din hai, lekin har rajya ke liye nahi.</strong>{' '}
-            Uttar Pradesh, Madhya Pradesh, Rajasthan aur Haryana mein notified Rabi faslon ki enrollment{' '}
-            <strong>31 December 2026</strong> tak khuli reported hai; Andhra Pradesh mein yehi tareekh sirf Rabi
-            dhaan aur aam ke liye hai. Maharashtra, Odisha aur Himachal Pradesh ki mukhya Rabi list 15 December ko
-            band ho chuki hai, is liye wahan ab naya enrollment nahi hoga. Bihar is hisaab se alag hai — wahan
-            window 15 January 2027 tak hai.
+            <strong>1 January 2027 ki sthiti: Rabi enrollment zyadatar rajyon mein band ho chuka hai, ab
+            kaam claim ka hai.</strong>{' '}
+            Uttar Pradesh, Madhya Pradesh, Rajasthan aur Haryana ki aakhri tareekh 31 December 2026 thi;
+            Maharashtra, Odisha aur Himachal Pradesh mein ye 15 December ko hi nikal gayi thi. Sirf Bihar mein
+            window abhi khuli hai — wahan <strong>15 January 2027</strong> tak enrollment ho sakta hai. Baqi
+            rajyon mein jisne policy le li, uske liye ab do cheezein sabse zaroori hain: policy number sambhal
+            kar rakhna, aur nuksan ho to 72 ghante ke andar khabar dena.
           </p>
           <p className="text-sm leading-relaxed mb-2">
-            Ek baat loan wale kisan ke liye khaas hai. Bima se bahar nikalna (opt-out) ho to ghoshna cut-off se
-            kam se kam saat din pehle deni hoti hai; 31 December wale rajyon ke liye woh waqt 24 December ko
-            nikal chuka hai. Matlab ab faisla &quot;bima chahiye ya nahi&quot; ka kam, aur &quot;meri fasal aur
-            zila notified hai ya nahi&quot; ka zyada hai.
+            Nuksan wali ghadi samajh lo. Ola, baadh, jal-bharav ya katai ke baad khet mein rakhi fasal ka
+            nuksan ho to khabar <strong>72 ghante ke andar</strong> deni hoti hai — helpline{' '}
+            <strong>14447</strong>, Crop Insurance app, bank ya krishi daftar, kisi ek raste se. Ye khabar
+            der se di to company claim rok sakti hai, isliye photo pehle lo, phir turant report karo. Claim
+            ki sthiti dekhne ka tareeka hamare{' '}
+            <Link href="/yojana/fasal-bima-claim-status-check" className="underline font-bold">Fasal Bima Claim Status</Link>{' '}
+            page par alag se diya hai.
           </p>
           <p className="text-sm leading-relaxed">
-            Apni fasal ki asal tareekh{' '}
+            Bihar ke kisan ke liye abhi waqt hai: apni fasal aur zila notified hai ya nahi, ye{' '}
             <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmfby.gov.in</a>{' '}
-            par ya helpline <strong>14447</strong> par confirm karke hi premium bharein, aur rakam ka andaza pehle{' '}
+            par confirm karke premium bharo, rakam ka andaza pehle{' '}
             <Link href="/calculator/pmfby-premium" className="underline font-bold">Fasal Bima Premium Calculator</Link>{' '}
-            par laga lein. Aaj portal par bheed hogi aur CSC par bhi line lambi hogi, isliye shaam ka intezar bilkul mat karo — ek server ya line ki wajah se poora season nikal sakta hai. Kagaz mein khatauni, Aadhaar aur bank passbook saath rakho; fasal notified na ho to premium bharne ka koi fayda nahi, pehle yehi confirm karo. Rajasthan ke bina-loan (non-loanee) kisan ke liye ek nayi sahuliyat bhi hai: buwai praman patra ya satyapit jamabandi milne mein dikkat ho to nirdharit format mein ₹10 stamp paper par notary se satyapit swaghoshna (self-declaration) dekar CSC ya National Crop Insurance Portal se aavedan ho sakta hai — ye nirdesh Krishi Aayukt karyalaya se 28 December ko jaari hue, aur jinke paas dono kagaz pehle se hain unhe alag ghoshna nahi deni. Dhyaan rahe, ghoshna mein fasal aur rakba sahi likho, kyunki e-Girdawari, Digital Crop Survey aur satellite se milan hoga. Enrollment ho jaye to policy number aur raseed ki photo phone mein sambhal lo, claim ke waqt yehi sabse pehle manga jaata hai.
+            par laga lo. Kagaz mein khatauni, Aadhaar aur bank passbook saath rakho. Aur jinki policy ban
+            chuki hai, woh raseed aur policy number ki photo phone mein sambhal lein — claim ke waqt yehi
+            sabse pehle manga jaata hai, aur bank khata badla ho to insurer ko pehle se bata dein, warna
+            claim ka paisa purane khate mein atakta hai.
           </p>
         </div>
 
