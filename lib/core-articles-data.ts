@@ -103,8 +103,8 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
   },
   {
     slug: 'PmfbyCropInsurance2026',
-    title: 'PMFBY Enrollment Band: Ab Claim Kaise Milega?',
-    desc: '1 January 2027: Rabi bima enrollment zyadatar rajyon mein band, sirf Bihar 15 January tak khula. Policy walon ke liye 72 ghante claim khabar aur status ka rasta.',
+    title: 'Rajasthan PMFBY Date Badhi: 15 January Tak Bima',
+    desc: '1 January 2027: Rajasthan mein Rabi fasal bima ki aakhri tareekh 15 January tak badhi, Bihar mein bhi window khuli. Baqi rajyon mein enrollment band, ab claim ka rasta.',
     ogTitle: 'PMFBY Crop Insurance 2026 Guide',
     keywords: [
       'pmfby crop insurance 2026',
@@ -120,7 +120,7 @@ export const CORE_ARTICLES: readonly ArticleMeta[] = [
     component: 'PmfbyCropInsurance2026',
     category: 'farming',
     publishedTime: '2026-06-20T21:34:06+05:30',
-    modifiedTime: '2027-01-01T12:47:00+05:30',
+    modifiedTime: '2027-01-01T21:38:00+05:30',
     readingTime: 10,
     author: AUTHOR_NAME,
     authorBio: getAuthorBio('PmfbyCropInsurance2026'),

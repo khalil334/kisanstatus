@@ -7,7 +7,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-06-20T21:34:06+05:30';
-const MODIFIED = '2027-01-01T12:47:00+05:30';
+const MODIFIED = '2027-01-01T21:38:00+05:30';
 
 function Src({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -127,13 +127,18 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
 
         <div className="my-6 p-5 bg-green-50 dark:bg-green-900/20 border border-green-300 dark:border-green-700 rounded-xl">
           <p className="text-sm leading-relaxed mb-2">
-            <strong>1 January 2027 ki sthiti: Rabi enrollment zyadatar rajyon mein band ho chuka hai, ab
-            kaam claim ka hai.</strong>{' '}
-            Uttar Pradesh, Madhya Pradesh, Rajasthan aur Haryana ki aakhri tareekh 31 December 2026 thi;
-            Maharashtra, Odisha aur Himachal Pradesh mein ye 15 December ko hi nikal gayi thi. Sirf Bihar mein
-            window abhi khuli hai — wahan <strong>15 January 2027</strong> tak enrollment ho sakta hai. Baqi
-            rajyon mein jisne policy le li, uske liye ab do cheezein sabse zaroori hain: policy number sambhal
-            kar rakhna, aur nuksan ho to 72 ghante ke andar khabar dena.
+            <strong>1 January 2027 ki taaza sthiti: Rajasthan mein Rabi bima ki tareekh badh gayi hai.</strong>{' '}
+            Wahan aakhri tareekh 31 December 2026 thi, lekin rajya sarkar ne use badha kar{' '}
+            <strong>15 January 2027</strong> kar diya hai — ye ghoshna Krishi Aayukt Naresh Goyal ne
+            31 December ko Jaipur mein ki, aur 1 January ki khabron mein aayi. Bihar mein bhi window{' '}
+            <strong>15 January 2027</strong> tak khuli hai. Uttar Pradesh, Madhya Pradesh aur Haryana mein
+            enrollment 31 December ko band ho chuka hai, Maharashtra, Odisha aur Himachal Pradesh mein
+            15 December ko hi nikal gaya tha. Rajasthan ke gair-rini kisan ke liye ek aur rahat hai: buwai
+            praman-patra ya jamabandi verification mein dikkat ho to ₹10 ke stamp paper par notary se
+            pramanit swaghoshna patra dekar bhi aavedan ho sakega. Aavedan CSC se ya seedha{' '}
+            <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmfby.gov.in</a>{' '}
+            par hoga — aakhri din ka intezaar mat karo, fasal aur rakba sahi bharo, galat jaankari par claim
+            baad mein rukta hai.
           </p>
           <p className="text-sm leading-relaxed mb-2">
             Nuksan wali ghadi samajh lo. Ola, baadh, jal-bharav ya katai ke baad khet mein rakhi fasal ka
@@ -145,7 +150,7 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
             page par alag se diya hai.
           </p>
           <p className="text-sm leading-relaxed">
-            Bihar ke kisan ke liye abhi waqt hai: apni fasal aur zila notified hai ya nahi, ye{' '}
+            Rajasthan aur Bihar ke kisan ke liye abhi waqt hai: apni fasal aur zila notified hai ya nahi, ye{' '}
             <a href="https://pmfby.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmfby.gov.in</a>{' '}
             par confirm karke premium bharo, rakam ka andaza pehle{' '}
             <Link href="/calculator/pmfby-premium" className="underline font-bold">Fasal Bima Premium Calculator</Link>{' '}
@@ -352,7 +357,7 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
           </div>
 
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed">
-            Ek farq dhyan mein rakhein: Bihar ki window <strong>15 January 2027</strong> tak khuli hai, jabki zyadatar rajyon mein Rabi enrollment aam taur par 31 December tak band ho jaata hai. Apne rajya ki date ke liye sirf uski apni season notification ya pmfby.gov.in hi final hai — kisi aur rajya ki tareekh apne par lagu mat samajhiye.
+            Ek farq dhyan mein rakhein: is baar Bihar ke saath Rajasthan ki window bhi <strong>15 January 2027</strong> tak khuli hai — Rajasthan ne apni 31 December wali tareekh badhai hai, jabki zyadatar rajyon mein Rabi enrollment 31 December tak band ho gaya. Apne rajya ki date ke liye sirf uski apni season notification ya pmfby.gov.in hi final hai — kisi aur rajya ki tareekh apne par lagu mat samajhiye.
           </p>
         </section>
 
@@ -669,6 +674,9 @@ export default function PmfbyCropInsurance2026({ article }: { article: ArticleMe
             </li>
             <li>
               <Src href="https://www.uniindia.com/east-india/agriculture-bihar-pmfby-minister/245349">UNI India, 14/11/2026</Src>, Bihar Rabi 2026-27 enrollment window (15 Nov 2026 – 15 Jan 2027) aur Bihar State Crop Assistance Scheme ki jagah PMFBY
+            </li>
+            <li>
+              <Src href="https://www.abplive.com/agriculture/rajasthan-pm-fasal-bima-yojana-deadline-extended-till-januray-15-2027-3234488">ABP Live, 01/01/2027</Src>, Rajasthan Rabi 2026-27 PMFBY aakhri tareekh 31 Dec 2026 se badha kar 15 Jan 2027, gair-rini kisan ke liye ₹10 stamp paper par notary swaghoshna patra ka vikalp
             </li>
             <li>
               <Src href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9735_20260829_18493301.pdf">PIB / Ministry of Agriculture &amp; Farmers Welfare, 29/08/2026</Src>, West Bengal Kharif 2026 se wapas, Bihar Rabi 2026-27 se, Kharif 2026 mein 25 rajya/UT
