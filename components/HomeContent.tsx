@@ -136,7 +136,7 @@ export default function HomeContent() {
             </h1>
 
             <p className="text-lg md:text-xl text-white/95 leading-relaxed mb-8 max-w-2xl" itemProp="description">
-              24vi kist <strong className="text-white">30 October 2026</strong> ko aa chuki hai. 25vi kist ki official date abhi ghoshit nahi (21 Dec 2026 check). Status, eKYC aur <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">FTO ka matlab</Link> — seedha jawab yahan hai.
+              24vi kist <strong className="text-white">30 October 2026</strong> ko aa chuki hai. 25vi kist ki official date abhi ghoshit nahi (2 January 2027 ko phir check kiya). Status, eKYC aur <Link href="/articles/pm-kisan-fto-generated-ka-matlab-kya-hai" className="underline font-semibold text-white hover:text-green-200">FTO ka matlab</Link> — seedha jawab yahan hai.
             </p>
 
             <SearchBar />
@@ -213,8 +213,8 @@ export default function HomeContent() {
           <h2 id="abhi-ki-khabar" className="text-sm font-black uppercase tracking-widest text-amber-800 dark:text-amber-300 mb-3">Abhi kaam ki khabar</h2>
           <div className="grid gap-3 md:grid-cols-3">
             <Link href="/articles/PmfbyCropInsurance2026" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
-              <p className="font-bold text-gray-900 dark:text-white">Fasal Bima ki aakhri tareekh qareeb hai</p>
-              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Zyada tar rajyon mein aakhri tareekh 31 December hai, Bihar mein 15 January. Kuch rajyon mein kuch faslon ka enrollment 15 December ko band ho chuka hai.</p>
+              <p className="font-bold text-gray-900 dark:text-white">Fasal Bima: Bihar aur Rajasthan mein abhi mauqa hai</p>
+              <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">Zyada tar rajyon mein Rabi enrollment band ho chuka hai. Bihar aur Rajasthan mein 15 January 2027 tak khula hai, baqi kisan apna policy number aur raseed sambhal kar rakhein.</p>
             </Link>
             <Link href="/articles/hi/pm-kisan-25vi-kist" className="rounded-2xl bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-900 p-4 hover:shadow-md transition-shadow">
               <p className="font-bold text-gray-900 dark:text-white">25vi kist ki tareekh abhi ghoshit nahi</p>
