@@ -5,7 +5,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-08T01:55:25+05:30';
-const MODIFIED = '2026-08-08T23:14:36+05:30';
+const MODIFIED = '2027-01-02T13:47:00+05:30';
 
 const RELATED = [
   { slug: 'PmKisanMobileNumberChangeUpdate', title: 'Mobile Number Change' },
@@ -101,6 +101,21 @@ export default function PmKisanCorrectionForm2026({ article }: { article: Articl
         </div>
 
         <section className="mb-8">
+          <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
+            <strong>2 January 2027 ki sthiti:</strong> 24vi kist 30 October 2026 ko jaari ho chuki hai aur
+            25vi kist ki official tareekh abhi announce nahi hui. Isi liye yehi sahi waqt hai galti
+            sudharne ka — kist jaari hone ke baad correction karoge to paisa agle chakkar tak atka reh
+            sakta hai. Ek baat pehle saaf kar lo: har galti phone se nahi sudharti. Naam ki spelling jaisi
+            chhoti galti portal par khud theek ho sakti hai, lekin bank khata badalna ya Aadhaar seeding
+            wali dikkat mein bank branch aur rajya ki manzoori lagti hai, isliye usmein din zyada lagte
+            hain. Aur correction ke naam par koi OTP maange ya paise maange to woh sarkari kaam nahi hai —
+            OTP sirf{' '}
+            <a href="https://pmkisan.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkisan.gov.in</a>{' '}
+            par khud daalo, kisi ko batao mat. Status mein eKYC bhi &quot;No&quot; dikh raha hai to woh
+            alag kaam hai, uska tareeka{' '}
+            <Link href="/articles/PmKisanEkycOnline2026" className="underline font-bold">eKYC guide</Link>{' '}
+            mein diya hai.
+          </p>
           <SH>Sabse Common Errors Jo Payment Rukwa Deti Hain</SH>
           <p className="text-[var(--color-text-muted)] text-sm leading-relaxed mb-4">
             Pehle ye samjho ki kaunsi galtiyaan sabse zyada hoti hain. Taki tum check kar sako ki tumhare case mein kya problem hai.

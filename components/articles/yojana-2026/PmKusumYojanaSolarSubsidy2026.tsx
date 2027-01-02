@@ -6,7 +6,7 @@ import type { ArticleMeta } from '@/lib/articles-data';
 import { AUTHOR_NAME } from '@/lib/site-config';
 
 const PUBLISHED = '2026-07-08T03:06:14+05:30';
-const MODIFIED = '2026-11-14T15:20:00+05:30';
+const MODIFIED = '2027-01-02T14:26:00+05:30';
 
 const RELATED = [
   { slug: 'drip-sprinkler-irrigation-subsidy', title: 'Drip & Sprinkler Subsidy' },
@@ -61,7 +61,7 @@ export default function PmKusumYojanaSolarSubsidy2026({ article }: { article: Ar
             <span>/</span>
             <span className="text-[var(--color-text)]">Solar Pump Subsidy</span>
           </nav>
-          <span className="inline-block px-3 py-1 bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 text-xs font-bold rounded-full mb-3">PM Kusum Yojana 2026</span>
+          <span className="inline-block px-3 py-1 bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 text-xs font-bold rounded-full mb-3">PM Kusum Yojana 2027</span>
           <h1 className="text-2xl md:text-3xl font-black text-[var(--color-text)] leading-tight mb-4">
             PM Kusum Solar Pump: 60% Subsidy Ka Sahi Hisaab Aur Apply Ka Tarika
           </h1>
@@ -93,6 +93,18 @@ export default function PmKusumYojanaSolarSubsidy2026({ article }: { article: Ar
           Neeche paise ka poora hisaab, eligibility, documents, apply ka process aur
           rejection se bachne ke tarike hain, sab official structure ke hisaab se,
           hawa me kuch nahi.
+        </p>
+        <p className="text-[var(--color-text)] leading-relaxed mb-6">
+          January mein Rabi ki sinchai chal rahi hoti hai, isliye solar pump ka khayal
+          abhi aana swabhavik hai — lekin is mahine koi nayi all-India last date ghoshit
+          nahi hui hai, aur aisi tareekh batane wali private site par bharosa mat karo.
+          Sahi kram ulta hai: pehle{' '}
+          <a href="https://pmkusum.mnre.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">pmkusum.mnre.gov.in</a>{' '}
+          se apne rajya ki implementing agency aur khuli window confirm karo, phir
+          kagaz taiyaar karo. Window band ho to form bharne se sirf waitlist banti hai,
+          pump nahi milta. Aur sanction letter haath mein aane se pehle kisi vendor ko
+          advance dena sabse aam galti hai — subsidy benchmark cost par milti hai,
+          vendor ke bole hue rate par nahi, isliye antar pehle kagaz par samjho.
         </p>
 
         <div className="mb-8">

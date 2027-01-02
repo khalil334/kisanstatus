@@ -599,6 +599,19 @@ export default function MandiBhavToday() {
           <p className="text-gray-700 text-sm leading-relaxed mb-3">
             Yeh page agmarknet ke sarkari feed se number nikaal kar dikhata hai, aur agar live data kisi wajah se nahi mil paata toh state-adjusted estimate use hota hai. Number kabhi khaali nahi rehta.
           </p>
+          <p className="text-gray-700 text-sm leading-relaxed mb-3">
+            <strong>January 2027 mein bechne wale ke liye ek farak samajhna zaroori hai:</strong> header mein
+            &quot;Live&quot; dikhe to rate us din ke feed ka hai, &quot;Updated&quot; dikhe to card sirf indicative
+            range hai — us number par sauda pakka mat karo. Sabzi-phal ke rate ke saath gehu, sarso ya chana
+            bechna hai to pehle MSP se milao: Rabi 2027-28 ke liye gehu ₹2,610, sarso ₹6,613 aur chana
+            ₹5,958 prati quintal ghoshit hai. Mandi ka modal rate isse neeche ja raha ho to sarkari kharid
+            kendra ka option pehle dekho, hisaab hamare{' '}
+            <Link href="/calculator/msp-income" className="underline font-bold">MSP Calculator</Link>{' '}
+            par lag jayega. Asal mandi-wise rate hamesha{' '}
+            <a href="https://agmarknet.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold">agmarknet.gov.in</a>{' '}
+            par apni mandi aur fasal chun kar confirm karo — wahan min, max aur modal teeno rate alag
+            dikhte hain, aur modal hi woh rate hai jis par sabse zyada sauda hua.
+          </p>
           <p className="text-gray-700 text-sm leading-relaxed mb-4">
             Neeche 7-din ka mausam forecast bhi hai. Wajah simple hai: barish ka seedha asar transport aur isliye rate par padta hai. Dono ek saath dekh kar decision lena zyada aasaan ho jaata hai.
           </p>
